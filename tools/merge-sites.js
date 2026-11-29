@@ -16,7 +16,7 @@ const TAIPEI_AUTO = new Set([
   '華山1914文化創意產業園區', '松山文創園區', '臺北市立美術館', '臺北流行音樂中心', '空總臺灣當代文化實驗場 C-LAB', '臺北市立圖書館',
   '臺北市客家事務委員會', '臺北市立兒童新樂園', '臺北自來水園區', '新北市立十三行博物館', '新北市立黃金博物館', '新北市立淡水古蹟博物館',
   '林本源園邸', '新北市坪林茶業博物館', '新北市政府文化局', '台北世貿中心・南港展覽館', '臺北當代藝術館', '國立國父紀念館', '國立臺灣博物館',
-  '新北市觀光旅遊網（活動行事曆）', '東北角管理處（活動專區）', 'KKTIX 台北', 'OPENTIX（台北）', 'Accupass 活動通（台北）', 'WeKenGo 週末去哪玩（台北）', '非池中藝術網（展覽，含小畫廊）', 'iNDIEVOX（Live House 演出）', 'Eventbrite 台北', 'Meetup 台北', 'Luma 台北',
+  '新北市觀光旅遊網', '新北市觀光旅遊網（活動行事曆）', '東北角管理處（活動專區）', 'KKTIX 台北', 'OPENTIX（台北）', 'Accupass 活動通（台北）', 'WeKenGo 週末去哪玩（台北）', '非池中藝術網（展覽，含小畫廊）', 'iNDIEVOX（Live House 演出）', 'Eventbrite 台北', 'Meetup 台北', 'Luma 台北',
 ]);
 
 const KEELUNG_AUTO = new Set([
@@ -85,7 +85,9 @@ for (const s of sites) {
   const key = (s.match ?? s.name.replace(/[（(].*$/, '').trim()).replace(/臺/g, '台');
   if (key.length < 2) continue;
   const city = { 桃園: ['桃園市'], 台北: ['臺北市', '新北市'], 基隆: ['基隆市'], 新竹: ['新竹市', '新竹縣'], ...Object.fromEntries(MID.map(([r, , cs]) => [r, cs])) }[s.region];
-  const hits = hay.filter((h) => h.text.includes(key) && (!city || city.includes(h.city)));
+  // 名稱寫了新北／臺北的，只比對那個縣市的活動（「民政局」這種名字兩邊都有）
+  const only = /新北/.test(s.name) ? ['新北市'] : /臺北|台北/.test(s.name) ? ['臺北市'] : city;
+  const hits = hay.filter((h) => h.text.includes(key) && (!only || only.includes(h.city)) && (!/新北/.test(s.name) || !/臺北|台北/.test(h.text) || /新北/.test(h.text)));
   if (!hits.length) continue;
   const count = new Map();
   for (const h of hits) count.set(h.src, (count.get(h.src) ?? 0) + 1);
