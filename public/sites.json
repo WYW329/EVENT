@@ -332,16 +332,14 @@
    "name": "桃園市文化基金會",
    "url": "https://www.taoyuancf.org.tw/",
    "region": "桃園",
-   "via": [
-    "文化部藝文活動",
-    "OPENTIX"
-   ]
+   "auto": true
   },
   {
    "category": "藝文場館",
    "name": "北區青少年活動中心（桃漾館）",
    "url": "https://ntyac.cyc.org.tw/",
-   "region": "桃園"
+   "region": "桃園",
+   "auto": true
   },
   {
    "category": "藝文場館",
@@ -355,10 +353,7 @@
    "name": "中央大學藝文中心",
    "url": "https://art.ncu.edu.tw/",
    "region": "桃園",
-   "via": [
-    "非池中藝術網",
-    "WeKenGo 週末去哪玩"
-   ]
+   "auto": true
   },
   {
    "category": "藝文場館",
@@ -384,7 +379,8 @@
    "category": "藝文場館",
    "name": "長庚大學",
    "url": "https://www.cgu.edu.tw/",
-   "region": "桃園"
+   "region": "桃園",
+   "auto": true
   },
   {
    "category": "藝文場館",
@@ -513,7 +509,8 @@
    "category": "觀光休閒",
    "name": "郭元益糕餅博物館",
    "url": "https://www.kuos.com/",
-   "region": "桃園"
+   "region": "桃園",
+   "auto": true
   },
   {
    "category": "農業農遊",
@@ -541,9 +538,7 @@
    "name": "運動筆記（路跑報名）",
    "url": "https://running.biji.co/",
    "region": "桃園",
-   "via": [
-    "WeKenGo 週末去哪玩"
-   ]
+   "auto": true
   },
   {
    "category": "運動賽事",
@@ -603,7 +598,8 @@
    "category": "市府機關",
    "name": "臺北市政府青年局",
    "url": "https://youth.gov.taipei/",
-   "region": "台北"
+   "region": "台北",
+   "auto": true
   },
   {
    "category": "市府機關",
@@ -673,10 +669,7 @@
    "name": "臺北市家庭教育中心",
    "url": "https://family.gov.taipei/",
    "region": "台北",
-   "via": [
-    "臺北市民政局",
-    "臺北市產業局"
-   ]
+   "auto": true
   },
   {
    "category": "市府機關",
@@ -705,19 +698,22 @@
    "category": "市府機關",
    "name": "新北市政府青年局",
    "url": "https://www.youth.ntpc.gov.tw/",
-   "region": "台北"
+   "region": "台北",
+   "auto": true
   },
   {
    "category": "市府機關",
    "name": "新北市政府客家事務局",
    "url": "https://www.hakka.ntpc.gov.tw/",
-   "region": "台北"
+   "region": "台北",
+   "auto": true
   },
   {
    "category": "市府機關",
    "name": "新北市政府原住民族行政局",
    "url": "https://www.ipb.ntpc.gov.tw/",
-   "region": "台北"
+   "region": "台北",
+   "auto": true
   },
   {
    "category": "市府機關",
@@ -735,7 +731,8 @@
    "category": "市府機關",
    "name": "新北市政府教育局",
    "url": "https://www.ntpc.edu.tw/",
-   "region": "台北"
+   "region": "台北",
+   "auto": true
   },
   {
    "category": "區公所",
@@ -825,46 +822,50 @@
    "category": "區公所",
    "name": "板橋區公所",
    "url": "https://www.banqiao.ntpc.gov.tw/",
-   "region": "台北"
+   "region": "台北",
+   "auto": true
   },
   {
    "category": "區公所",
    "name": "三重區公所",
    "url": "https://www.sanchong.ntpc.gov.tw/",
-   "region": "台北"
+   "region": "台北",
+   "auto": true
   },
   {
    "category": "區公所",
    "name": "中和區公所",
    "url": "https://www.zhonghe.ntpc.gov.tw/",
-   "region": "台北"
+   "region": "台北",
+   "auto": true
   },
   {
    "category": "區公所",
    "name": "永和區公所",
    "url": "https://www.yonghe.ntpc.gov.tw/",
-   "region": "台北"
+   "region": "台北",
+   "auto": true
   },
   {
    "category": "區公所",
    "name": "新莊區公所",
    "url": "https://www.xinzhuang.ntpc.gov.tw/",
    "region": "台北",
-   "via": [
-    "新北市政府活動"
-   ]
+   "auto": true
   },
   {
    "category": "區公所",
    "name": "新店區公所",
    "url": "https://www.xindian.ntpc.gov.tw/",
-   "region": "台北"
+   "region": "台北",
+   "auto": true
   },
   {
    "category": "區公所",
    "name": "淡水區公所",
    "url": "https://www.tamsui.ntpc.gov.tw/",
-   "region": "台北"
+   "region": "台北",
+   "auto": true
   },
   {
    "category": "區公所",
@@ -877,9 +878,7 @@
    "name": "土城區公所",
    "url": "https://www.tucheng.ntpc.gov.tw/",
    "region": "台北",
-   "via": [
-    "新北市政府活動"
-   ]
+   "auto": true
   },
   {
    "category": "區公所",
@@ -891,31 +890,36 @@
    "category": "區公所",
    "name": "樹林區公所",
    "url": "https://www.shulin.ntpc.gov.tw/",
-   "region": "台北"
+   "region": "台北",
+   "auto": true
   },
   {
    "category": "區公所",
    "name": "三峽區公所",
    "url": "https://www.sanxia.ntpc.gov.tw/",
-   "region": "台北"
+   "region": "台北",
+   "auto": true
   },
   {
    "category": "區公所",
    "name": "鶯歌區公所",
    "url": "https://www.yingge.ntpc.gov.tw/",
-   "region": "台北"
+   "region": "台北",
+   "auto": true
   },
   {
    "category": "區公所",
    "name": "林口區公所",
    "url": "https://www.linkou.ntpc.gov.tw/",
-   "region": "台北"
+   "region": "台北",
+   "auto": true
   },
   {
    "category": "區公所",
    "name": "瑞芳區公所",
    "url": "https://www.ruifang.ntpc.gov.tw/",
-   "region": "台北"
+   "region": "台北",
+   "auto": true
   },
   {
    "category": "藝文場館",
@@ -943,10 +947,7 @@
    "name": "臺北表演藝術中心",
    "url": "https://www.tpac-taipei.org/",
    "region": "台北",
-   "via": [
-    "OPENTIX",
-    "WeKenGo 週末去哪玩"
-   ]
+   "auto": true
   },
   {
    "category": "藝文場館",
@@ -970,10 +971,7 @@
    "name": "國立故宮博物院",
    "url": "https://www.npm.gov.tw/",
    "region": "台北",
-   "via": [
-    "WeKenGo 週末去哪玩",
-    "臺北旅遊網"
-   ]
+   "auto": true
   },
   {
    "category": "藝文場館",
@@ -1058,7 +1056,8 @@
    "category": "藝文場館",
    "name": "台北國際藝術村・寶藏巖",
    "url": "https://www.artistvillage.org/",
-   "region": "台北"
+   "region": "台北",
+   "auto": true
   },
   {
    "category": "藝文場館",
@@ -1077,29 +1076,21 @@
    "name": "紀州庵文學森林",
    "url": "https://kishuan.org.tw/",
    "region": "台北",
-   "via": [
-    "文化部藝文活動"
-   ]
+   "auto": true
   },
   {
    "category": "藝文場館",
    "name": "郵政博物館",
    "url": "https://museum.post.gov.tw/",
    "region": "台北",
-   "via": [
-    "臺北旅遊網",
-    "文化部藝文活動"
-   ]
+   "auto": true
   },
   {
    "category": "藝文場館",
    "name": "金車文藝中心",
    "url": "https://www.kingcarart.org.tw/",
    "region": "台北",
-   "via": [
-    "文化部藝文活動",
-    "臺北旅遊網"
-   ]
+   "auto": true
   },
   {
    "category": "藝文場館",
@@ -1129,9 +1120,7 @@
    "name": "國立臺灣師範大學",
    "url": "https://www.ntnu.edu.tw/",
    "region": "台北",
-   "via": [
-    "OPENTIX"
-   ]
+   "auto": true
   },
   {
    "category": "藝文場館",
@@ -1151,9 +1140,7 @@
    "name": "新北市立鶯歌陶瓷博物館",
    "url": "https://www.ceramics.ntpc.gov.tw/",
    "region": "台北",
-   "via": [
-    "觀光署活動"
-   ]
+   "auto": true
   },
   {
    "category": "藝文場館",
@@ -1194,22 +1181,22 @@
    "category": "藝文場館",
    "name": "淡水雲門劇場",
    "url": "https://www.cloudgate.org.tw/",
-   "region": "台北"
+   "region": "台北",
+   "auto": true
   },
   {
    "category": "藝文場館",
    "name": "朱銘美術館",
    "url": "https://www.juming.org.tw/",
    "region": "台北",
-   "via": [
-    "文化部藝文活動"
-   ]
+   "auto": true
   },
   {
    "category": "藝文場館",
    "name": "李梅樹紀念館",
    "url": "https://www.limeishu.org/",
-   "region": "台北"
+   "region": "台北",
+   "auto": true
   },
   {
    "category": "藝文場館",
@@ -1235,9 +1222,7 @@
    "name": "輔仁大學",
    "url": "https://www.fju.edu.tw/",
    "region": "台北",
-   "via": [
-    "OPENTIX"
-   ]
+   "auto": true
   },
   {
    "category": "展覽會議",
@@ -1293,7 +1278,8 @@
    "category": "觀光休閒",
    "name": "東北角暨宜蘭海岸國家風景區",
    "url": "https://www.necoast-nsa.gov.tw/",
-   "region": "台北"
+   "region": "台北",
+   "auto": true
   },
   {
    "category": "觀光休閒",
@@ -1332,7 +1318,8 @@
    "category": "商場百貨",
    "name": "京站時尚廣場",
    "url": "https://www.qsquare.com.tw/",
-   "region": "台北"
+   "region": "台北",
+   "auto": true
   },
   {
    "category": "商場百貨",
@@ -1483,9 +1470,7 @@
    "name": "河岸留言",
    "url": "https://www.riverside.com.tw/",
    "region": "台北",
-   "via": [
-    "WeKenGo 週末去哪玩"
-   ]
+   "auto": true
   },
   {
    "category": "Live House",
@@ -1493,8 +1478,8 @@
    "url": "https://www.instagram.com/sub.taipei/",
    "region": "台北",
    "via": [
-    "iNDIEVOX",
-    "KKTIX"
+    "WeKenGo 週末去哪玩",
+    "iNDIEVOX"
    ]
   },
   {
@@ -1502,10 +1487,7 @@
    "name": "Clapper Studio 三創",
    "url": "https://www.syntrend.com.tw/",
    "region": "台北",
-   "via": [
-    "文化部藝文活動",
-    "iNDIEVOX"
-   ]
+   "auto": true
   },
   {
    "category": "Live House",
@@ -1556,10 +1538,7 @@
    "name": "大稻埕戲苑",
    "url": "https://www.tapo.gov.taipei/",
    "region": "台北",
-   "via": [
-    "OPENTIX",
-    "WeKenGo 週末去哪玩"
-   ]
+   "auto": true
   },
   {
    "category": "小劇場",
@@ -1607,15 +1586,14 @@
    "name": "國家攝影文化中心",
    "url": "https://ncpi.ntmofa.gov.tw/",
    "region": "台北",
-   "via": [
-    "WeKenGo 週末去哪玩"
-   ]
+   "auto": true
   },
   {
    "category": "畫廊空間",
    "name": "就在藝術空間",
    "url": "https://www.projectfulfill.com/",
-   "region": "台北"
+   "region": "台北",
+   "auto": true
   },
   {
    "category": "畫廊空間",
@@ -1631,42 +1609,37 @@
    "name": "誠品畫廊",
    "url": "https://www.eslitegallery.com/",
    "region": "台北",
-   "via": [
-    "臺北旅遊網",
-    "非池中藝術網"
-   ]
+   "auto": true
   },
   {
    "category": "畫廊空間",
    "name": "關渡美術館",
    "url": "https://kdmofa.tnua.edu.tw/",
    "region": "台北",
-   "via": [
-    "非池中藝術網",
-    "WeKenGo 週末去哪玩"
-   ]
+   "auto": true
   },
   {
    "category": "畫廊空間",
    "name": "台北國際藝術村",
    "url": "https://www.artistvillage.org/",
-   "region": "台北"
+   "region": "台北",
+   "via": [
+    "各單位網站"
+   ]
   },
   {
    "category": "歷史街區",
    "name": "剝皮寮歷史街區",
    "url": "https://www.bopiliao.taipei/",
-   "region": "台北"
+   "region": "台北",
+   "auto": true
   },
   {
    "category": "市集",
    "name": "華山市集",
    "url": "https://www.huashan1914.com/",
    "region": "台北",
-   "via": [
-    "WeKenGo 週末去哪玩",
-    "觀光署活動"
-   ]
+   "auto": true
   },
   {
    "category": "運動",
@@ -1693,50 +1666,50 @@
    "category": "區公所",
    "name": "貢寮區公所",
    "url": "https://www.gongliao.ntpc.gov.tw/",
-   "region": "台北"
+   "region": "台北",
+   "auto": true
   },
   {
    "category": "區公所",
    "name": "雙溪區公所",
    "url": "https://www.shuangxi.ntpc.gov.tw/",
-   "region": "台北"
+   "region": "台北",
+   "auto": true
   },
   {
    "category": "區公所",
    "name": "平溪區公所",
    "url": "https://www.pingxi.ntpc.gov.tw/",
-   "region": "台北"
+   "region": "台北",
+   "auto": true
   },
   {
    "category": "區公所",
    "name": "萬里區公所",
    "url": "https://www.wanli.ntpc.gov.tw/",
    "region": "台北",
-   "via": [
-    "WeKenGo 週末去哪玩",
-    "新北市觀光旅遊網"
-   ]
+   "auto": true
   },
   {
    "category": "區公所",
    "name": "金山區公所",
    "url": "https://www.jinshan.ntpc.gov.tw/",
    "region": "台北",
-   "via": [
-    "新北市政府活動"
-   ]
+   "auto": true
   },
   {
    "category": "區公所",
    "name": "石門區公所",
    "url": "https://www.shimen.ntpc.gov.tw/",
-   "region": "台北"
+   "region": "台北",
+   "auto": true
   },
   {
    "category": "區公所",
    "name": "三芝區公所",
    "url": "https://www.sanzhi.ntpc.gov.tw/",
-   "region": "台北"
+   "region": "台北",
+   "auto": true
   },
   {
    "category": "區公所",
@@ -1751,35 +1724,29 @@
    "category": "區公所",
    "name": "深坑區公所",
    "url": "https://www.shenkeng.ntpc.gov.tw/",
-   "region": "台北"
+   "region": "台北",
+   "auto": true
   },
   {
    "category": "區公所",
    "name": "石碇區公所",
    "url": "https://www.shiding.ntpc.gov.tw/",
    "region": "台北",
-   "via": [
-    "WeKenGo 週末去哪玩"
-   ]
+   "auto": true
   },
   {
    "category": "區公所",
    "name": "坪林區公所",
    "url": "https://www.pinglin.ntpc.gov.tw/",
    "region": "台北",
-   "via": [
-    "WeKenGo 週末去哪玩",
-    "觀光署活動"
-   ]
+   "auto": true
   },
   {
    "category": "區公所",
    "name": "烏來區公所",
    "url": "https://www.wulai.ntpc.gov.tw/",
    "region": "台北",
-   "via": [
-    "WeKenGo 週末去哪玩"
-   ]
+   "auto": true
   },
   {
    "category": "區公所",
@@ -1796,16 +1763,16 @@
    "name": "泰山區公所",
    "url": "https://www.taishan.ntpc.gov.tw/",
    "region": "台北",
-   "via": [
-    "OPENTIX",
-    "WeKenGo 週末去哪玩"
-   ]
+   "auto": true
   },
   {
    "category": "東北角",
    "name": "九份老街",
    "url": "https://newtaipei.travel/",
-   "region": "台北"
+   "region": "台北",
+   "via": [
+    "各單位網站"
+   ]
   },
   {
    "category": "東北角",
@@ -1835,7 +1802,10 @@
    "category": "東北角",
    "name": "福隆國際沙雕藝術季",
    "url": "https://www.necoast-nsa.gov.tw/",
-   "region": "台北"
+   "region": "台北",
+   "via": [
+    "各單位網站"
+   ]
   },
   {
    "category": "東北角",
@@ -1887,7 +1857,8 @@
    "category": "北海岸",
    "name": "法鼓山世界佛教教育園區",
    "url": "https://www.ddm.org.tw/",
-   "region": "台北"
+   "region": "台北",
+   "auto": true
   },
   {
    "category": "北海岸",
@@ -1929,7 +1900,8 @@
    "category": "山區",
    "name": "烏來泰雅民族博物館",
    "url": "https://www.atayal.ntpc.gov.tw/",
-   "region": "台北"
+   "region": "台北",
+   "auto": true
   },
   {
    "category": "山區",
@@ -1959,6 +1931,407 @@
    "region": "台北"
   },
   {
+   "category": "博物館",
+   "name": "國立歷史博物館",
+   "url": "https://www.nmh.gov.tw/",
+   "region": "台北",
+   "via": [
+    "文化部藝文活動",
+    "WeKenGo 週末去哪玩"
+   ]
+  },
+  {
+   "category": "博物館",
+   "name": "國家圖書館",
+   "url": "https://www.ncl.edu.tw/",
+   "region": "台北",
+   "auto": true
+  },
+  {
+   "category": "博物館",
+   "name": "國立臺灣圖書館",
+   "url": "https://www.ntl.edu.tw/",
+   "region": "台北",
+   "auto": true
+  },
+  {
+   "category": "博物館",
+   "name": "臺北二二八紀念館",
+   "url": "https://228memorialmuseum.gov.taipei/",
+   "region": "台北",
+   "auto": true
+  },
+  {
+   "category": "博物館",
+   "name": "臺北市立文獻館",
+   "url": "https://www.chr.gov.taipei/",
+   "region": "台北",
+   "auto": true
+  },
+  {
+   "category": "博物館",
+   "name": "國立臺灣科技大學",
+   "url": "https://www.ntust.edu.tw/",
+   "region": "台北"
+  },
+  {
+   "category": "博物館",
+   "name": "國立海洋科技博物館（台北）",
+   "url": "https://www.nmmst.gov.tw/",
+   "region": "台北",
+   "via": [
+    "臺北市立動物園"
+   ]
+  },
+  {
+   "category": "博物館",
+   "name": "袖珍博物館",
+   "url": "https://www.mmot.com.tw/",
+   "region": "台北",
+   "auto": true
+  },
+  {
+   "category": "博物館",
+   "name": "順益台灣原住民博物館",
+   "url": "https://www.museum.org.tw/",
+   "region": "台北"
+  },
+  {
+   "category": "博物館",
+   "name": "奇美博物館台北",
+   "url": "https://www.chimeimuseum.org/",
+   "region": "台北",
+   "auto": true
+  },
+  {
+   "category": "博物館",
+   "name": "新北市藝文中心",
+   "url": "https://www.culture.ntpc.gov.tw/",
+   "region": "台北",
+   "auto": true
+  },
+  {
+   "category": "博物館",
+   "name": "臺灣博物館南門園區",
+   "url": "https://www.ntm.gov.tw/",
+   "region": "台北"
+  },
+  {
+   "category": "博物館",
+   "name": "國立臺灣大學",
+   "url": "https://www.ntu.edu.tw/",
+   "region": "台北",
+   "auto": true
+  },
+  {
+   "category": "博物館",
+   "name": "國立臺北大學",
+   "url": "https://www.ntpu.edu.tw/",
+   "region": "台北",
+   "auto": true
+  },
+  {
+   "category": "博物館",
+   "name": "臺北市立大學",
+   "url": "https://www.utaipei.edu.tw/",
+   "region": "台北"
+  },
+  {
+   "category": "博物館",
+   "name": "東吳大學",
+   "url": "https://www.scu.edu.tw/",
+   "region": "台北",
+   "via": [
+    "OPENTIX"
+   ]
+  },
+  {
+   "category": "博物館",
+   "name": "世新大學",
+   "url": "https://www.shu.edu.tw/",
+   "region": "台北",
+   "auto": true
+  },
+  {
+   "category": "博物館",
+   "name": "實踐大學",
+   "url": "https://www.usc.edu.tw/",
+   "region": "台北",
+   "via": [
+    "各單位網站",
+    "華山1914文化創意產業園區"
+   ]
+  },
+  {
+   "category": "博物館",
+   "name": "中國文化大學",
+   "url": "https://www.pccu.edu.tw/",
+   "region": "台北",
+   "via": [
+    "非池中藝術網",
+    "WeKenGo 週末去哪玩"
+   ]
+  },
+  {
+   "category": "博物館",
+   "name": "國立臺北科技大學",
+   "url": "https://www.ntut.edu.tw/",
+   "region": "台北",
+   "via": [
+    "WeKenGo 週末去哪玩",
+    "南投縣立圖書館"
+   ]
+  },
+  {
+   "category": "展演空間",
+   "name": "新北市藝文中心演藝廳",
+   "url": "https://www.culture.ntpc.gov.tw/",
+   "region": "台北",
+   "via": [
+    "WeKenGo 週末去哪玩",
+    "OPENTIX"
+   ]
+  },
+  {
+   "category": "展演空間",
+   "name": "台北電影節",
+   "url": "https://www.taipeiff.taipei/",
+   "region": "台北"
+  },
+  {
+   "category": "展演空間",
+   "name": "臺灣國際紀錄片影展",
+   "url": "https://www.tidf.org.tw/",
+   "region": "台北",
+   "auto": true
+  },
+  {
+   "category": "展演空間",
+   "name": "金馬影展",
+   "url": "https://www.goldenhorse.org.tw/",
+   "region": "台北"
+  },
+  {
+   "category": "展演空間",
+   "name": "台北國際書展",
+   "url": "https://www.tibe.org.tw/",
+   "region": "台北",
+   "auto": true
+  },
+  {
+   "category": "市府機關",
+   "name": "新北市政府觀光旅遊局",
+   "url": "https://tour.ntpc.gov.tw/",
+   "region": "台北",
+   "via": [
+    "新北市觀光旅遊網",
+    "苗栗縣政府文化觀光局"
+   ]
+  },
+  {
+   "category": "市府機關",
+   "name": "新北市政府新聞局",
+   "url": "https://www.info.ntpc.gov.tw/",
+   "region": "台北"
+  },
+  {
+   "category": "市府機關",
+   "name": "新北市政府環境保護局",
+   "url": "https://www.epd.ntpc.gov.tw/",
+   "region": "台北",
+   "auto": true
+  },
+  {
+   "category": "市府機關",
+   "name": "新北市政府動物保護防疫處",
+   "url": "https://www.ahiqo.ntpc.gov.tw/",
+   "region": "台北"
+  },
+  {
+   "category": "市府機關",
+   "name": "新北市家庭教育中心",
+   "url": "https://ntpc.familyedu.moe.gov.tw/",
+   "region": "台北",
+   "auto": true
+  },
+  {
+   "category": "市府機關",
+   "name": "新北市政府經濟發展局",
+   "url": "https://www.economic.ntpc.gov.tw/",
+   "region": "台北",
+   "auto": true
+  },
+  {
+   "category": "市府機關",
+   "name": "新北市政府民政局",
+   "url": "https://www.ca.ntpc.gov.tw/",
+   "region": "台北",
+   "via": [
+    "臺北市民政局"
+   ]
+  },
+  {
+   "category": "市府機關",
+   "name": "新北市政府社會局親子館",
+   "url": "https://www.sw.ntpc.gov.tw/",
+   "region": "台北"
+  },
+  {
+   "category": "市府機關",
+   "name": "臺北市政府觀光傳播局",
+   "url": "https://www.travel.taipei/",
+   "region": "台北",
+   "via": [
+    "臺北旅遊網"
+   ]
+  },
+  {
+   "category": "市府機關",
+   "name": "臺北市政府衛生局",
+   "url": "https://health.gov.taipei/",
+   "region": "台北",
+   "auto": true
+  },
+  {
+   "category": "市府機關",
+   "name": "臺北市政府工務局水利處",
+   "url": "https://heo.gov.taipei/",
+   "region": "台北",
+   "auto": true
+  },
+  {
+   "category": "市府機關",
+   "name": "臺北市政府交通局",
+   "url": "https://www.dot.gov.taipei/",
+   "region": "台北",
+   "auto": true
+  },
+  {
+   "category": "社區大學",
+   "name": "臺北市北投社區大學",
+   "url": "https://www.btcc.org.tw/",
+   "region": "台北"
+  },
+  {
+   "category": "社區大學",
+   "name": "新北市永和社區大學",
+   "url": "https://www.ycc.org.tw/",
+   "region": "台北",
+   "auto": true
+  },
+  {
+   "category": "運動中心",
+   "name": "新北市板橋國民運動中心",
+   "url": "https://www.bqsports.com.tw/",
+   "region": "台北"
+  },
+  {
+   "category": "運動中心",
+   "name": "新北市新莊國民運動中心",
+   "url": "https://www.xzsports.com.tw/",
+   "region": "台北"
+  },
+  {
+   "category": "公園休閒",
+   "name": "大安森林公園",
+   "url": "https://www.travel.taipei/",
+   "region": "台北",
+   "via": [
+    "Eventbrite"
+   ]
+  },
+  {
+   "category": "公園休閒",
+   "name": "花博公園・爭艷館",
+   "url": "https://www.travel.taipei/",
+   "region": "台北",
+   "via": [
+    "WeKenGo 週末去哪玩",
+    "Luma"
+   ]
+  },
+  {
+   "category": "公園休閒",
+   "name": "華中露營場",
+   "url": "https://www.travel.taipei/",
+   "region": "台北"
+  },
+  {
+   "category": "公園休閒",
+   "name": "碧潭風景區",
+   "url": "https://newtaipei.travel/",
+   "region": "台北",
+   "via": [
+    "觀光署活動"
+   ]
+  },
+  {
+   "category": "公園休閒",
+   "name": "新北大都會公園",
+   "url": "https://newtaipei.travel/",
+   "region": "台北",
+   "via": [
+    "WeKenGo 週末去哪玩"
+   ]
+  },
+  {
+   "category": "公園休閒",
+   "name": "板橋 新北耶誕城",
+   "url": "https://newtaipei.travel/",
+   "region": "台北",
+   "via": [
+    "WeKenGo 週末去哪玩",
+    "觀光署活動"
+   ]
+  },
+  {
+   "category": "公園休閒",
+   "name": "四四南村・信義區",
+   "url": "https://www.travel.taipei/",
+   "region": "台北"
+  },
+  {
+   "category": "公園休閒",
+   "name": "迪化街・大稻埕",
+   "url": "https://www.travel.taipei/",
+   "region": "台北",
+   "via": [
+    "WeKenGo 週末去哪玩",
+    "各單位網站"
+   ]
+  },
+  {
+   "category": "公園休閒",
+   "name": "北投公園",
+   "url": "https://www.travel.taipei/",
+   "region": "台北",
+   "via": [
+    "臺北市立圖書館",
+    "WeKenGo 週末去哪玩"
+   ]
+  },
+  {
+   "category": "平台",
+   "name": "KKTIX 台北",
+   "url": "https://kktix.com/events?search=%E5%8F%B0%E5%8C%97",
+   "region": "台北",
+   "auto": true
+  },
+  {
+   "category": "平台",
+   "name": "Accupass 活動通（台北）",
+   "url": "https://www.accupass.com/search?l=taipei",
+   "region": "台北",
+   "auto": true
+  },
+  {
+   "category": "平台",
+   "name": "WeKenGo 週末去哪玩（台北）",
+   "url": "https://wekengo.tw/?city=taipei",
+   "region": "台北",
+   "auto": true
+  },
+  {
    "category": "市府機關",
    "name": "基隆市政府（活動訊息）",
    "url": "https://www.klcg.gov.tw/tw/klcg1/3169.html",
@@ -1976,7 +2349,8 @@
    "category": "市府機關",
    "name": "基隆旅遊網",
    "url": "https://travel.klcg.gov.tw/",
-   "region": "基隆"
+   "region": "基隆",
+   "auto": true
   },
   {
    "category": "市府機關",
@@ -1988,7 +2362,8 @@
    "category": "市府機關",
    "name": "基隆市立體育場",
    "url": "https://www.stadium.klcg.gov.tw/",
-   "region": "基隆"
+   "region": "基隆",
+   "auto": true
   },
   {
    "category": "市府機關",
@@ -2000,7 +2375,8 @@
    "category": "市府機關",
    "name": "基隆市動物保護防疫所",
    "url": "https://www.klaphio.klcg.gov.tw/",
-   "region": "基隆"
+   "region": "基隆",
+   "auto": true
   },
   {
    "category": "市府機關",
@@ -2086,18 +2462,14 @@
    "name": "基隆美術館",
    "url": "https://klctb.klcg.gov.tw/News3.aspx?n=8969&sms=12510",
    "region": "基隆",
-   "via": [
-    "WeKenGo 週末去哪玩"
-   ]
+   "auto": true
   },
   {
    "category": "藝文場館",
    "name": "基隆市文化中心",
    "url": "https://klctb.klcg.gov.tw/Default.aspx",
    "region": "基隆",
-   "via": [
-    "文化部藝文活動"
-   ]
+   "auto": true
   },
   {
    "category": "藝文場館",
@@ -2109,13 +2481,15 @@
    "category": "藝文場館",
    "name": "基隆要塞司令官邸",
    "url": "https://klctb.klcg.gov.tw/",
-   "region": "基隆"
+   "region": "基隆",
+   "auto": true
   },
   {
    "category": "藝文場館",
    "name": "國立臺灣海洋大學",
    "url": "https://www.ntou.edu.tw/",
-   "region": "基隆"
+   "region": "基隆",
+   "auto": true
   },
   {
    "category": "藝文場館",
@@ -2154,7 +2528,8 @@
    "category": "觀光休閒",
    "name": "基隆港（臺灣港務公司）",
    "url": "https://kl.twport.com.tw/",
-   "region": "基隆"
+   "region": "基隆",
+   "auto": true
   },
   {
    "category": "觀光休閒",
@@ -2184,56 +2559,57 @@
    "category": "節慶活動",
    "name": "基隆國際海洋老鷹嘉年華",
    "url": "https://klctb.klcg.gov.tw/News3.aspx?n=7656&sms=12510",
-   "region": "基隆"
+   "region": "基隆",
+   "auto": true
   },
   {
    "category": "節慶活動",
    "name": "基隆潮藝術",
    "url": "https://klctb.klcg.gov.tw/News3.aspx?n=7641&sms=12510",
-   "region": "基隆"
+   "region": "基隆",
+   "auto": true
   },
   {
    "category": "節慶活動",
    "name": "基隆年終晚會",
    "url": "https://klctb.klcg.gov.tw/News3.aspx?n=7642&sms=12510",
    "region": "基隆",
-   "via": [
-    "中正區公所",
-    "WeKenGo 週末去哪玩"
-   ]
+   "auto": true
   },
   {
    "category": "節慶活動",
    "name": "基隆仲夏樂集",
    "url": "https://klctb.klcg.gov.tw/News3.aspx?n=7650&sms=12510",
-   "region": "基隆"
+   "region": "基隆",
+   "auto": true
   },
   {
    "category": "節慶活動",
    "name": "基隆好物市集",
    "url": "https://klctb.klcg.gov.tw/News3.aspx?n=7655&sms=12510",
-   "region": "基隆"
+   "region": "基隆",
+   "auto": true
   },
   {
    "category": "節慶活動",
    "name": "基隆眷村文化節",
    "url": "https://klctb.klcg.gov.tw/News3.aspx?n=7645&sms=12510",
-   "region": "基隆"
+   "region": "基隆",
+   "auto": true
   },
   {
    "category": "節慶活動",
    "name": "基隆城市劇場行動",
    "url": "https://klctb.klcg.gov.tw/News3.aspx?n=7649&sms=12510",
-   "region": "基隆"
+   "region": "基隆",
+   "auto": true
   },
   {
    "category": "節慶活動",
    "name": "淡蘭百年山徑",
    "url": "https://klctb.klcg.gov.tw/News3.aspx?n=8988&sms=12510",
    "region": "基隆",
-   "via": [
-    "基隆市文化觀光局"
-   ]
+   "auto": true
   },
   {
    "category": "商場百貨",
@@ -2272,7 +2648,8 @@
    "category": "市府機關",
    "name": "基隆市政府社會處",
    "url": "https://www.klcg.gov.tw/tw/social/",
-   "region": "基隆"
+   "region": "基隆",
+   "auto": true
   },
   {
    "category": "市府機關",
@@ -2297,7 +2674,8 @@
    "category": "市府機關",
    "name": "基隆市原住民族事務",
    "url": "https://www.klcg.gov.tw/",
-   "region": "基隆"
+   "region": "基隆",
+   "auto": true
   },
   {
    "category": "市府機關",
@@ -2423,9 +2801,7 @@
    "name": "基隆市家庭教育中心",
    "url": "https://kl.familyedu.moe.gov.tw/",
    "region": "基隆",
-   "via": [
-    "基隆家庭教育中心"
-   ]
+   "auto": true
   },
   {
    "category": "平台",
@@ -2468,9 +2844,7 @@
    "name": "新竹市立動物園",
    "url": "https://zoo.hccg.gov.tw/",
    "region": "新竹",
-   "via": [
-    "新竹市公共圖書館"
-   ]
+   "auto": true
   },
   {
    "category": "市府機關",
@@ -2483,7 +2857,8 @@
    "category": "市府機關",
    "name": "新竹市政府社會處",
    "url": "https://www.hccg.gov.tw/",
-   "region": "新竹"
+   "region": "新竹",
+   "auto": true
   },
   {
    "category": "市府機關",
@@ -2526,15 +2901,14 @@
    "name": "新竹縣藝文活動資訊網",
    "url": "https://event.hchcc.gov.tw/",
    "region": "新竹",
-   "via": [
-    "WeKenGo 週末去哪玩"
-   ]
+   "auto": true
   },
   {
    "category": "市府機關",
    "name": "新竹縣旅遊網",
    "url": "https://travel.hsinchu.gov.tw/",
-   "region": "新竹"
+   "region": "新竹",
+   "auto": true
   },
   {
    "category": "市府機關",
@@ -2553,7 +2927,8 @@
    "category": "市府機關",
    "name": "新竹縣體育場",
    "url": "https://www.hsinchu.gov.tw/",
-   "region": "新竹"
+   "region": "新竹",
+   "auto": true
   },
   {
    "category": "區公所",
@@ -2578,10 +2953,7 @@
    "name": "新竹市美術館",
    "url": "https://culture.hccg.gov.tw/",
    "region": "新竹",
-   "via": [
-    "新竹縣政府文化局",
-    "WeKenGo 週末去哪玩"
-   ]
+   "auto": true
   },
   {
    "category": "藝文場館",
@@ -2643,7 +3015,8 @@
    "category": "藝文場館",
    "name": "新竹縣美術館",
    "url": "https://www.hchcc.gov.tw/",
-   "region": "新竹"
+   "region": "新竹",
+   "auto": true
   },
   {
    "category": "藝文場館",
@@ -2699,7 +3072,8 @@
    "category": "藝文場館",
    "name": "新竹科學園區（竹科）",
    "url": "https://www.sipa.gov.tw/",
-   "region": "新竹"
+   "region": "新竹",
+   "auto": true
   },
   {
    "category": "藝文場館",
@@ -2878,7 +3252,8 @@
    "category": "節慶活動",
    "name": "新竹縣星夜季",
    "url": "https://travel.hsinchu.gov.tw/Event/2026starrynightfestival",
-   "region": "新竹"
+   "region": "新竹",
+   "auto": true
   },
   {
    "category": "平台",
@@ -2913,16 +3288,14 @@
    "name": "五峰鄉公所",
    "url": "https://wufeng.hsinchu.gov.tw/",
    "region": "新竹",
-   "via": [
-    "文化部藝文活動",
-    "WeKenGo 週末去哪玩"
-   ]
+   "auto": true
   },
   {
    "category": "區公所",
    "name": "寶山鄉公所",
    "url": "https://baoshan.hsinchu.gov.tw/",
-   "region": "新竹"
+   "region": "新竹",
+   "auto": true
   },
   {
    "category": "區公所",
@@ -2937,13 +3310,15 @@
    "category": "區公所",
    "name": "峨眉鄉公所",
    "url": "https://emei.hsinchu.gov.tw/",
-   "region": "新竹"
+   "region": "新竹",
+   "auto": true
   },
   {
    "category": "區公所",
    "name": "新埔鎮公所",
    "url": "https://xinpu.hsinchu.gov.tw/",
-   "region": "新竹"
+   "region": "新竹",
+   "auto": true
   },
   {
    "category": "區公所",
@@ -2958,7 +3333,8 @@
    "category": "區公所",
    "name": "橫山鄉公所",
    "url": "https://hengshan.hsinchu.gov.tw/",
-   "region": "新竹"
+   "region": "新竹",
+   "auto": true
   },
   {
    "category": "區公所",
@@ -2966,8 +3342,8 @@
    "url": "https://www.zhubei.gov.tw/",
    "region": "新竹",
    "via": [
-    "WeKenGo 週末去哪玩",
-    "新竹縣政府客家事務處"
+    "各單位網站",
+    "WeKenGo 週末去哪玩"
    ]
   },
   {
@@ -2975,29 +3351,21 @@
    "name": "竹東鎮公所",
    "url": "https://zhudong.hsinchu.gov.tw/",
    "region": "新竹",
-   "via": [
-    "WeKenGo 週末去哪玩",
-    "OPENTIX"
-   ]
+   "auto": true
   },
   {
    "category": "區公所",
    "name": "芎林鄉公所",
    "url": "https://qionglin.hsinchu.gov.tw/",
    "region": "新竹",
-   "via": [
-    "WeKenGo 週末去哪玩",
-    "KKTIX"
-   ]
+   "auto": true
   },
   {
    "category": "區公所",
    "name": "關西鎮公所",
    "url": "https://guanxi.hsinchu.gov.tw/",
    "region": "新竹",
-   "via": [
-    "WeKenGo 週末去哪玩"
-   ]
+   "auto": true
   },
   {
    "category": "市府機關",
@@ -3025,16 +3393,14 @@
    "name": "宜蘭縣立圖書館",
    "url": "https://www.ilccb.gov.tw/",
    "region": "宜蘭",
-   "via": [
-    "臺中市立圖書館",
-    "WeKenGo 週末去哪玩"
-   ]
+   "auto": true
   },
   {
    "category": "市府機關",
    "name": "宜蘭縣政府社會處",
    "url": "https://www.e-land.gov.tw/",
-   "region": "宜蘭"
+   "region": "宜蘭",
+   "auto": true
   },
   {
    "category": "市府機關",
@@ -3053,7 +3419,8 @@
    "category": "藝文場館",
    "name": "蘭陽博物館",
    "url": "https://www.lym.gov.tw/",
-   "region": "宜蘭"
+   "region": "宜蘭",
+   "auto": true
   },
   {
    "category": "藝文場館",
@@ -3123,7 +3490,7 @@
    "region": "宜蘭",
    "via": [
     "宜蘭縣政府",
-    "WeKenGo 週末去哪玩"
+    "各單位網站"
    ]
   },
   {
@@ -3139,13 +3506,15 @@
    "category": "藝文場館",
    "name": "佛光大學",
    "url": "https://www.fgu.edu.tw/",
-   "region": "宜蘭"
+   "region": "宜蘭",
+   "auto": true
   },
   {
    "category": "節慶活動",
    "name": "宜蘭國際童玩藝術節",
    "url": "https://www.yicfff.tw/",
-   "region": "宜蘭"
+   "region": "宜蘭",
+   "auto": true
   },
   {
    "category": "節慶活動",
@@ -3160,7 +3529,7 @@
    "region": "宜蘭",
    "via": [
     "宜蘭縣政府",
-    "WeKenGo 週末去哪玩"
+    "各單位網站"
    ]
   },
   {
@@ -3173,7 +3542,10 @@
    "category": "觀光休閒",
    "name": "冬山河親水公園",
    "url": "https://www.e-land.gov.tw/",
-   "region": "宜蘭"
+   "region": "宜蘭",
+   "via": [
+    "各單位網站"
+   ]
   },
   {
    "category": "觀光休閒",
@@ -3294,19 +3666,14 @@
    "name": "羅東鎮公所",
    "url": "https://www.lotong.gov.tw/",
    "region": "宜蘭",
-   "via": [
-    "WeKenGo 週末去哪玩",
-    "臺中市立圖書館"
-   ]
+   "auto": true
   },
   {
    "category": "區公所",
    "name": "蘇澳鎮公所",
    "url": "https://www.suao.gov.tw/",
    "region": "宜蘭",
-   "via": [
-    "WeKenGo 週末去哪玩"
-   ]
+   "auto": true
   },
   {
    "category": "區公所",
@@ -3318,7 +3685,8 @@
    "category": "區公所",
    "name": "員山鄉公所",
    "url": "https://www.yuanshan.gov.tw/",
-   "region": "宜蘭"
+   "region": "宜蘭",
+   "auto": true
   },
   {
    "category": "區公所",
@@ -3353,7 +3721,8 @@
    "category": "市府機關",
    "name": "苗栗縣政府客家事務處",
    "url": "https://www.miaoli.gov.tw/",
-   "region": "苗栗"
+   "region": "苗栗",
+   "auto": true
   },
   {
    "category": "市府機關",
@@ -3366,10 +3735,7 @@
    "name": "苗栗縣立圖書館",
    "url": "https://www.mlc.gov.tw/",
    "region": "苗栗",
-   "via": [
-    "文化部藝文活動",
-    "WeKenGo 週末去哪玩"
-   ]
+   "auto": true
   },
   {
    "category": "市府機關",
@@ -3400,8 +3766,8 @@
    "url": "https://www.mlc.gov.tw/",
    "region": "苗栗",
    "via": [
-    "WeKenGo 週末去哪玩",
-    "文化部藝文活動"
+    "各單位網站",
+    "WeKenGo 週末去哪玩"
    ]
   },
   {
@@ -3409,10 +3775,7 @@
    "name": "苗栗縣客家文化園區",
    "url": "https://thcdc.hakka.gov.tw/",
    "region": "苗栗",
-   "via": [
-    "文化部藝文活動",
-    "臺北市政府教育局"
-   ]
+   "auto": true
   },
   {
    "category": "藝文場館",
@@ -3431,7 +3794,8 @@
    "category": "藝文場館",
    "name": "國立聯合大學",
    "url": "https://www.nuu.edu.tw/",
-   "region": "苗栗"
+   "region": "苗栗",
+   "auto": true
   },
   {
    "category": "節慶活動",
@@ -3467,7 +3831,8 @@
    "category": "觀光休閒",
    "name": "苗栗觀光旅遊網",
    "url": "https://miaolitravel.net/",
-   "region": "苗栗"
+   "region": "苗栗",
+   "auto": true
   },
   {
    "category": "觀光休閒",
@@ -3475,6 +3840,7 @@
    "url": "https://www.mlc.gov.tw/",
    "region": "苗栗",
    "via": [
+    "各單位網站",
     "WeKenGo 週末去哪玩"
    ]
   },
@@ -3490,7 +3856,8 @@
    "url": "https://www.mlc.gov.tw/",
    "region": "苗栗",
    "via": [
-    "WeKenGo 週末去哪玩"
+    "WeKenGo 週末去哪玩",
+    "各單位網站"
    ]
   },
   {
@@ -3535,9 +3902,7 @@
    "name": "飛牛牧場",
    "url": "https://www.flyingcow.com.tw/",
    "region": "苗栗",
-   "via": [
-    "WeKenGo 週末去哪玩"
-   ]
+   "auto": true
   },
   {
    "category": "觀光休閒",
@@ -3571,38 +3936,28 @@
    "name": "三灣鄉公所",
    "url": "https://www.sanwan.gov.tw/",
    "region": "苗栗",
-   "via": [
-    "集集鎮公所",
-    "WeKenGo 週末去哪玩"
-   ]
+   "auto": true
   },
   {
    "category": "區公所",
    "name": "三義鄉公所",
    "url": "https://www.sanyi.gov.tw/",
    "region": "苗栗",
-   "via": [
-    "WeKenGo 週末去哪玩",
-    "文化部藝文活動"
-   ]
+   "auto": true
   },
   {
    "category": "區公所",
    "name": "公館鄉公所",
    "url": "https://www.kungkuan.gov.tw/",
    "region": "苗栗",
-   "via": [
-    "文化部藝文活動"
-   ]
+   "auto": true
   },
   {
    "category": "區公所",
    "name": "卓蘭鎮公所",
    "url": "https://www.juolan.gov.tw/",
    "region": "苗栗",
-   "via": [
-    "文化部藝文活動"
-   ]
+   "auto": true
   },
   {
    "category": "區公所",
@@ -3614,101 +3969,92 @@
    "category": "區公所",
    "name": "大湖鄉公所",
    "url": "https://www.dahu.gov.tw/",
-   "region": "苗栗"
+   "region": "苗栗",
+   "auto": true
   },
   {
    "category": "區公所",
    "name": "後龍鎮公所",
    "url": "https://www.houlong.gov.tw/",
    "region": "苗栗",
-   "via": [
-    "WeKenGo 週末去哪玩"
-   ]
+   "auto": true
   },
   {
    "category": "區公所",
    "name": "泰安鄉公所",
    "url": "https://www.taian.gov.tw/",
-   "region": "苗栗"
+   "region": "苗栗",
+   "auto": true
   },
   {
    "category": "區公所",
    "name": "獅潭鄉公所",
    "url": "https://www.stan.gov.tw/",
-   "region": "苗栗"
+   "region": "苗栗",
+   "auto": true
   },
   {
    "category": "區公所",
    "name": "竹南鎮公所",
    "url": "https://www.chunan.gov.tw/",
-   "region": "苗栗"
+   "region": "苗栗",
+   "auto": true
   },
   {
    "category": "區公所",
    "name": "苑裡鎮公所",
    "url": "https://www.yuanli.gov.tw/",
-   "region": "苗栗"
+   "region": "苗栗",
+   "auto": true
   },
   {
    "category": "區公所",
    "name": "苗栗市公所",
    "url": "https://www.mlcg.gov.tw/",
    "region": "苗栗",
-   "via": [
-    "WeKenGo 週末去哪玩"
-   ]
+   "auto": true
   },
   {
    "category": "區公所",
    "name": "西湖鄉公所",
    "url": "https://www.xihu.gov.tw/",
-   "region": "苗栗"
+   "region": "苗栗",
+   "auto": true
   },
   {
    "category": "區公所",
    "name": "通霄鎮公所",
    "url": "https://www.tungshiau.gov.tw/",
    "region": "苗栗",
-   "via": [
-    "WeKenGo 週末去哪玩"
-   ]
+   "auto": true
   },
   {
    "category": "區公所",
    "name": "造橋鄉公所",
    "url": "https://www.tch.gov.tw/",
    "region": "苗栗",
-   "via": [
-    "苗栗縣政府文化觀光局"
-   ]
+   "auto": true
   },
   {
    "category": "區公所",
    "name": "銅鑼鄉公所",
    "url": "https://www.tongluo.gov.tw/",
    "region": "苗栗",
-   "via": [
-    "臺北市政府教育局"
-   ]
+   "auto": true
   },
   {
    "category": "區公所",
    "name": "頭份市公所",
    "url": "https://www.toufen.gov.tw/",
    "region": "苗栗",
-   "via": [
-    "WeKenGo 週末去哪玩",
-    "文化部藝文活動"
-   ]
+   "auto": true
   },
   {
    "category": "區公所",
    "name": "頭屋鄉公所",
    "url": "https://www.touwu.gov.tw/",
    "region": "苗栗",
-   "via": [
-    "WeKenGo 週末去哪玩"
-   ]
+   "auto": true
   },
   {
    "category": "市府機關",
@@ -3729,34 +4075,35 @@
    "name": "臺中市政府文化局",
    "url": "https://www.culture.taichung.gov.tw/",
    "region": "台中",
-   "via": [
-    "WeKenGo 週末去哪玩",
-    "文化部藝文活動"
-   ]
+   "auto": true
   },
   {
    "category": "市府機關",
    "name": "臺中市政府新聞局",
    "url": "https://www.news.taichung.gov.tw/",
-   "region": "台中"
+   "region": "台中",
+   "auto": true
   },
   {
    "category": "市府機關",
    "name": "臺中市政府社會局",
    "url": "https://www.society.taichung.gov.tw/",
-   "region": "台中"
+   "region": "台中",
+   "auto": true
   },
   {
    "category": "市府機關",
    "name": "臺中市政府教育局",
    "url": "https://www.tc.edu.tw/",
-   "region": "台中"
+   "region": "台中",
+   "auto": true
   },
   {
    "category": "市府機關",
    "name": "臺中市政府經濟發展局",
    "url": "https://www.economic.taichung.gov.tw/",
-   "region": "台中"
+   "region": "台中",
+   "auto": true
   },
   {
    "category": "市府機關",
@@ -3795,10 +4142,7 @@
    "name": "臺中國家歌劇院",
    "url": "https://www.npac-ntt.org/",
    "region": "台中",
-   "via": [
-    "OPENTIX",
-    "WeKenGo 週末去哪玩"
-   ]
+   "auto": true
   },
   {
    "category": "藝文場館",
@@ -3819,10 +4163,7 @@
    "name": "國立臺灣交響樂團",
    "url": "https://www.ntso.gov.tw/",
    "region": "台中",
-   "via": [
-    "OPENTIX",
-    "WeKenGo 週末去哪玩"
-   ]
+   "auto": true
   },
   {
    "category": "藝文場館",
@@ -3840,8 +4181,8 @@
    "url": "https://www.culture.taichung.gov.tw/",
    "region": "台中",
    "via": [
-    "WeKenGo 週末去哪玩",
-    "OPENTIX"
+    "OPENTIX",
+    "WeKenGo 週末去哪玩"
    ]
   },
   {
@@ -3850,8 +4191,8 @@
    "url": "https://www.culture.taichung.gov.tw/",
    "region": "台中",
    "via": [
-    "WeKenGo 週末去哪玩",
-    "OPENTIX"
+    "臺中市政府",
+    "WeKenGo 週末去哪玩"
    ]
   },
   {
@@ -3861,7 +4202,7 @@
    "region": "台中",
    "via": [
     "WeKenGo 週末去哪玩",
-    "觀光署活動"
+    "臺中市政府"
    ]
   },
   {
@@ -3870,8 +4211,8 @@
    "url": "https://www.culture.taichung.gov.tw/",
    "region": "台中",
    "via": [
-    "WeKenGo 週末去哪玩",
-    "文化部藝文活動"
+    "臺中市政府",
+    "WeKenGo 週末去哪玩"
    ]
   },
   {
@@ -3906,7 +4247,8 @@
    "category": "藝文場館",
    "name": "臺中世貿中心",
    "url": "https://www.wtctxg.org.tw/",
-   "region": "台中"
+   "region": "台中",
+   "auto": true
   },
   {
    "category": "藝文場館",
@@ -3921,6 +4263,7 @@
    "url": "https://www.thu.edu.tw/",
    "region": "台中",
    "via": [
+    "臺中市政府",
     "KKTIX"
    ]
   },
@@ -3929,9 +4272,7 @@
    "name": "逢甲大學",
    "url": "https://www.fcu.edu.tw/",
    "region": "台中",
-   "via": [
-    "WeKenGo 週末去哪玩"
-   ]
+   "auto": true
   },
   {
    "category": "藝文場館",
@@ -3981,7 +4322,7 @@
    "region": "台中",
    "via": [
     "WeKenGo 週末去哪玩",
-    "觀光署活動"
+    "各單位網站"
    ]
   },
   {
@@ -3991,7 +4332,7 @@
    "region": "台中",
    "via": [
     "WeKenGo 週末去哪玩",
-    "臺中觀光旅遊網"
+    "臺中市政府"
    ]
   },
   {
@@ -4030,7 +4371,8 @@
    "url": "https://taichung.travel/",
    "region": "台中",
    "via": [
-    "WeKenGo 週末去哪玩"
+    "WeKenGo 週末去哪玩",
+    "各單位網站"
    ]
   },
   {
@@ -4122,53 +4464,50 @@
    "category": "區公所",
    "name": "中區公所（台中）",
    "url": "https://www.central.taichung.gov.tw/",
-   "region": "台中"
+   "region": "台中",
+   "auto": true
   },
   {
    "category": "區公所",
    "name": "東區公所（台中）",
    "url": "https://www.east.taichung.gov.tw/",
-   "region": "台中"
+   "region": "台中",
+   "auto": true
   },
   {
    "category": "區公所",
    "name": "南區公所（台中）",
    "url": "https://www.south.taichung.gov.tw/",
-   "region": "台中"
+   "region": "台中",
+   "auto": true
   },
   {
    "category": "區公所",
    "name": "北區公所（台中）",
    "url": "https://www.north.taichung.gov.tw/",
-   "region": "台中"
+   "region": "台中",
+   "auto": true
   },
   {
    "category": "區公所",
    "name": "北屯區公所（台中）",
    "url": "https://www.beitun.taichung.gov.tw/",
    "region": "台中",
-   "via": [
-    "WeKenGo 週末去哪玩"
-   ]
+   "auto": true
   },
   {
    "category": "區公所",
    "name": "西屯區公所（台中）",
    "url": "https://www.xitun.taichung.gov.tw/",
    "region": "台中",
-   "via": [
-    "WeKenGo 週末去哪玩"
-   ]
+   "auto": true
   },
   {
    "category": "區公所",
    "name": "南屯區公所（台中）",
    "url": "https://www.nantun.taichung.gov.tw/",
    "region": "台中",
-   "via": [
-    "觀光署活動",
-    "KKTIX"
-   ]
+   "auto": true
   },
   {
    "category": "區公所",
@@ -4183,13 +4522,15 @@
    "category": "區公所",
    "name": "大里區公所（台中）",
    "url": "https://www.dali.taichung.gov.tw/",
-   "region": "台中"
+   "region": "台中",
+   "auto": true
   },
   {
    "category": "區公所",
    "name": "烏日區公所（台中）",
    "url": "https://www.wuri.taichung.gov.tw/",
-   "region": "台中"
+   "region": "台中",
+   "auto": true
   },
   {
    "category": "區公所",
@@ -4201,19 +4542,22 @@
    "category": "區公所",
    "name": "石岡區公所（台中）",
    "url": "https://www.shigang.taichung.gov.tw/",
-   "region": "台中"
+   "region": "台中",
+   "auto": true
   },
   {
    "category": "區公所",
    "name": "東勢區公所（台中）",
    "url": "https://www.dongshi.taichung.gov.tw/",
-   "region": "台中"
+   "region": "台中",
+   "auto": true
   },
   {
    "category": "區公所",
    "name": "和平區公所（台中）",
    "url": "https://www.heping.taichung.gov.tw/",
-   "region": "台中"
+   "region": "台中",
+   "auto": true
   },
   {
    "category": "區公所",
@@ -4228,7 +4572,8 @@
    "category": "區公所",
    "name": "潭子區公所（台中）",
    "url": "https://www.tanzi.taichung.gov.tw/",
-   "region": "台中"
+   "region": "台中",
+   "auto": true
   },
   {
    "category": "區公所",
@@ -4249,37 +4594,38 @@
    "category": "區公所",
    "name": "大肚區公所（台中）",
    "url": "https://www.dadu.taichung.gov.tw/",
-   "region": "台中"
+   "region": "台中",
+   "via": [
+    "臺中市政府"
+   ]
   },
   {
    "category": "區公所",
    "name": "沙鹿區公所（台中）",
    "url": "https://www.shalu.taichung.gov.tw/",
    "region": "台中",
-   "via": [
-    "WeKenGo 週末去哪玩"
-   ]
+   "auto": true
   },
   {
    "category": "區公所",
    "name": "龍井區公所（台中）",
    "url": "https://www.longjing.taichung.gov.tw/",
-   "region": "台中"
+   "region": "台中",
+   "auto": true
   },
   {
    "category": "區公所",
    "name": "清水區公所（台中）",
    "url": "https://www.qingshui.taichung.gov.tw/",
-   "region": "台中"
+   "region": "台中",
+   "auto": true
   },
   {
    "category": "區公所",
    "name": "大甲區公所（台中）",
    "url": "https://www.dajia.taichung.gov.tw/",
    "region": "台中",
-   "via": [
-    "臺中市政府"
-   ]
+   "auto": true
   },
   {
    "category": "市府機關",
@@ -4307,10 +4653,7 @@
    "name": "彰化縣立圖書館",
    "url": "https://www.bocach.gov.tw/",
    "region": "彰化",
-   "via": [
-    "WeKenGo 週末去哪玩",
-    "彰化縣文化局"
-   ]
+   "auto": true
   },
   {
    "category": "市府機關",
@@ -4367,9 +4710,7 @@
    "name": "鹿港民俗文物館",
    "url": "https://tourism.chcg.gov.tw/",
    "region": "彰化",
-   "via": [
-    "文化部藝文活動"
-   ]
+   "auto": true
   },
   {
    "category": "藝文場館",
@@ -4389,7 +4730,8 @@
    "url": "https://www.ncue.edu.tw/",
    "region": "彰化",
    "via": [
-    "教育局"
+    "教育局",
+    "各單位網站"
    ]
   },
   {
@@ -4397,10 +4739,7 @@
    "name": "彰化月影燈季",
    "url": "https://www.chcg.gov.tw/",
    "region": "彰化",
-   "via": [
-    "彰化縣政府",
-    "WeKenGo 週末去哪玩"
-   ]
+   "auto": true
   },
   {
    "category": "節慶活動",
@@ -4446,8 +4785,8 @@
    "url": "https://tourism.chcg.gov.tw/",
    "region": "彰化",
    "via": [
-    "文化部藝文活動",
-    "WeKenGo 週末去哪玩"
+    "各單位網站",
+    "文化部藝文活動"
    ]
   },
   {
@@ -4474,6 +4813,7 @@
    "url": "https://tourism.chcg.gov.tw/",
    "region": "彰化",
    "via": [
+    "各單位網站",
     "文化部藝文活動"
    ]
   },
@@ -4516,9 +4856,7 @@
    "name": "二林鎮公所",
    "url": "https://www.chcg.gov.tw/TSO/erlin/",
    "region": "彰化",
-   "via": [
-    "文化部藝文活動"
-   ]
+   "auto": true
   },
   {
    "category": "區公所",
@@ -4526,6 +4864,7 @@
    "url": "https://www.chcg.gov.tw/TSO/ershui",
    "region": "彰化",
    "via": [
+    "各單位網站",
     "文化部藝文活動"
    ]
   },
@@ -4540,18 +4879,14 @@
    "name": "北斗鎮公所",
    "url": "https://www.chcg.gov.tw/TSO/beidou/",
    "region": "彰化",
-   "via": [
-    "文化部藝文活動"
-   ]
+   "auto": true
   },
   {
    "category": "區公所",
    "name": "和美鎮公所",
    "url": "https://www.chcg.gov.tw/TSO/hemei",
    "region": "彰化",
-   "via": [
-    "文化部藝文活動"
-   ]
+   "auto": true
   },
   {
    "category": "區公所",
@@ -4567,9 +4902,7 @@
    "name": "埔心鄉公所",
    "url": "https://www.chcg.gov.tw/TSO/puxin",
    "region": "彰化",
-   "via": [
-    "文化部藝文活動"
-   ]
+   "auto": true
   },
   {
    "category": "區公所",
@@ -4582,7 +4915,8 @@
    "category": "區公所",
    "name": "埤頭鄉公所",
    "url": "https://www.chcg.gov.tw/TSO/pitou/",
-   "region": "彰化"
+   "region": "彰化",
+   "auto": true
   },
   {
    "category": "區公所",
@@ -4604,9 +4938,7 @@
    "name": "彰化市公所",
    "url": "https://www.changhua.gov.tw/",
    "region": "彰化",
-   "via": [
-    "文化部藝文活動"
-   ]
+   "auto": true
   },
   {
    "category": "區公所",
@@ -4625,9 +4957,7 @@
    "name": "溪湖鎮公所",
    "url": "https://www.chcg.gov.tw/TSO/xihu/",
    "region": "彰化",
-   "via": [
-    "文化部藝文活動"
-   ]
+   "auto": true
   },
   {
    "category": "區公所",
@@ -4656,9 +4986,7 @@
    "name": "福興鄉公所",
    "url": "https://www.chcg.gov.tw/TSO/fuxing/",
    "region": "彰化",
-   "via": [
-    "WeKenGo 週末去哪玩"
-   ]
+   "auto": true
   },
   {
    "category": "區公所",
@@ -4676,7 +5004,8 @@
    "category": "區公所",
    "name": "線西鄉公所",
    "url": "https://www.chcg.gov.tw/TSO/xianxi/",
-   "region": "彰化"
+   "region": "彰化",
+   "auto": true
   },
   {
    "category": "區公所",
@@ -4689,24 +5018,21 @@
    "name": "花壇鄉公所",
    "url": "https://www.chcg.gov.tw/TSO/huatan",
    "region": "彰化",
-   "via": [
-    "文化部藝文活動"
-   ]
+   "auto": true
   },
   {
    "category": "區公所",
    "name": "芳苑鄉公所",
    "url": "https://www.chcg.gov.tw/TSO/fangyuan/",
-   "region": "彰化"
+   "region": "彰化",
+   "auto": true
   },
   {
    "category": "區公所",
    "name": "鹿港鎮公所",
    "url": "https://www.lukang.gov.tw/",
    "region": "彰化",
-   "via": [
-    "文化部藝文活動"
-   ]
+   "auto": true
   },
   {
    "category": "市府機關",
@@ -4751,9 +5077,7 @@
    "name": "南投縣文化局演藝廳",
    "url": "https://www.nthcc.gov.tw/",
    "region": "南投",
-   "via": [
-    "南投縣政府文化局"
-   ]
+   "auto": true
   },
   {
    "category": "藝文場館",
@@ -4819,13 +5143,15 @@
    "category": "藝文場館",
    "name": "埔里酒廠",
    "url": "https://www.ttl.com.tw/",
-   "region": "南投"
+   "region": "南投",
+   "auto": true
   },
   {
    "category": "節慶活動",
    "name": "日月潭花火音樂嘉年華",
    "url": "https://www.sunmoonlake.gov.tw/",
-   "region": "南投"
+   "region": "南投",
+   "auto": true
   },
   {
    "category": "節慶活動",
@@ -4837,13 +5163,17 @@
    "category": "節慶活動",
    "name": "南投世界茶業博覽會",
    "url": "https://travel.nantou.gov.tw/",
-   "region": "南投"
+   "region": "南投",
+   "auto": true
   },
   {
    "category": "觀光休閒",
    "name": "日月潭國家風景區",
    "url": "https://www.sunmoonlake.gov.tw/",
-   "region": "南投"
+   "region": "南投",
+   "via": [
+    "各單位網站"
+   ]
   },
   {
    "category": "觀光休閒",
@@ -4867,7 +5197,8 @@
    "category": "觀光休閒",
    "name": "妖怪村",
    "url": "https://www.mingshan.com.tw/",
-   "region": "南投"
+   "region": "南投",
+   "auto": true
   },
   {
    "category": "觀光休閒",
@@ -4908,7 +5239,7 @@
    "region": "南投",
    "via": [
     "文化部藝文活動",
-    "南投縣立圖書館"
+    "各單位網站"
    ]
   },
   {
@@ -4937,10 +5268,7 @@
    "name": "草屯鎮公所",
    "url": "https://www.tsaotun.gov.tw/",
    "region": "南投",
-   "via": [
-    "文化部藝文活動",
-    "WeKenGo 週末去哪玩"
-   ]
+   "auto": true
   },
   {
    "category": "區公所",
@@ -4967,10 +5295,7 @@
    "name": "仁愛鄉公所",
    "url": "https://www.renai.gov.tw/",
    "region": "南投",
-   "via": [
-    "WeKenGo 週末去哪玩",
-    "文化部藝文活動"
-   ]
+   "auto": true
   },
   {
    "category": "市府機關",
@@ -4996,7 +5321,8 @@
    "category": "市府機關",
    "name": "雲林縣觀光旅遊網",
    "url": "https://tour.yunlin.gov.tw/",
-   "region": "雲林"
+   "region": "雲林",
+   "auto": true
   },
   {
    "category": "市府機關",
@@ -5027,7 +5353,7 @@
    "region": "雲林",
    "via": [
     "OPENTIX",
-    "WeKenGo 週末去哪玩"
+    "各單位網站"
    ]
   },
   {
@@ -5040,16 +5366,15 @@
    "category": "藝文場館",
    "name": "國立虎尾科技大學",
    "url": "https://www.nfu.edu.tw/",
-   "region": "雲林"
+   "region": "雲林",
+   "auto": true
   },
   {
    "category": "藝文場館",
    "name": "國立雲林科技大學",
    "url": "https://www.yuntech.edu.tw/",
    "region": "雲林",
-   "via": [
-    "OPENTIX"
-   ]
+   "auto": true
   },
   {
    "category": "藝文場館",
@@ -5070,7 +5395,8 @@
    "category": "節慶活動",
    "name": "北港朝天宮迎媽祖",
    "url": "https://www.matsu.org.tw/",
-   "region": "雲林"
+   "region": "雲林",
+   "auto": true
   },
   {
    "category": "節慶活動",
@@ -5083,9 +5409,7 @@
    "name": "劍湖山世界",
    "url": "https://www.janfusun.com.tw/",
    "region": "雲林",
-   "via": [
-    "WeKenGo 週末去哪玩"
-   ]
+   "auto": true
   },
   {
    "category": "觀光休閒",
@@ -5102,7 +5426,8 @@
    "url": "https://tour.yunlin.gov.tw/",
    "region": "雲林",
    "via": [
-    "WeKenGo 週末去哪玩"
+    "WeKenGo 週末去哪玩",
+    "各單位網站"
    ]
   },
   {
@@ -5111,7 +5436,8 @@
    "url": "https://tour.yunlin.gov.tw/",
    "region": "雲林",
    "via": [
-    "WeKenGo 週末去哪玩"
+    "WeKenGo 週末去哪玩",
+    "各單位網站"
    ]
   },
   {

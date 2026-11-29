@@ -8,6 +8,7 @@ import { travel, ccms, afmc, babycare, water } from './sources/taoyuan.js';
 import { kktix, accupass, cycc, g11, wekengo, opentix } from './sources/platforms.js';
 import { tycgNews, taipeiNews, keelungNews, hsinchuNews, midNews, siteFeeds, library } from './sources/tycgnews.js';
 import { taichungGov, nthcc } from './sources/central.js';
+import { pageWatch } from './sources/pagewatch.js';
 import { hchcc, hccgCulture } from './sources/hsinchu.js';
 import { ntpcTravel, taichungTravel, necoast } from './sources/ntpc-coast.js';
 import { klctb, bocach, ilccb } from './sources/keelung.js';
@@ -22,7 +23,7 @@ const DATA = join(ROOT, 'data');
 
 // 排在前面的來源資料比較完整，重複時保留前面的
 // WeKenGo 放最後：同一個活動官方來源有的話，用官方的資料
-export const SOURCES = [travel, travelTaipei, huashan, songshan, tfam, tmc, clab, moca, twtc, nationalVenues, ntpcMuseums, hchcc, hccgCulture, nthcc, necoast, tourism, afmc, culture, ccms, babycare, water, cycc, g11, gloria, taimall, xpark, library, ntpcEvents, ntpcTravel, taichungGov, taichungTravel, opentix, kktix, indievox, accupass, artemperor, eventbrite, meetup, luma, tycgNews, taipeiNews, keelungNews, hsinchuNews, midNews, siteFeeds, klctb, bocach, ilccb, wekengo];
+export const SOURCES = [travel, travelTaipei, huashan, songshan, tfam, tmc, clab, moca, twtc, nationalVenues, ntpcMuseums, hchcc, hccgCulture, nthcc, necoast, tourism, afmc, culture, ccms, babycare, water, cycc, g11, gloria, taimall, xpark, library, ntpcEvents, ntpcTravel, taichungGov, taichungTravel, opentix, kktix, indievox, accupass, artemperor, eventbrite, meetup, luma, tycgNews, taipeiNews, keelungNews, hsinchuNews, midNews, siteFeeds, pageWatch, klctb, bocach, ilccb, wekengo];
 
 export const SEED = '2000-01-01T00:00:00.000Z';
 

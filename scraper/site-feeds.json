@@ -77,9 +77,72 @@
   "district": null
  },
  {
+  "site": "國立臺灣圖書館",
+  "region": "台北",
+  "url": "https://www.ntl.edu.tw/ntlapi/ntlFront/Rss/LatestNews",
+  "city": "臺北市",
+  "district": null
+ },
+ {
+  "site": "國家圖書館",
+  "region": "台北",
+  "url": "https://www.ncl.edu.tw/XMDoc/Rss?XsmSId=0Q035492311981014603",
+  "city": "臺北市",
+  "district": null
+ },
+ {
+  "site": "國家圖書館",
+  "region": "台北",
+  "url": "https://www.ncl.edu.tw/XMDoc/Rss?XsmSId=0Q035492423427467657",
+  "city": "臺北市",
+  "district": null
+ },
+ {
+  "site": "國家圖書館",
+  "region": "台北",
+  "url": "https://www.ncl.edu.tw/XCProduct/Rss?XsmSId=0Q035604894351531469",
+  "city": "臺北市",
+  "district": null
+ },
+ {
+  "site": "新北市家庭教育中心",
+  "region": "台北",
+  "url": "https://ntpc.familyedu.moe.gov.tw/rss.ashx?uid=3159&pid=3127",
+  "city": "新北市",
+  "district": null
+ },
+ {
+  "site": "臺北二二八紀念館",
+  "region": "台北",
+  "url": "https://228memorialmuseum.gov.taipei/OpenData.aspx?SN=9106168835105B66",
+  "city": "臺北市",
+  "district": null
+ },
+ {
   "site": "臺北小巨蛋",
   "region": "台北",
   "url": "https://www.arena.taipei/OpenData.aspx?SN=F282925F77E1B060",
+  "city": "臺北市",
+  "district": null
+ },
+ {
+  "site": "臺北市立文獻館",
+  "region": "台北",
+  "url": "https://www.chr.gov.taipei/OpenData.aspx?SN=0F97300A9D043937",
+  "city": "臺北市",
+  "district": null
+ },
+ {
+  "site": "臺北市立文獻館",
+  "region": "台北",
+  "url": "https://www.chr.gov.taipei/OpenData.aspx?SN=6A52BD738030FA60",
+  "city": "臺北市",
+  "district": null
+ },
+ {
+  "site": "臺北市立文獻館",
+  "region": "台北",
+  "url": "https://www.chr.gov.taipei/OpenData.aspx?SN=15B0F10D8ADBD180",
   "city": "臺北市",
   "district": null
  },
@@ -108,6 +171,34 @@
   "site": "臺北市政府",
   "region": "台北",
   "url": "https://www.gov.taipei/OpenData.aspx?SN=CF5DF99964D9DB8E",
+  "city": "臺北市",
+  "district": null
+ },
+ {
+  "site": "臺北市政府工務局水利處",
+  "region": "台北",
+  "url": "https://heo.gov.taipei/OpenData.aspx?SN=9DEC8BC72B628AB4",
+  "city": "臺北市",
+  "district": null
+ },
+ {
+  "site": "臺北市政府交通局",
+  "region": "台北",
+  "url": "https://dot.gov.taipei/OpenData.aspx?SN=80538E29C341F46F",
+  "city": "臺北市",
+  "district": null
+ },
+ {
+  "site": "臺北市政府交通局",
+  "region": "台北",
+  "url": "https://dot.gov.taipei/OpenData.aspx?SN=6A05CD3111F31D49",
+  "city": "臺北市",
+  "district": null
+ },
+ {
+  "site": "臺北市政府交通局",
+  "region": "台北",
+  "url": "https://dot.gov.taipei/OpenData.aspx?SN=081782A0013F46A4",
   "city": "臺北市",
   "district": null
  },
@@ -157,6 +248,13 @@
   "site": "臺北市政府教育局",
   "region": "台北",
   "url": "https://www.doe.gov.taipei/OpenData.aspx?SN=EAD443F4DC057FFB",
+  "city": "臺北市",
+  "district": null
+ },
+ {
+  "site": "臺北市政府衛生局",
+  "region": "台北",
+  "url": "https://health.gov.taipei/OpenData.aspx?SN=C1B717EC212F333F",
   "city": "臺北市",
   "district": null
  },

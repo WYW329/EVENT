@@ -16,7 +16,7 @@ const TAIPEI_AUTO = new Set([
   '華山1914文化創意產業園區', '松山文創園區', '臺北市立美術館', '臺北流行音樂中心', '空總臺灣當代文化實驗場 C-LAB', '臺北市立圖書館',
   '臺北市客家事務委員會', '臺北市立兒童新樂園', '臺北自來水園區', '新北市立十三行博物館', '新北市立黃金博物館', '新北市立淡水古蹟博物館',
   '林本源園邸', '新北市坪林茶業博物館', '新北市政府文化局', '台北世貿中心・南港展覽館', '臺北當代藝術館', '國立國父紀念館', '國立臺灣博物館',
-  '新北市觀光旅遊網（活動行事曆）', '東北角管理處（活動專區）', '非池中藝術網（展覽，含小畫廊）', 'iNDIEVOX（Live House 演出）', 'Eventbrite 台北', 'Meetup 台北', 'Luma 台北',
+  '新北市觀光旅遊網（活動行事曆）', '東北角管理處（活動專區）', 'KKTIX 台北', 'OPENTIX（台北）', 'Accupass 活動通（台北）', 'WeKenGo 週末去哪玩（台北）', '非池中藝術網（展覽，含小畫廊）', 'iNDIEVOX（Live House 演出）', 'Eventbrite 台北', 'Meetup 台北', 'Luma 台北',
 ]);
 
 const KEELUNG_AUTO = new Set([
@@ -42,14 +42,18 @@ const MID = [
 const FILE_OF = { 宜蘭: 'yilan', 苗栗: 'miaoli', 台中: 'taichung', 彰化: 'changhua', 南投: 'nantou', 雲林: 'yunlin' };
 
 // 自動找到 RSS 的網站（scraper/site-feeds.json）也算自動收錄
-const FEED_SITES = new Set(JSON.parse(await readFile('scraper/site-feeds.json', 'utf8').catch(() => '[]')).map((f) => `${f.region}|${f.site}`));
+const FEED_SITES = new Set([
+  ...JSON.parse(await readFile('scraper/site-feeds.json', 'utf8').catch(() => '[]')),
+  // 沒有 RSS、但讀得到消息列表的網站（scraper/page-lists.json）
+  ...JSON.parse(await readFile('scraper/page-lists.json', 'utf8').catch(() => '[]')),
+].map((f) => `${f.region}|${f.site}`));
 
 const readTsv = async (file, region = '台北', auto = TAIPEI_AUTO) => (await readFile(file, 'utf8')).split(/\r?\n/).filter((l) => l.trim() && !l.startsWith('#')).map((l) => {
   const [category, name, url, match] = l.split('\t');
   return { category, name, url, region, ...(match ? { match } : {}), ...(auto.has(name) || FEED_SITES.has(`${region}|${name}`) ? { auto: true } : {}) };
 });
 const taipeiRows = [];
-for (const r of [...(await readTsv('tools/sites-taipei.tsv')), ...(await readTsv('tools/sites-taipei-more.tsv')), ...(await readTsv('tools/sites-ntpc-coast.tsv'))]) {
+for (const r of [...(await readTsv('tools/sites-taipei.tsv')), ...(await readTsv('tools/sites-taipei-more.tsv')), ...(await readTsv('tools/sites-ntpc-coast.tsv')), ...(await readTsv('tools/sites-taipei-extra.tsv'))]) {
   if (!taipeiRows.some((x) => x.name === r.name)) taipeiRows.push(r);
 }
 const keelungRows = [];

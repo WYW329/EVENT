@@ -1,0 +1,1353 @@
+[
+ {
+  "site": "北區青少年活動中心（桃漾館）",
+  "region": "桃園",
+  "city": "桃園市",
+  "district": null,
+  "url": "https://ntyac.cyc.org.tw/news/0"
+ },
+ {
+  "site": "中央大學藝文中心",
+  "region": "桃園",
+  "city": "桃園市",
+  "district": null,
+  "url": "https://art.ncu.edu.tw/"
+ },
+ {
+  "site": "長庚大學",
+  "region": "桃園",
+  "city": "桃園市",
+  "district": null,
+  "url": "https://www.cgu.edu.tw/"
+ },
+ {
+  "site": "桃園市文化基金會",
+  "region": "桃園",
+  "city": "桃園市",
+  "district": null,
+  "url": "https://www.taoyuancf.org.tw/cht"
+ },
+ {
+  "site": "郭元益糕餅博物館",
+  "region": "桃園",
+  "city": "桃園市",
+  "district": null,
+  "url": "https://www.kuos.com/zh-TW/blogs/kuos-news-report"
+ },
+ {
+  "site": "臺北市政府青年局",
+  "region": "台北",
+  "city": "臺北市",
+  "district": null,
+  "url": "https://youth.gov.taipei/"
+ },
+ {
+  "site": "新北市政府客家事務局",
+  "region": "台北",
+  "city": "新北市",
+  "district": null,
+  "url": "https://www.hakka.ntpc.gov.tw/tw/"
+ },
+ {
+  "site": "新北市政府教育局",
+  "region": "台北",
+  "city": "新北市",
+  "district": null,
+  "url": "https://www.ntpc.edu.tw/"
+ },
+ {
+  "site": "運動筆記（路跑報名）",
+  "region": "桃園",
+  "city": "桃園市",
+  "district": null,
+  "url": "https://running.biji.co/index.php?q=news&label=22148"
+ },
+ {
+  "site": "板橋區公所",
+  "region": "台北",
+  "city": "新北市",
+  "district": "板橋區",
+  "url": "https://www.banqiao.ntpc.gov.tw/"
+ },
+ {
+  "site": "臺北市家庭教育中心",
+  "region": "台北",
+  "city": "臺北市",
+  "district": null,
+  "url": "https://family.gov.taipei/News.aspx?n=E3E39C3A4D7655FD&sms=A3B83C50BA3D87CB"
+ },
+ {
+  "site": "新北市政府原住民族行政局",
+  "region": "台北",
+  "city": "新北市",
+  "district": null,
+  "url": "https://www.ipb.ntpc.gov.tw/information.php?p_id=79"
+ },
+ {
+  "site": "永和區公所",
+  "region": "台北",
+  "city": "新北市",
+  "district": "永和區",
+  "url": "https://www.yonghe.ntpc.gov.tw/"
+ },
+ {
+  "site": "中和區公所",
+  "region": "台北",
+  "city": "新北市",
+  "district": "中和區",
+  "url": "https://www.zhonghe.ntpc.gov.tw/home.jsp?id=cde22cf69925c531"
+ },
+ {
+  "site": "淡水區公所",
+  "region": "台北",
+  "city": "新北市",
+  "district": "淡水區",
+  "url": "https://www.tamsui.ntpc.gov.tw/home.jsp?id=9539ce925ac3028d"
+ },
+ {
+  "site": "三重區公所",
+  "region": "台北",
+  "city": "新北市",
+  "district": "三重區",
+  "url": "https://www.sanchong.ntpc.gov.tw/"
+ },
+ {
+  "site": "新北市政府青年局",
+  "region": "台北",
+  "city": "新北市",
+  "district": null,
+  "url": "https://www.youth.ntpc.gov.tw/youth/ch/app/news/list?module=headnews&id=105"
+ },
+ {
+  "site": "三峽區公所",
+  "region": "台北",
+  "city": "新北市",
+  "district": "三峽區",
+  "url": "https://www.sanxia.ntpc.gov.tw/"
+ },
+ {
+  "site": "土城區公所",
+  "region": "台北",
+  "city": "新北市",
+  "district": "土城區",
+  "url": "https://www.tucheng.ntpc.gov.tw/"
+ },
+ {
+  "site": "新莊區公所",
+  "region": "台北",
+  "city": "新北市",
+  "district": "新莊區",
+  "url": "https://www.xinzhuang.ntpc.gov.tw/"
+ },
+ {
+  "site": "樹林區公所",
+  "region": "台北",
+  "city": "新北市",
+  "district": "樹林區",
+  "url": "https://www.shulin.ntpc.gov.tw/home.jsp?id=b60bde836f1c4ca5"
+ },
+ {
+  "site": "新店區公所",
+  "region": "台北",
+  "city": "新北市",
+  "district": "新店區",
+  "url": "https://www.xindian.ntpc.gov.tw/home.jsp?id=eb99d34af4f4ff80"
+ },
+ {
+  "site": "林口區公所",
+  "region": "台北",
+  "city": "新北市",
+  "district": "林口區",
+  "url": "https://www.linkou.ntpc.gov.tw/"
+ },
+ {
+  "site": "紀州庵文學森林",
+  "region": "台北",
+  "city": "臺北市",
+  "district": null,
+  "url": "https://kishuan.org.tw/activity.htm"
+ },
+ {
+  "site": "鶯歌區公所",
+  "region": "台北",
+  "city": "新北市",
+  "district": "鶯歌區",
+  "url": "https://www.yingge.ntpc.gov.tw/home.jsp?id=1cbcf23c5905e3fb"
+ },
+ {
+  "site": "國立故宮博物院",
+  "region": "台北",
+  "city": "臺北市",
+  "district": null,
+  "url": "https://www.npm.gov.tw/Activity-Current.aspx?sno=03000079&l=1"
+ },
+ {
+  "site": "瑞芳區公所",
+  "region": "台北",
+  "city": "新北市",
+  "district": "瑞芳區",
+  "url": "https://www.ruifang.ntpc.gov.tw/home.jsp?id=0f6d355c91ac254b"
+ },
+ {
+  "site": "郵政博物館",
+  "region": "台北",
+  "city": "臺北市",
+  "district": null,
+  "url": "https://museum.post.gov.tw/post/Postal_Museum/museum/index.jsp?ID=1525402172794"
+ },
+ {
+  "site": "國立臺灣師範大學",
+  "region": "台北",
+  "city": "臺北市",
+  "district": null,
+  "url": "https://www.ntnu.edu.tw/"
+ },
+ {
+  "site": "臺北表演藝術中心",
+  "region": "台北",
+  "city": "臺北市",
+  "district": null,
+  "url": "https://tpac.org.taipei/"
+ },
+ {
+  "site": "淡水雲門劇場",
+  "region": "台北",
+  "city": "臺北市",
+  "district": null,
+  "url": "https://www.cloudgate.org.tw/news"
+ },
+ {
+  "site": "輔仁大學",
+  "region": "台北",
+  "city": "臺北市",
+  "district": null,
+  "url": "https://www.fju.edu.tw/"
+ },
+ {
+  "site": "金車文藝中心",
+  "region": "台北",
+  "city": "臺北市",
+  "district": null,
+  "url": "https://www.kingcarart.org.tw/"
+ },
+ {
+  "site": "新北市立鶯歌陶瓷博物館",
+  "region": "台北",
+  "city": "新北市",
+  "district": null,
+  "url": "https://www.ceramics.ntpc.gov.tw/xmdoc?xsmsid=0J149638456796918817"
+ },
+ {
+  "site": "台北國際藝術村・寶藏巖",
+  "region": "台北",
+  "city": "臺北市",
+  "district": null,
+  "url": "https://www.artistvillage.org/"
+ },
+ {
+  "site": "東北角暨宜蘭海岸國家風景區",
+  "region": "台北",
+  "city": "臺北市",
+  "district": null,
+  "url": "https://www.necoast-nsa.gov.tw/Activity-News.aspx?a=7&l=1"
+ },
+ {
+  "site": "朱銘美術館",
+  "region": "台北",
+  "city": "臺北市",
+  "district": null,
+  "url": "https://www.juming.org.tw/main/modules/MySpace/index.php"
+ },
+ {
+  "site": "河岸留言",
+  "region": "台北",
+  "city": "臺北市",
+  "district": null,
+  "url": "https://www.riverside.com.tw/shows"
+ },
+ {
+  "site": "Clapper Studio 三創",
+  "region": "台北",
+  "city": "臺北市",
+  "district": null,
+  "url": "https://www.syntrend.com.tw/"
+ },
+ {
+  "site": "李梅樹紀念館",
+  "region": "台北",
+  "city": "臺北市",
+  "district": null,
+  "url": "https://tw.limeishu.org/news/"
+ },
+ {
+  "site": "大稻埕戲苑",
+  "region": "台北",
+  "city": "臺北市",
+  "district": null,
+  "url": "https://www.tapo.gov.taipei/"
+ },
+ {
+  "site": "關渡美術館",
+  "region": "台北",
+  "city": "臺北市",
+  "district": null,
+  "url": "https://kdmofa.tnua.edu.tw/mod/exhibition/index.php"
+ },
+ {
+  "site": "剝皮寮歷史街區",
+  "region": "台北",
+  "city": "臺北市",
+  "district": null,
+  "url": "https://www.bopiliao.taipei/News"
+ },
+ {
+  "site": "華山市集",
+  "region": "台北",
+  "city": "臺北市",
+  "district": null,
+  "url": "https://www.huashan1914.com/"
+ },
+ {
+  "site": "就在藝術空間",
+  "region": "台北",
+  "city": "臺北市",
+  "district": null,
+  "url": "https://www.projectfulfill.com/exhibitions"
+ },
+ {
+  "site": "國家攝影文化中心",
+  "region": "台北",
+  "city": "臺北市",
+  "district": null,
+  "url": "https://ncpi.ntmofa.gov.tw/"
+ },
+ {
+  "site": "雙溪區公所",
+  "region": "台北",
+  "city": "新北市",
+  "district": "雙溪區",
+  "url": "https://www.shuangxi.ntpc.gov.tw/home.jsp?id=4941bfa3d64b3bfd"
+ },
+ {
+  "site": "貢寮區公所",
+  "region": "台北",
+  "city": "新北市",
+  "district": "貢寮區",
+  "url": "https://www.gongliao.ntpc.gov.tw/home.jsp?id=edb3530183e1532c"
+ },
+ {
+  "site": "萬里區公所",
+  "region": "台北",
+  "city": "新北市",
+  "district": "萬里區",
+  "url": "https://www.wanli.ntpc.gov.tw/home.jsp?id=6fed0da13b535525"
+ },
+ {
+  "site": "金山區公所",
+  "region": "台北",
+  "city": "新北市",
+  "district": "金山區",
+  "url": "https://www.jinshan.ntpc.gov.tw/"
+ },
+ {
+  "site": "京站時尚廣場",
+  "region": "台北",
+  "city": "臺北市",
+  "district": null,
+  "url": "https://www.qsquare.com.tw/event-list.php?lv01_type=ALL"
+ },
+ {
+  "site": "平溪區公所",
+  "region": "台北",
+  "city": "新北市",
+  "district": "平溪區",
+  "url": "https://www.pingxi.ntpc.gov.tw/"
+ },
+ {
+  "site": "石碇區公所",
+  "region": "台北",
+  "city": "新北市",
+  "district": "石碇區",
+  "url": "https://www.shiding.ntpc.gov.tw/"
+ },
+ {
+  "site": "石門區公所",
+  "region": "台北",
+  "city": "新北市",
+  "district": "石門區",
+  "url": "https://www.shimen.ntpc.gov.tw/home.jsp?id=f63b498d6f5fb095"
+ },
+ {
+  "site": "坪林區公所",
+  "region": "台北",
+  "city": "新北市",
+  "district": "坪林區",
+  "url": "https://www.pinglin.ntpc.gov.tw/home.jsp?id=dc78ad17c9e7fe0d"
+ },
+ {
+  "site": "泰山區公所",
+  "region": "台北",
+  "city": "新北市",
+  "district": "泰山區",
+  "url": "https://www.taishan.ntpc.gov.tw/"
+ },
+ {
+  "site": "烏來泰雅民族博物館",
+  "region": "台北",
+  "city": "新北市",
+  "district": null,
+  "url": "https://www.atayal.ntpc.gov.tw/"
+ },
+ {
+  "site": "誠品畫廊",
+  "region": "台北",
+  "city": "臺北市",
+  "district": null,
+  "url": "https://www.eslitegallery.com/"
+ },
+ {
+  "site": "三芝區公所",
+  "region": "台北",
+  "city": "新北市",
+  "district": "三芝區",
+  "url": "https://www.sanzhi.ntpc.gov.tw/"
+ },
+ {
+  "site": "深坑區公所",
+  "region": "台北",
+  "city": "新北市",
+  "district": "深坑區",
+  "url": "https://www.shenkeng.ntpc.gov.tw/home.jsp?id=ca11f6fbd52e6cd5"
+ },
+ {
+  "site": "袖珍博物館",
+  "region": "台北",
+  "city": "臺北市",
+  "district": null,
+  "url": "https://www.mmot.com.tw/"
+ },
+ {
+  "site": "國立臺灣大學",
+  "region": "台北",
+  "city": "臺北市",
+  "district": null,
+  "url": "https://www.ntu.edu.tw/"
+ },
+ {
+  "site": "奇美博物館台北",
+  "region": "台北",
+  "city": "臺北市",
+  "district": null,
+  "url": "https://www.chimeimuseum.org/"
+ },
+ {
+  "site": "烏來區公所",
+  "region": "台北",
+  "city": "新北市",
+  "district": "烏來區",
+  "url": "https://www.wulai.ntpc.gov.tw/home.jsp?id=4448a69be9753ff4"
+ },
+ {
+  "site": "國立臺北大學",
+  "region": "台北",
+  "city": "臺北市",
+  "district": null,
+  "url": "https://new.ntpu.edu.tw/events"
+ },
+ {
+  "site": "台北國際書展",
+  "region": "台北",
+  "city": "臺北市",
+  "district": null,
+  "url": "https://www.tibe.org.tw/"
+ },
+ {
+  "site": "世新大學",
+  "region": "台北",
+  "city": "臺北市",
+  "district": null,
+  "url": "https://www.shu.edu.tw/News-List.aspx?csID=03"
+ },
+ {
+  "site": "新北市政府環境保護局",
+  "region": "台北",
+  "city": "新北市",
+  "district": null,
+  "url": "https://www.epd.ntpc.gov.tw/"
+ },
+ {
+  "site": "臺灣國際紀錄片影展",
+  "region": "台北",
+  "city": "臺北市",
+  "district": null,
+  "url": "https://www.tidf.org.tw/zh-hant/news"
+ },
+ {
+  "site": "新北市永和社區大學",
+  "region": "台北",
+  "city": "新北市",
+  "district": null,
+  "url": "https://ycc.org.tw/ycc/index.php?"
+ },
+ {
+  "site": "新北市藝文中心",
+  "region": "台北",
+  "city": "新北市",
+  "district": null,
+  "url": "https://www.culture.ntpc.gov.tw/xceventsnews?xsmsid=0g295700334178642420&qcat=0g336743893825971626"
+ },
+ {
+  "site": "新北市政府經濟發展局",
+  "region": "台北",
+  "city": "新北市",
+  "district": null,
+  "url": "https://www.economic.ntpc.gov.tw/"
+ },
+ {
+  "site": "基隆市立體育場",
+  "region": "基隆",
+  "city": "基隆市",
+  "district": null,
+  "url": "https://www.stadium.klcg.gov.tw/"
+ },
+ {
+  "site": "基隆市動物保護防疫所",
+  "region": "基隆",
+  "city": "基隆市",
+  "district": null,
+  "url": "https://www.klaphio.klcg.gov.tw/tw/klaphio/1338.html"
+ },
+ {
+  "site": "國立臺灣海洋大學",
+  "region": "基隆",
+  "city": "基隆市",
+  "district": null,
+  "url": "https://www.ntou.edu.tw/post/%E6%A0%A1%E5%A4%96%E5%85%AC%E5%91%8A"
+ },
+ {
+  "site": "基隆港（臺灣港務公司）",
+  "region": "基隆",
+  "city": "基隆市",
+  "district": null,
+  "url": "https://kl.twport.com.tw/news/News?a=347"
+ },
+ {
+  "site": "基隆旅遊網",
+  "region": "基隆",
+  "city": "基隆市",
+  "district": null,
+  "url": "https://travel.klcg.gov.tw/News_Photo.aspx?n=8087&sms=12595"
+ },
+ {
+  "site": "法鼓山世界佛教教育園區",
+  "region": "台北",
+  "city": "臺北市",
+  "district": null,
+  "url": "https://www.ddm.org.tw/xmnews?xsmsid=0K329629758047618652"
+ },
+ {
+  "site": "基隆美術館",
+  "region": "基隆",
+  "city": "基隆市",
+  "district": null,
+  "url": "https://klctb.klcg.gov.tw/News.aspx?n=7458&sms=12482"
+ },
+ {
+  "site": "基隆國際海洋老鷹嘉年華",
+  "region": "基隆",
+  "city": "基隆市",
+  "district": null,
+  "url": "https://klctb.klcg.gov.tw/News.aspx?n=7458&sms=12482"
+ },
+ {
+  "site": "基隆要塞司令官邸",
+  "region": "基隆",
+  "city": "基隆市",
+  "district": null,
+  "url": "https://klctb.klcg.gov.tw/News.aspx?n=7458&sms=12482"
+ },
+ {
+  "site": "基隆仲夏樂集",
+  "region": "基隆",
+  "city": "基隆市",
+  "district": null,
+  "url": "https://klctb.klcg.gov.tw/News.aspx?n=7458&sms=12482"
+ },
+ {
+  "site": "基隆年終晚會",
+  "region": "基隆",
+  "city": "基隆市",
+  "district": null,
+  "url": "https://klctb.klcg.gov.tw/News.aspx?n=7458&sms=12482"
+ },
+ {
+  "site": "基隆潮藝術",
+  "region": "基隆",
+  "city": "基隆市",
+  "district": null,
+  "url": "https://klctb.klcg.gov.tw/News.aspx?n=7458&sms=12482"
+ },
+ {
+  "site": "基隆市文化中心",
+  "region": "基隆",
+  "city": "基隆市",
+  "district": null,
+  "url": "https://klctb.klcg.gov.tw/News.aspx?n=7458&sms=12482"
+ },
+ {
+  "site": "基隆市家庭教育中心",
+  "region": "基隆",
+  "city": "基隆市",
+  "district": null,
+  "url": "https://kl.familyedu.moe.gov.tw/"
+ },
+ {
+  "site": "基隆市政府社會處",
+  "region": "基隆",
+  "city": "基隆市",
+  "district": null,
+  "url": "https://www.klcg.gov.tw/tw/social/"
+ },
+ {
+  "site": "新竹市立動物園",
+  "region": "新竹",
+  "city": "新竹市",
+  "district": null,
+  "url": "https://zoo.hccg.gov.tw/newzoo/app/data/query?module=municipalnews&id=8&dataClass=e11de074-841e-4c88-8a90-4497b378ee7f"
+ },
+ {
+  "site": "基隆好物市集",
+  "region": "基隆",
+  "city": "基隆市",
+  "district": null,
+  "url": "https://klctb.klcg.gov.tw/News.aspx?n=7458&sms=12482"
+ },
+ {
+  "site": "基隆眷村文化節",
+  "region": "基隆",
+  "city": "基隆市",
+  "district": null,
+  "url": "https://klctb.klcg.gov.tw/News.aspx?n=7458&sms=12482"
+ },
+ {
+  "site": "基隆市原住民族事務",
+  "region": "基隆",
+  "city": "基隆市",
+  "district": null,
+  "url": "https://www.klcg.gov.tw/tw/klcg1"
+ },
+ {
+  "site": "新竹縣藝文活動資訊網",
+  "region": "新竹",
+  "city": "新竹縣",
+  "district": null,
+  "url": "https://event.hchcc.gov.tw/"
+ },
+ {
+  "site": "新竹縣旅遊網",
+  "region": "新竹",
+  "city": "新竹縣",
+  "district": null,
+  "url": "https://travel.hsinchu.gov.tw/News?type=2"
+ },
+ {
+  "site": "基隆城市劇場行動",
+  "region": "基隆",
+  "city": "基隆市",
+  "district": null,
+  "url": "https://klctb.klcg.gov.tw/News.aspx?n=7458&sms=12482"
+ },
+ {
+  "site": "淡蘭百年山徑",
+  "region": "基隆",
+  "city": "基隆市",
+  "district": null,
+  "url": "https://klctb.klcg.gov.tw/News.aspx?n=7458&sms=12482"
+ },
+ {
+  "site": "新竹縣星夜季",
+  "region": "新竹",
+  "city": "新竹縣",
+  "district": null,
+  "url": "https://travel.hsinchu.gov.tw/Event/2026starrynightfestival"
+ },
+ {
+  "site": "新竹科學園區（竹科）",
+  "region": "新竹",
+  "city": "新竹市",
+  "district": null,
+  "url": "https://www.sipa.gov.tw/"
+ },
+ {
+  "site": "新竹縣美術館",
+  "region": "新竹",
+  "city": "新竹縣",
+  "district": null,
+  "url": "https://www.hchcc.gov.tw/"
+ },
+ {
+  "site": "新竹縣體育場",
+  "region": "新竹",
+  "city": "新竹縣",
+  "district": null,
+  "url": "https://www.hsinchu.gov.tw/News.aspx?n=153&sms=8603"
+ },
+ {
+  "site": "新竹市政府社會處",
+  "region": "新竹",
+  "city": "新竹市",
+  "district": null,
+  "url": "https://www.hccg.gov.tw/hccg/app/folder/28"
+ },
+ {
+  "site": "峨眉鄉公所",
+  "region": "新竹",
+  "city": "新竹縣",
+  "district": "峨眉鄉",
+  "url": "https://emei.hsinchu.gov.tw/News_Photo.aspx?n=497&sms=10831"
+ },
+ {
+  "site": "新埔鎮公所",
+  "region": "新竹",
+  "city": "新竹縣",
+  "district": "新埔鎮",
+  "url": "https://xinpu.hsinchu.gov.tw/News_Photo.aspx?n=1322&sms=11815"
+ },
+ {
+  "site": "五峰鄉公所",
+  "region": "新竹",
+  "city": "新竹縣",
+  "district": "五峰鄉",
+  "url": "https://wufeng.hsinchu.gov.tw/News.aspx?n=2195&sms=12172"
+ },
+ {
+  "site": "橫山鄉公所",
+  "region": "新竹",
+  "city": "新竹縣",
+  "district": "橫山鄉",
+  "url": "https://hengshan.hsinchu.gov.tw/News.aspx?n=1483&sms=11900"
+ },
+ {
+  "site": "寶山鄉公所",
+  "region": "新竹",
+  "city": "新竹縣",
+  "district": "寶山鄉",
+  "url": "https://baoshan.hsinchu.gov.tw/"
+ },
+ {
+  "site": "新竹市美術館",
+  "region": "新竹",
+  "city": "新竹市",
+  "district": null,
+  "url": "https://culture.hccg.gov.tw/ch/index.jsp"
+ },
+ {
+  "site": "宜蘭國際童玩藝術節",
+  "region": "宜蘭",
+  "city": "宜蘭縣",
+  "district": null,
+  "url": "https://www.yicfff.ilccb.gov.tw/news.php"
+ },
+ {
+  "site": "關西鎮公所",
+  "region": "新竹",
+  "city": "新竹縣",
+  "district": "關西鎮",
+  "url": "https://guanxi.hsinchu.gov.tw/"
+ },
+ {
+  "site": "宜蘭縣立圖書館",
+  "region": "宜蘭",
+  "city": "宜蘭縣",
+  "district": null,
+  "url": "https://www.ilccb.gov.tw/"
+ },
+ {
+  "site": "竹東鎮公所",
+  "region": "新竹",
+  "city": "新竹縣",
+  "district": "竹東鎮",
+  "url": "https://zhudong.hsinchu.gov.tw/News.aspx?n=1562&sms=11962"
+ },
+ {
+  "site": "蘇澳鎮公所",
+  "region": "宜蘭",
+  "city": "宜蘭縣",
+  "district": "蘇澳鎮",
+  "url": "https://www.suao.gov.tw/"
+ },
+ {
+  "site": "佛光大學",
+  "region": "宜蘭",
+  "city": "宜蘭縣",
+  "district": null,
+  "url": "https://website.fgu.edu.tw/?locale=zh_tw"
+ },
+ {
+  "site": "員山鄉公所",
+  "region": "宜蘭",
+  "city": "宜蘭縣",
+  "district": "員山鄉",
+  "url": "https://www.yuanshan.gov.tw/"
+ },
+ {
+  "site": "芎林鄉公所",
+  "region": "新竹",
+  "city": "新竹縣",
+  "district": "芎林鄉",
+  "url": "https://qionglin.hsinchu.gov.tw/"
+ },
+ {
+  "site": "宜蘭縣政府社會處",
+  "region": "宜蘭",
+  "city": "宜蘭縣",
+  "district": null,
+  "url": "https://www.e-land.gov.tw/"
+ },
+ {
+  "site": "蘭陽博物館",
+  "region": "宜蘭",
+  "city": "宜蘭縣",
+  "district": null,
+  "url": "https://www.lym.gov.tw/ch/index.html"
+ },
+ {
+  "site": "苗栗縣客家文化園區",
+  "region": "苗栗",
+  "city": "苗栗縣",
+  "district": null,
+  "url": "https://thcdc.hakka.gov.tw/"
+ },
+ {
+  "site": "苗栗縣立圖書館",
+  "region": "苗栗",
+  "city": "苗栗縣",
+  "district": null,
+  "url": "https://www.mlc.gov.tw/"
+ },
+ {
+  "site": "國立聯合大學",
+  "region": "苗栗",
+  "city": "苗栗縣",
+  "district": null,
+  "url": "https://www.nuu.edu.tw/p/422-1000-1075.php?Lang=zh-tw"
+ },
+ {
+  "site": "苗栗觀光旅遊網",
+  "region": "苗栗",
+  "city": "苗栗縣",
+  "district": null,
+  "url": "https://miaolitravel.net/Article.aspx?sNo=02000009"
+ },
+ {
+  "site": "飛牛牧場",
+  "region": "苗栗",
+  "city": "苗栗縣",
+  "district": null,
+  "url": "https://www.flyingcow.com.tw/news/"
+ },
+ {
+  "site": "羅東鎮公所",
+  "region": "宜蘭",
+  "city": "宜蘭縣",
+  "district": "羅東鎮",
+  "url": "https://www.lotong.gov.tw/News.aspx?n=17738&sms=16261"
+ },
+ {
+  "site": "公館鄉公所",
+  "region": "苗栗",
+  "city": "苗栗縣",
+  "district": "公館鄉",
+  "url": "https://www.kungkuan.gov.tw/News.aspx?n=3304&sms=10596"
+ },
+ {
+  "site": "卓蘭鎮公所",
+  "region": "苗栗",
+  "city": "苗栗縣",
+  "district": "卓蘭鎮",
+  "url": "https://www.juolan.gov.tw/News.aspx?n=3177&sms=10554"
+ },
+ {
+  "site": "大湖鄉公所",
+  "region": "苗栗",
+  "city": "苗栗縣",
+  "district": "大湖鄉",
+  "url": "https://www.dahu.gov.tw/News.aspx?n=3218&sms=10561"
+ },
+ {
+  "site": "後龍鎮公所",
+  "region": "苗栗",
+  "city": "苗栗縣",
+  "district": "後龍鎮",
+  "url": "https://www.houlong.gov.tw/"
+ },
+ {
+  "site": "苗栗縣政府客家事務處",
+  "region": "苗栗",
+  "city": "苗栗縣",
+  "district": null,
+  "url": "https://www.miaoli.gov.tw/"
+ },
+ {
+  "site": "三義鄉公所",
+  "region": "苗栗",
+  "city": "苗栗縣",
+  "district": "三義鄉",
+  "url": "https://www.sanyi.gov.tw/News.aspx?n=3510&sms=10684"
+ },
+ {
+  "site": "獅潭鄉公所",
+  "region": "苗栗",
+  "city": "苗栗縣",
+  "district": "獅潭鄉",
+  "url": "https://www.stan.gov.tw/"
+ },
+ {
+  "site": "苑裡鎮公所",
+  "region": "苗栗",
+  "city": "苗栗縣",
+  "district": "苑裡鎮",
+  "url": "https://www.yuanli.gov.tw/News.aspx?n=7489&sms=13748"
+ },
+ {
+  "site": "竹南鎮公所",
+  "region": "苗栗",
+  "city": "苗栗縣",
+  "district": "竹南鎮",
+  "url": "https://www.chunan.gov.tw/News.aspx?n=2699&sms=12959"
+ },
+ {
+  "site": "西湖鄉公所",
+  "region": "苗栗",
+  "city": "苗栗縣",
+  "district": "西湖鄉",
+  "url": "https://www.xihu.gov.tw/"
+ },
+ {
+  "site": "通霄鎮公所",
+  "region": "苗栗",
+  "city": "苗栗縣",
+  "district": "通霄鎮",
+  "url": "https://www.tungshiau.gov.tw/"
+ },
+ {
+  "site": "三灣鄉公所",
+  "region": "苗栗",
+  "city": "苗栗縣",
+  "district": "三灣鄉",
+  "url": "https://www.sanwan.gov.tw/News.aspx?n=3789&sms=10799"
+ },
+ {
+  "site": "泰安鄉公所",
+  "region": "苗栗",
+  "city": "苗栗縣",
+  "district": "泰安鄉",
+  "url": "https://www.taian.gov.tw/News_Photo.aspx?n=3902&sms=10842"
+ },
+ {
+  "site": "苗栗市公所",
+  "region": "苗栗",
+  "city": "苗栗縣",
+  "district": "苗栗市",
+  "url": "https://www.mlcg.gov.tw/News.aspx?n=2545&sms=10313"
+ },
+ {
+  "site": "銅鑼鄉公所",
+  "region": "苗栗",
+  "city": "苗栗縣",
+  "district": "銅鑼鄉",
+  "url": "https://www.tongluo.gov.tw/"
+ },
+ {
+  "site": "頭屋鄉公所",
+  "region": "苗栗",
+  "city": "苗栗縣",
+  "district": "頭屋鄉",
+  "url": "https://www.touwu.gov.tw/News.aspx?n=3460&sms=10671"
+ },
+ {
+  "site": "造橋鄉公所",
+  "region": "苗栗",
+  "city": "苗栗縣",
+  "district": "造橋鄉",
+  "url": "https://www.tch.gov.tw/"
+ },
+ {
+  "site": "頭份市公所",
+  "region": "苗栗",
+  "city": "苗栗縣",
+  "district": "頭份市",
+  "url": "https://www.toufen.gov.tw/News.aspx?n=4927&sms=10475"
+ },
+ {
+  "site": "臺中市政府文化局",
+  "region": "台中",
+  "city": "臺中市",
+  "district": null,
+  "url": "https://www.culture.taichung.gov.tw/2098053/Lpsimplelist"
+ },
+ {
+  "site": "臺中市政府社會局",
+  "region": "台中",
+  "city": "臺中市",
+  "district": null,
+  "url": "https://www.society.taichung.gov.tw/13726/Lpsimplelist"
+ },
+ {
+  "site": "臺中國家歌劇院",
+  "region": "台中",
+  "city": "臺中市",
+  "district": null,
+  "url": "https://www.npac-ntt.org/program/events"
+ },
+ {
+  "site": "臺中世貿中心",
+  "region": "台中",
+  "city": "臺中市",
+  "district": null,
+  "url": "https://www.wtctxg.org.tw/wtctxg/course"
+ },
+ {
+  "site": "臺中市政府教育局",
+  "region": "台中",
+  "city": "臺中市",
+  "district": null,
+  "url": "https://www.tc.edu.tw/page/6ea0d0a0-c3e7-4485-9925-ac95271ad618"
+ },
+ {
+  "site": "國立臺灣交響樂團",
+  "region": "台中",
+  "city": "臺中市",
+  "district": null,
+  "url": "https://www.ntso.gov.tw/News.aspx?n=2225&sms=11579"
+ },
+ {
+  "site": "逢甲大學",
+  "region": "台中",
+  "city": "臺中市",
+  "district": null,
+  "url": "https://www.fcu.edu.tw/release/"
+ },
+ {
+  "site": "臺中市政府新聞局",
+  "region": "台中",
+  "city": "臺中市",
+  "district": null,
+  "url": "https://www.news.taichung.gov.tw/14801/Lpsimplelist"
+ },
+ {
+  "site": "東區公所（台中）",
+  "region": "台中",
+  "city": "臺中市",
+  "district": "東區",
+  "url": "https://www.east.taichung.gov.tw/"
+ },
+ {
+  "site": "中區公所（台中）",
+  "region": "台中",
+  "city": "臺中市",
+  "district": "中區",
+  "url": "https://www.central.taichung.gov.tw/831775/Lpsimplelist"
+ },
+ {
+  "site": "北區公所（台中）",
+  "region": "台中",
+  "city": "臺中市",
+  "district": "北區",
+  "url": "https://www.north.taichung.gov.tw/834172/Lpsimplelist"
+ },
+ {
+  "site": "西屯區公所（台中）",
+  "region": "台中",
+  "city": "臺中市",
+  "district": "西屯區",
+  "url": "https://www.xitun.taichung.gov.tw/831985/Lpsimplelist"
+ },
+ {
+  "site": "南區公所（台中）",
+  "region": "台中",
+  "city": "臺中市",
+  "district": "南區",
+  "url": "https://www.south.taichung.gov.tw/831943/Lpsimplelist"
+ },
+ {
+  "site": "北屯區公所（台中）",
+  "region": "台中",
+  "city": "臺中市",
+  "district": "北屯區",
+  "url": "https://www.beitun.taichung.gov.tw/832030/Lpsimplelist"
+ },
+ {
+  "site": "臺中市政府經濟發展局",
+  "region": "台中",
+  "city": "臺中市",
+  "district": null,
+  "url": "https://www.economic.taichung.gov.tw/18159/Lpsimplelist"
+ },
+ {
+  "site": "烏日區公所（台中）",
+  "region": "台中",
+  "city": "臺中市",
+  "district": "烏日區",
+  "url": "https://www.wuri.taichung.gov.tw/982455/Lpsimplelist"
+ },
+ {
+  "site": "大里區公所（台中）",
+  "region": "台中",
+  "city": "臺中市",
+  "district": "大里區",
+  "url": "https://www.dali.taichung.gov.tw/2494256/Nodelist"
+ },
+ {
+  "site": "南屯區公所（台中）",
+  "region": "台中",
+  "city": "臺中市",
+  "district": "南屯區",
+  "url": "https://www.nantun.taichung.gov.tw/982162/Lpsimplelist"
+ },
+ {
+  "site": "石岡區公所（台中）",
+  "region": "台中",
+  "city": "臺中市",
+  "district": "石岡區",
+  "url": "https://www.shigang.taichung.gov.tw/980832/Lpsimplelist"
+ },
+ {
+  "site": "東勢區公所（台中）",
+  "region": "台中",
+  "city": "臺中市",
+  "district": "東勢區",
+  "url": "https://www.dongshi.taichung.gov.tw/982977/Lpsimplelist"
+ },
+ {
+  "site": "和平區公所（台中）",
+  "region": "台中",
+  "city": "臺中市",
+  "district": "和平區",
+  "url": "https://www.heping.taichung.gov.tw/"
+ },
+ {
+  "site": "潭子區公所（台中）",
+  "region": "台中",
+  "city": "臺中市",
+  "district": "潭子區",
+  "url": "https://www.tanzi.taichung.gov.tw/981934/Lpsimplelist"
+ },
+ {
+  "site": "沙鹿區公所（台中）",
+  "region": "台中",
+  "city": "臺中市",
+  "district": "沙鹿區",
+  "url": "https://www.shalu.taichung.gov.tw/981088/Lpsimplelist"
+ },
+ {
+  "site": "龍井區公所（台中）",
+  "region": "台中",
+  "city": "臺中市",
+  "district": "龍井區",
+  "url": "https://www.longjing.taichung.gov.tw/982030/Lpsimplelist"
+ },
+ {
+  "site": "彰化縣立圖書館",
+  "region": "彰化",
+  "city": "彰化縣",
+  "district": null,
+  "url": "https://www.bocach.gov.tw/News.aspx?n=20&sms=9968"
+ },
+ {
+  "site": "鹿港民俗文物館",
+  "region": "彰化",
+  "city": "彰化縣",
+  "district": null,
+  "url": "https://tourism.chcg.gov.tw/"
+ },
+ {
+  "site": "清水區公所（台中）",
+  "region": "台中",
+  "city": "臺中市",
+  "district": "清水區",
+  "url": "https://www.qingshui.taichung.gov.tw/982550/Lpsimplelist"
+ },
+ {
+  "site": "大甲區公所（台中）",
+  "region": "台中",
+  "city": "臺中市",
+  "district": "大甲區",
+  "url": "https://www.dajia.taichung.gov.tw/983064/Lpsimplelist"
+ },
+ {
+  "site": "二林鎮公所",
+  "region": "彰化",
+  "city": "彰化縣",
+  "district": "二林鎮",
+  "url": "https://www.chcg.gov.tw/TSO/erlin/04bulletin/bulletin02.aspx"
+ },
+ {
+  "site": "彰化市公所",
+  "region": "彰化",
+  "city": "彰化縣",
+  "district": "彰化市",
+  "url": "https://www.changhua.gov.tw/RowView/77?uid=17"
+ },
+ {
+  "site": "北斗鎮公所",
+  "region": "彰化",
+  "city": "彰化縣",
+  "district": "北斗鎮",
+  "url": "https://www.chcg.gov.tw/TSO/beidou/04bulletin/bulletin02.aspx"
+ },
+ {
+  "site": "埔心鄉公所",
+  "region": "彰化",
+  "city": "彰化縣",
+  "district": "埔心鄉",
+  "url": "https://www.chcg.gov.tw/TSO/puxin/00home/index03.aspx"
+ },
+ {
+  "site": "埤頭鄉公所",
+  "region": "彰化",
+  "city": "彰化縣",
+  "district": "埤頭鄉",
+  "url": "https://www.chcg.gov.tw/TSO/pitou/07other/main.aspx?main_id=33269"
+ },
+ {
+  "site": "和美鎮公所",
+  "region": "彰化",
+  "city": "彰化縣",
+  "district": "和美鎮",
+  "url": "https://www.chcg.gov.tw/TSO/hemei/00home/index05.aspx"
+ },
+ {
+  "site": "彰化月影燈季",
+  "region": "彰化",
+  "city": "彰化縣",
+  "district": null,
+  "url": "https://www.chcg.gov.tw/ch2/event-registration.aspx?date1=2026/11/29&date2=2026/12/11&schtxt="
+ },
+ {
+  "site": "溪湖鎮公所",
+  "region": "彰化",
+  "city": "彰化縣",
+  "district": "溪湖鎮",
+  "url": "https://www.chcg.gov.tw/TSO/xihu/00home/index03.aspx"
+ },
+ {
+  "site": "鹿港鎮公所",
+  "region": "彰化",
+  "city": "彰化縣",
+  "district": "鹿港鎮",
+  "url": "https://www.lukang.gov.tw/activity/latestevent/index?Parser=9,32,182"
+ },
+ {
+  "site": "埔里酒廠",
+  "region": "南投",
+  "city": "南投縣",
+  "district": null,
+  "url": "https://www.ttl.com.tw/"
+ },
+ {
+  "site": "日月潭花火音樂嘉年華",
+  "region": "南投",
+  "city": "南投縣",
+  "district": null,
+  "url": "https://www.sunmoonlake.gov.tw/"
+ },
+ {
+  "site": "南投世界茶業博覽會",
+  "region": "南投",
+  "city": "南投縣",
+  "district": null,
+  "url": "https://travel.nantou.gov.tw/category/news-press/"
+ },
+ {
+  "site": "線西鄉公所",
+  "region": "彰化",
+  "city": "彰化縣",
+  "district": "線西鄉",
+  "url": "https://www.chcg.gov.tw/TSO/xianxi/00home/index04.aspx"
+ },
+ {
+  "site": "妖怪村",
+  "region": "南投",
+  "city": "南投縣",
+  "district": null,
+  "url": "https://www.mingshan.com.tw/"
+ },
+ {
+  "site": "南投縣文化局演藝廳",
+  "region": "南投",
+  "city": "南投縣",
+  "district": null,
+  "url": "https://www.nthcc.gov.tw/A4_2"
+ },
+ {
+  "site": "福興鄉公所",
+  "region": "彰化",
+  "city": "彰化縣",
+  "district": "福興鄉",
+  "url": "https://www.chcg.gov.tw/TSO/fuxing/00home/index04.aspx"
+ },
+ {
+  "site": "花壇鄉公所",
+  "region": "彰化",
+  "city": "彰化縣",
+  "district": "花壇鄉",
+  "url": "https://www.chcg.gov.tw/TSO/huatan/00home/index05.aspx"
+ },
+ {
+  "site": "草屯鎮公所",
+  "region": "南投",
+  "city": "南投縣",
+  "district": "草屯鎮",
+  "url": "https://www.tsaotun.gov.tw/"
+ },
+ {
+  "site": "北港朝天宮迎媽祖",
+  "region": "雲林",
+  "city": "雲林縣",
+  "district": null,
+  "url": "https://www.matsu.org.tw/"
+ },
+ {
+  "site": "雲林縣觀光旅遊網",
+  "region": "雲林",
+  "city": "雲林縣",
+  "district": null,
+  "url": "https://tour.yunlin.gov.tw/pg/tidings"
+ },
+ {
+  "site": "劍湖山世界",
+  "region": "雲林",
+  "city": "雲林縣",
+  "district": null,
+  "url": "https://www.janfusun.com.tw/html/news/index.php?unid=2"
+ },
+ {
+  "site": "仁愛鄉公所",
+  "region": "南投",
+  "city": "南投縣",
+  "district": "仁愛鄉",
+  "url": "https://www.renai.gov.tw/"
+ },
+ {
+  "site": "國立雲林科技大學",
+  "region": "雲林",
+  "city": "雲林縣",
+  "district": null,
+  "url": "https://www.yuntech.edu.tw/"
+ },
+ {
+  "site": "芳苑鄉公所",
+  "region": "彰化",
+  "city": "彰化縣",
+  "district": "芳苑鄉",
+  "url": "https://www.chcg.gov.tw/TSO/fangyuan/00home/index03.aspx"
+ },
+ {
+  "site": "國立虎尾科技大學",
+  "region": "雲林",
+  "city": "雲林縣",
+  "district": null,
+  "url": "https://www.nfu.edu.tw/zh_tw/ann/club"
+ }
+]

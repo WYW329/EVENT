@@ -206,6 +206,9 @@ export const library = {
 const ROC_NOW = new Date(Date.now() + 8 * 3600000).getUTCFullYear() - 1911;
 export function isStale(title) {
   if (/已結束|已截止|已額滿|活動結束/.test(title)) return true;
+  // 西元年：標題寫的年份全部比今年早（例如今年 2026，標題只寫 2022）
+  const years = [...title.matchAll(/(?<!\d)(20[0-9]{2})(?!\d)/g)].map((m) => Number(m[1]));
+  if (years.length && Math.max(...years) < ROC_NOW + 1911) return true;
   const y = title.match(/(?<![\d.])(1[01]\d)\s*(學年|年)/);
   if (!y) return false;
   // 學年度從 8 月開始：115 年 1～7 月時 114 學年度還在進行

@@ -196,3 +196,20 @@ test('標題寫了去年的民國年就是舊活動', async () => {
   assert.equal(isStale('(已結束報名)古蹟踏查'), true);
   assert.equal(isStale('2026臺中購物節'), false);
 });
+
+test('通用列表抓取：挑活動連結、讀內頁日期', async () => {
+  const { pickEventLinks, readDetail } = await import('../scraper/sources/pagewatch.js');
+  const list = `<nav><a href="/a?id=1">最新消息</a></nav><ul>
+    <li><a href="/news?id=11" title="新北市瑞芳區龍興里自然生態公益研習">瑞芳區公所 2026-11-26 新北市瑞芳區龍興里自然生態公益研習</a></li>
+    <li><a href="/news?id=12" title="停水公告">停水公告</a></li>
+    <li><a href="https://other.example.com/x" title="別的網站的市集活動">別的網站的市集活動</a></li>
+    <li><a href="/file.pdf" title="市集活動簡章">市集活動簡章</a></li></ul>`;
+  const links = pickEventLinks(list, 'https://www.ruifang.ntpc.gov.tw/home.jsp?id=1');
+  assert.equal(links.length, 1);
+  assert.equal(links[0].title, '新北市瑞芳區龍興里自然生態公益研習');
+  const detail = `<body><div>選單</div><h2>新北市瑞芳區龍興里自然生態公益研習</h2> 發佈日期 2026-11-26 截止日期 2026-12-01
+    公告內容 活動日期115年12月1日(星期二) 集合時間：07:45-08:00 集合地點：瑞芳區民廣場 回列表頁 更新日期：2026-11-26</body>`;
+  const d = readDetail(detail, '新北市瑞芳區龍興里自然生態公益研習');
+  assert.equal(d.start.slice(0, 10), '2026-12-01');
+  assert.equal(d.end, null);
+});

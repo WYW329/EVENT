@@ -1668,6 +1668,330 @@
     "南投縣第23屆村（里）長選舉候選人名單、競選活動之起、止日期及每日競選活動之起、",
     "南投縣115年地方公職人員選舉選舉人人數及全國性公民投票第22案投票權人人數公告"
    ]
+  },
+  {
+   "site": "臺北市立文獻館",
+   "region": "台北",
+   "url": "https://www.chr.gov.taipei/OpenData.aspx?SN=0F97300A9D043937",
+   "items": 50,
+   "events": 4,
+   "latest": "2026-11-25",
+   "sample": [
+    "116年度臺北市參與式預算提案說明會暨住民大會辦理資訊一覽表",
+    "「小心一頁式購物詐騙！ 網站標榜超低價、限時搶購，卻無公司資訊、客服電話及退換貨",
+    "公告「臺北州立臺北第一中學校印」等3案3件指定為一般古物。"
+   ]
+  },
+  {
+   "site": "國家圖書館",
+   "region": "台北",
+   "url": "https://www.ncl.edu.tw/XMDoc/Rss?XsmSId=0Q035492311981014603",
+   "items": 20,
+   "events": 4,
+   "latest": "2026-11-25",
+   "sample": [
+    "國家圖書館投票日休館公告",
+    "藝文中心活動表115年12月份(pdf)",
+    "資訊檢索列印及影印服務場地標租案(案號：115-B-048)"
+   ]
+  },
+  {
+   "site": "臺北二二八紀念館",
+   "region": "台北",
+   "url": "https://228memorialmuseum.gov.taipei/OpenData.aspx?SN=9106168835105B66",
+   "items": 7,
+   "events": 3,
+   "latest": "2026-11-23",
+   "sample": [
+    "【公告】台北二二八紀念館11/30（一）作業期間洽公電話暫時無法接聽",
+    "11月1日起，週末定時導覽試辦！",
+    "【公告】台北二二八紀念館「人權主題學習行動教具箱」借用申請|審查結果公告"
+   ]
+  },
+  {
+   "site": "國立臺灣圖書館",
+   "region": "台北",
+   "url": "https://www.ntl.edu.tw/ntlapi/ntlFront/Rss/LatestNews",
+   "items": 105,
+   "events": 26,
+   "latest": null,
+   "sample": [
+    "「友間聊癒室」第190集 Podcast 「巧瑜伽 恰恰恰」《最佳狀態》情緒來敲",
+    "115年提升您科學素養的「科普系列講座」開始了，歡迎報名參加！",
+    "[轉型正義講座] AI影片風潮下的轉型正義：幽禁孫立人"
+   ]
+  },
+  {
+   "site": "國家圖書館",
+   "region": "台北",
+   "url": "https://www.ncl.edu.tw/XMDoc/Rss?XsmSId=0Q035492423427467657",
+   "items": 20,
+   "events": 5,
+   "latest": "2026-11-26",
+   "sample": [
+    "「字裡有聲——從手稿到戲臺」特展專題講座：「奇文共欣賞——歌仔冊中的在地故事與庶",
+    "第十三屆玄覽論壇圓滿舉行　跨域交流激盪典藏與知識創新",
+    "壓軸登場！國圖「嬰幼兒閱讀專業知能培訓課程」第 8 場次圓滿落幕"
+   ]
+  },
+  {
+   "site": "國家圖書館",
+   "region": "台北",
+   "url": "https://www.ncl.edu.tw/XCProduct/Rss?XsmSId=0Q035603408228048373",
+   "items": 20,
+   "events": 0,
+   "latest": "2026-06-29",
+   "sample": [
+    "115年第1期",
+    "114年第2期",
+    "114年第1期"
+   ]
+  },
+  {
+   "site": "國家圖書館",
+   "region": "台北",
+   "url": "https://www.ncl.edu.tw/XCProduct/Rss?XsmSId=0Q035603469040775356",
+   "items": 20,
+   "events": 0,
+   "latest": "2026-08-30",
+   "sample": [
+    "115年第3期(總號第189期)",
+    "115年第2期(總號第188期)",
+    "115年第1期(總號第187期)"
+   ]
+  },
+  {
+   "site": "國家圖書館",
+   "region": "台北",
+   "url": "https://www.ncl.edu.tw/XCProduct/Rss?XsmSId=0Q035603511763492328",
+   "items": 20,
+   "events": 0,
+   "latest": "2026-08-13",
+   "sample": [
+    "Vol. 57 No. 3",
+    "Vol. 57 No. 2",
+    "Vol. 57 No. 1"
+   ]
+  },
+  {
+   "site": "新北市政府新聞局",
+   "region": "台北",
+   "url": "https://www.info.ntpc.gov.tw/feed/",
+   "items": 10,
+   "events": 0,
+   "latest": "2026-11-16",
+   "sample": [
+    "金采獎一路前行16年 侯友宜肯定有線電視深耕在地",
+    "AI Governance Reaches New Heights! New T",
+    "金獎紀錄片《隱蹟之書：重寫自我》登「2026新北市紀錄片獎影展」閉幕片 2027"
+   ]
+  },
+  {
+   "site": "國家圖書館",
+   "region": "台北",
+   "url": "https://www.ncl.edu.tw/XCProduct/Rss?XsmSId=0Q035603991816087425",
+   "items": 18,
+   "events": 0,
+   "latest": "2026-06-23",
+   "sample": [
+    "國家圖書館年報2025(National Central Library 202",
+    "國家圖書館年報2024(National Central Library 202",
+    "國家圖書館年報2023(National Central Library 202"
+   ]
+  },
+  {
+   "site": "國家圖書館",
+   "region": "台北",
+   "url": "https://www.ncl.edu.tw/XCProduct/Rss?XsmSId=0Q035603820559491425",
+   "items": 20,
+   "events": 0,
+   "latest": "2026-09-29",
+   "sample": [
+    "中華民國一一四年圖書館年鑑",
+    "中華民國一一三年圖書館年鑑",
+    "中華民國一一二年圖書館年鑑"
+   ]
+  },
+  {
+   "site": "世新大學",
+   "region": "台北",
+   "url": "https://cc.web.shu.edu.tw/feed/",
+   "items": 5,
+   "events": 0,
+   "latest": "2026-11-27",
+   "sample": [
+    "校務系統出現「403－禁止拒絕存取」訊息時，請先連線學校 Wi-Fi 或 VPN",
+    "( 2026-11-25 資安提醒 🔔)  慎防假冒校長寄件之釣魚郵件",
+    "行政單位及院系所網站安全升級：115年11月19日 (四) 中午期間 “請勿更新"
+   ]
+  },
+  {
+   "site": "臺北市政府衛生局",
+   "region": "台北",
+   "url": "https://health.gov.taipei/OpenData.aspx?SN=C1B717EC212F333F",
+   "items": 50,
+   "events": 3,
+   "latest": "2026-11-24",
+   "sample": [
+    "臺北市政府衛生局公布115年9月生鮮蔬果抽驗結果",
+    "臺北市衛生局公布115年可同時提供食品使用之中藥材抽驗結果",
+    "臺北市政府衛生局公布 115年度熱炒店食品抽驗結果"
+   ]
+  },
+  {
+   "site": "國家圖書館",
+   "region": "台北",
+   "url": "https://www.ncl.edu.tw/XCProduct/Rss?XsmSId=0Q035604894351531469",
+   "items": 20,
+   "events": 1,
+   "latest": "2026-07-31",
+   "sample": [
+    "114年臺灣期刊資源學術能量風貌報告",
+    "113年臺灣期刊資源學術能量風貌報告",
+    "圖書館青少年讀者服務指引"
+   ]
+  },
+  {
+   "site": "臺北市政府交通局",
+   "region": "台北",
+   "url": "https://dot.gov.taipei/OpenData.aspx?SN=80538E29C341F46F",
+   "items": 50,
+   "events": 4,
+   "latest": "2026-11-27",
+   "sample": [
+    "115年11月13日(五)至12月4日(五)臺北市政府交通局將辦理「115年第3",
+    "★2026大稻埕夏日節周邊停車格位管制公告",
+    "★2026大稻埕夏日節周邊公有停車場費率調整7月25日、8月5日及8月15日"
+   ]
+  },
+  {
+   "site": "臺北市政府交通局",
+   "region": "台北",
+   "url": "https://dot.gov.taipei/OpenData.aspx?SN=6A05CD3111F31D49",
+   "items": 50,
+   "events": 3,
+   "latest": "2026-11-26",
+   "sample": [
+    "因應陽管處「擎天崗區域施工」交通管制，公車配合調整措施",
+    "臺北市榮獲國土署行人交通安全設施考核雙優等 全國唯一",
+    "北投區泉源路11月28日投票日開放通行　 公車維持正常行駛"
+   ]
+  },
+  {
+   "site": "臺北市政府交通局",
+   "region": "台北",
+   "url": "https://dot.gov.taipei/OpenData.aspx?SN=081782A0013F46A4",
+   "items": 50,
+   "events": 6,
+   "latest": "2026-11-26",
+   "sample": [
+    "北投區泉源路11月28日投票日開放通行　 公車維持正常行駛",
+    "周末出遊免塞車！10/31臺北活動多，搭乘捷運、步行輕鬆玩",
+    "薔琵颱風遠離 臺北市公共運輸系統10月25日恢復營運"
+   ]
+  },
+  {
+   "site": "新北市家庭教育中心",
+   "region": "台北",
+   "url": "https://ntpc.familyedu.moe.gov.tw/rss.ashx?uid=3159&pid=3127",
+   "items": 20,
+   "events": 2,
+   "latest": "2026-11-25",
+   "sample": [
+    "116年「412-8185全國家庭教育諮詢專線」國定假 日、彈性調整之連續假日暫",
+    "新北市115年度推展家庭教育績優學校評選結果",
+    "轉知法務部因應「依托咪酯類毒品」改列為第一級毒品之宣導影片及電子圖卡"
+   ]
+  },
+  {
+   "site": "新北市家庭教育中心",
+   "region": "台北",
+   "url": "https://ntpc.familyedu.moe.gov.tw/Rss.ashx?uid=1058&pid=1057",
+   "items": 7,
+   "events": 0,
+   "latest": "2020-12-09",
+   "sample": [
+    "下次認證會議時間為110年1月21日（四），收件截止日為110年1月07日（四）",
+    "下次認證會議時間為109年11月20日（五），收件截止日為109年11月06日（",
+    "下次認證會議時間為109/9/17（四），收件截止日為109/9/7（一）（以郵"
+   ]
+  },
+  {
+   "site": "新北市家庭教育中心",
+   "region": "台北",
+   "url": "https://ntpc.familyedu.moe.gov.tw/Rss.ashx?uid=1059&pid=1057",
+   "items": 58,
+   "events": 1,
+   "latest": "2026-11-23",
+   "sample": [
+    "第124次認證會議時間",
+    "【課程訊息轉知】輔仁大學辦理家庭教育專業課程學士學分專班（週六輔大班）",
+    "第123次認證會議時間"
+   ]
+  },
+  {
+   "site": "臺北市政府交通局",
+   "region": "台北",
+   "url": "https://dot.gov.taipei/OpenData.aspx?SN=E0590DC55B09C7A7",
+   "items": 21,
+   "events": 0,
+   "latest": "2022-08-05",
+   "sample": [
+    "臺北市公有停車場收費費率自治條例修正-公聽會資訊",
+    "臺北市公有停車場收費費率自治條例修正公聽會會報告書",
+    "臺北市公有停車場收費費率自治條例修正公聽會會議紀錄"
+   ]
+  },
+  {
+   "site": "臺北市政府工務局水利處",
+   "region": "台北",
+   "url": "https://heo.gov.taipei/OpenData.aspx?SN=EA8636589EB25170",
+   "items": 2,
+   "events": 0,
+   "latest": "2026-11-24",
+   "sample": [
+    "【人事公告】115年第12次臺北市政府各機關委託臺北市就業服務處公開甄試約聘僱人",
+    "【公告】臺北市公告「臺北市私有建築設置補助防水閘門建議廠商」名冊及諮詢事項"
+   ]
+  },
+  {
+   "site": "臺北市立文獻館",
+   "region": "台北",
+   "url": "https://www.chr.gov.taipei/OpenData.aspx?SN=6A52BD738030FA60",
+   "items": 50,
+   "events": 14,
+   "latest": "2026-11-11",
+   "sample": [
+    "臺北第一中學校印、後藤新平書軸等3案3件校園古物獲指定臺北市一般古物文化資產",
+    "《臺北市立文獻館典藏地圖專輯》新書發表系列講座-打開地圖，打開時空堆疊的城市脈絡",
+    "臺北市立文獻館《請播A面第2首》熱力開展！從露天歌棚到唱片行，看見流行音樂風景的"
+   ]
+  },
+  {
+   "site": "臺北市立文獻館",
+   "region": "台北",
+   "url": "https://www.chr.gov.taipei/OpenData.aspx?SN=15B0F10D8ADBD180",
+   "items": 50,
+   "events": 4,
+   "latest": "2026-11-28",
+   "sample": [
+    "為本所辦理115年度逾期未辦繼承登記土地及建物移送國有財產署標售，茲因被繼承人陳",
+    "公示送達許○雄君申領「110年衛生福利部因應疫情擴大急難紓困金」溢領追繳通知書。",
+    "公告訂定「臺北市事業單位癌症病友勞動權益指導原則」"
+   ]
+  },
+  {
+   "site": "臺北市政府工務局水利處",
+   "region": "台北",
+   "url": "https://heo.gov.taipei/OpenData.aspx?SN=9DEC8BC72B628AB4",
+   "items": 50,
+   "events": 2,
+   "latest": "2026-11-27",
+   "sample": [
+    "「吳興街260巷及284巷18弄排水改善工程」 115/11/30-116/7/",
+    "「圓山觀景台至下游溜冰場旁自行車道」 11/30-12/2 因施工封閉",
+    "「彩虹河濱公園河道區麥帥二橋下至下游網球場旁自行車道」 11/29-12/1 因"
+   ]
   }
  ],
  "scanned": [
@@ -2017,6 +2341,44 @@
   "https://www.nfu.edu.tw",
   "https://www.chcg.gov.tw/TSO/tianwei",
   "https://www.chcg.gov.tw/TSO/shetou",
-  "https://www.chcg.gov.tw/TSO/fuxing"
+  "https://www.chcg.gov.tw/TSO/fuxing",
+  "https://www.chr.gov.taipei",
+  "https://www.ncl.edu.tw",
+  "https://228memorialmuseum.gov.taipei",
+  "https://www.nmh.gov.tw",
+  "https://www.ntust.edu.tw",
+  "https://www.museum.org.tw",
+  "https://www.chimeimuseum.org",
+  "https://www.ntm.gov.tw",
+  "https://www.ntl.edu.tw",
+  "https://www.culture.ntpc.gov.tw",
+  "https://www.ntu.edu.tw",
+  "https://www.mmot.com.tw",
+  "https://www.ntpu.edu.tw",
+  "https://www.utaipei.edu.tw",
+  "https://www.scu.edu.tw",
+  "https://www.usc.edu.tw",
+  "https://www.pccu.edu.tw",
+  "https://www.ntut.edu.tw",
+  "https://www.tidf.org.tw",
+  "https://www.taipeiff.taipei",
+  "https://www.shu.edu.tw",
+  "https://www.tibe.org.tw",
+  "https://tour.ntpc.gov.tw",
+  "https://www.ahiqo.ntpc.gov.tw",
+  "https://www.goldenhorse.org.tw",
+  "https://www.info.ntpc.gov.tw",
+  "https://ntpc.familyedu.moe.gov.tw",
+  "https://www.epd.ntpc.gov.tw",
+  "https://www.travel.taipei",
+  "https://health.gov.taipei",
+  "https://heo.gov.taipei",
+  "https://www.ca.ntpc.gov.tw",
+  "https://www.dot.gov.taipei",
+  "https://www.ycc.org.tw",
+  "https://www.btcc.org.tw",
+  "https://www.bqsports.com.tw",
+  "https://www.xzsports.com.tw",
+  "https://www.economic.ntpc.gov.tw"
  ]
 }
