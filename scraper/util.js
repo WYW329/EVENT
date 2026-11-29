@@ -6,6 +6,20 @@ const HOST_GAP_MS = Number(process.env.HOST_GAP_MS ?? 1500);
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
+// 全部來源加起來同時最多幾個請求：雲端主機一次開太多連線會連不出去（fetch failed）
+const MAX_CONCURRENT = Number(process.env.MAX_CONCURRENT_FETCH ?? 12);
+let active = 0;
+const waiting = [];
+async function acquire() {
+  if (active < MAX_CONCURRENT) { active++; return; }
+  await new Promise((r) => waiting.push(r));
+}
+function releaseSlot() {
+  const next = waiting.shift();
+  if (next) next();
+  else active--;
+}
+
 /** 同一個主機一次只發一個請求，請求之間至少隔 HOST_GAP_MS，避免被市府網站擋。 */
 export async function politeFetch(url, opts = {}, { retries = 2, timeoutMs = 30000 } = {}) {
   const host = new URL(url).host;
@@ -16,6 +30,7 @@ export async function politeFetch(url, opts = {}, { retries = 2, timeoutMs = 300
   await prev;
   try {
     for (let attempt = 0; ; attempt++) {
+      await acquire();
       try {
         const res = await fetch(url, {
           ...opts,
@@ -23,10 +38,18 @@ export async function politeFetch(url, opts = {}, { retries = 2, timeoutMs = 300
           signal: AbortSignal.timeout(timeoutMs),
         });
         if (res.status >= 500 && attempt < retries) throw new Error(`HTTP ${res.status}`);
-        return res;
+        // 內容也讀完才放出名額（不然下載內容的連線不算在上限裡）
+        const body = await res.arrayBuffer();
+        return new Response(body, { status: res.status, statusText: res.statusText, headers: res.headers });
       } catch (err) {
-        if (attempt >= retries) throw err;
+        if (attempt >= retries) {
+          // 附上原因代碼（ENOTFOUND、ECONNRESET、UND_ERR_CONNECT_TIMEOUT…）方便查
+          const code = err.cause?.code ?? err.cause?.name;
+          throw code && !String(err.message).includes(code) ? new Error(`${err.message}（${code}）`) : err;
+        }
         await sleep(2000 * (attempt + 1));
+      } finally {
+        releaseSlot();
       }
     }
   } finally {
