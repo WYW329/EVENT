@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-28",
+ "updatedAt": "2026-11-29",
  "sites": [
   {
    "category": "報名預約",
@@ -63,7 +63,7 @@
    "region": "桃園",
    "via": [
     "文化部藝文活動",
-    "WeKenGo 週末去哪玩"
+    "OPENTIX"
    ]
   },
   {
@@ -78,10 +78,7 @@
    "name": "文化局",
    "url": "https://culture.tycg.gov.tw/",
    "region": "桃園",
-   "via": [
-    "文化部藝文活動",
-    "OPENTIX"
-   ]
+   "auto": true
   },
   {
    "category": "市府機關",
@@ -136,7 +133,8 @@
    "category": "市府機關",
    "name": "教育局",
    "url": "https://www.tyc.edu.tw/",
-   "region": "桃園"
+   "region": "桃園",
+   "auto": true
   },
   {
    "category": "市府機關",
@@ -250,7 +248,8 @@
    "category": "區公所",
    "name": "龜山區公所",
    "url": "https://www.guishan.tycg.gov.tw/",
-   "region": "桃園"
+   "region": "桃園",
+   "auto": true
   },
   {
    "category": "區公所",
@@ -313,10 +312,7 @@
    "name": "大溪木藝生態博物館",
    "url": "https://wem.tycg.gov.tw/",
    "region": "桃園",
-   "via": [
-    "文化部藝文活動",
-    "WeKenGo 週末去哪玩"
-   ]
+   "auto": true
   },
   {
    "category": "藝文場館",
@@ -369,10 +365,7 @@
    "name": "中原大學",
    "url": "https://www.cycu.edu.tw/",
    "region": "桃園",
-   "via": [
-    "非池中藝術網",
-    "WeKenGo 週末去哪玩"
-   ]
+   "auto": true
   },
   {
    "category": "藝文場館",
@@ -384,7 +377,8 @@
    "category": "藝文場館",
    "name": "銘傳大學",
    "url": "https://www.mcu.edu.tw/",
-   "region": "桃園"
+   "region": "桃園",
+   "auto": true
   },
   {
    "category": "藝文場館",
@@ -568,10 +562,7 @@
    "name": "臺北市政府",
    "url": "https://www.gov.taipei/",
    "region": "台北",
-   "via": [
-    "WeKenGo 週末去哪玩",
-    "臺北市民政局"
-   ]
+   "auto": true
   },
   {
    "category": "市府機關",
@@ -618,7 +609,8 @@
    "category": "市府機關",
    "name": "臺北市政府教育局",
    "url": "https://www.doe.gov.taipei/",
-   "region": "台北"
+   "region": "台北",
+   "auto": true
   },
   {
    "category": "市府機關",
@@ -1002,10 +994,7 @@
    "name": "國立中正紀念堂",
    "url": "https://www.cksmh.gov.tw/",
    "region": "台北",
-   "via": [
-    "WeKenGo 週末去哪玩",
-    "文化部藝文活動"
-   ]
+   "auto": true
   },
   {
    "category": "藝文場館",
@@ -1133,10 +1122,7 @@
    "name": "國立臺北藝術大學",
    "url": "https://www.tnua.edu.tw/",
    "region": "台北",
-   "via": [
-    "OPENTIX",
-    "非池中藝術網"
-   ]
+   "auto": true
   },
   {
    "category": "藝文場館",
@@ -1281,7 +1267,8 @@
    "category": "觀光休閒",
    "name": "貓空纜車",
    "url": "https://www.gondola.taipei/",
-   "region": "台北"
+   "region": "台北",
+   "auto": true
   },
   {
    "category": "觀光休閒",
@@ -1345,10 +1332,7 @@
    "category": "商場百貨",
    "name": "京站時尚廣場",
    "url": "https://www.qsquare.com.tw/",
-   "region": "台北",
-   "via": [
-    "WeKenGo 週末去哪玩"
-   ]
+   "region": "台北"
   },
   {
    "category": "商場百貨",
@@ -1414,10 +1398,7 @@
    "name": "臺北小巨蛋",
    "url": "https://www.arena.taipei/",
    "region": "台北",
-   "via": [
-    "WeKenGo 週末去哪玩",
-    "KKTIX"
-   ]
+   "auto": true
   },
   {
    "category": "運動賽事",
@@ -1425,7 +1406,8 @@
    "url": "https://www.taipeicitymarathon.com/",
    "region": "台北",
    "via": [
-    "臺北旅遊網"
+    "臺北旅遊網",
+    "臺北市運動中心"
    ]
   },
   {
@@ -1494,10 +1476,7 @@
    "name": "PIPE Live Music",
    "url": "https://www.pipelivemusic.com/",
    "region": "台北",
-   "via": [
-    "WeKenGo 週末去哪玩",
-    "KKTIX"
-   ]
+   "auto": true
   },
   {
    "category": "Live House",
@@ -1514,8 +1493,8 @@
    "url": "https://www.instagram.com/sub.taipei/",
    "region": "台北",
    "via": [
-    "WeKenGo 週末去哪玩",
-    "iNDIEVOX"
+    "iNDIEVOX",
+    "KKTIX"
    ]
   },
   {
@@ -1552,10 +1531,7 @@
    "name": "牯嶺街小劇場",
    "url": "https://www.glt.org.tw/",
    "region": "台北",
-   "via": [
-    "OPENTIX",
-    "WeKenGo 週末去哪玩"
-   ]
+   "auto": true
   },
   {
    "category": "小劇場",
@@ -1623,7 +1599,7 @@
    "region": "台北",
    "via": [
     "台北當代藝術館",
-    "WeKenGo 週末去哪玩"
+    "臺北旅遊網"
    ]
   },
   {
@@ -1674,10 +1650,7 @@
    "category": "畫廊空間",
    "name": "台北國際藝術村",
    "url": "https://www.artistvillage.org/",
-   "region": "台北",
-   "via": [
-    "WeKenGo 週末去哪玩"
-   ]
+   "region": "台北"
   },
   {
    "category": "歷史街區",
@@ -1700,9 +1673,7 @@
    "name": "臺北市運動中心",
    "url": "https://sports.gov.taipei/",
    "region": "台北",
-   "via": [
-    "WeKenGo 週末去哪玩"
-   ]
+   "auto": true
   },
   {
    "category": "觀光休閒",
@@ -2041,7 +2012,8 @@
    "category": "市府機關",
    "name": "基隆家庭教育中心",
    "url": "https://kl.familyedu.moe.gov.tw/",
-   "region": "基隆"
+   "region": "基隆",
+   "auto": true
   },
   {
    "category": "區公所",
@@ -2318,7 +2290,8 @@
    "category": "市府機關",
    "name": "基隆市政府客家事務",
    "url": "https://www.klcg.gov.tw/",
-   "region": "基隆"
+   "region": "基隆",
+   "auto": true
   },
   {
    "category": "市府機關",
@@ -2449,7 +2422,10 @@
    "category": "學校社團",
    "name": "基隆市家庭教育中心",
    "url": "https://kl.familyedu.moe.gov.tw/",
-   "region": "基隆"
+   "region": "基隆",
+   "via": [
+    "基隆家庭教育中心"
+   ]
   },
   {
    "category": "平台",
@@ -2491,17 +2467,17 @@
    "category": "市府機關",
    "name": "新竹市立動物園",
    "url": "https://zoo.hccg.gov.tw/",
-   "region": "新竹"
+   "region": "新竹",
+   "via": [
+    "新竹市公共圖書館"
+   ]
   },
   {
    "category": "市府機關",
    "name": "新竹市公共圖書館",
    "url": "https://library.hccg.gov.tw/",
    "region": "新竹",
-   "via": [
-    "WeKenGo 週末去哪玩",
-    "新竹縣政府文化局"
-   ]
+   "auto": true
   },
   {
    "category": "市府機關",
@@ -2564,7 +2540,8 @@
    "category": "市府機關",
    "name": "新竹縣政府客家事務處",
    "url": "https://www.hsinchu.gov.tw/",
-   "region": "新竹"
+   "region": "新竹",
+   "auto": true
   },
   {
    "category": "市府機關",
@@ -2801,7 +2778,8 @@
    "category": "觀光休閒",
    "name": "綠世界生態農場",
    "url": "https://www.green-world.com.tw/",
-   "region": "新竹"
+   "region": "新竹",
+   "auto": true
   },
   {
    "category": "觀光休閒",
@@ -2931,6 +2909,97 @@
    "auto": true
   },
   {
+   "category": "區公所",
+   "name": "五峰鄉公所",
+   "url": "https://wufeng.hsinchu.gov.tw/",
+   "region": "新竹",
+   "via": [
+    "文化部藝文活動",
+    "WeKenGo 週末去哪玩"
+   ]
+  },
+  {
+   "category": "區公所",
+   "name": "寶山鄉公所",
+   "url": "https://baoshan.hsinchu.gov.tw/",
+   "region": "新竹"
+  },
+  {
+   "category": "區公所",
+   "name": "尖石鄉公所",
+   "url": "http://www.hccst.gov.tw/home.php",
+   "region": "新竹",
+   "via": [
+    "WeKenGo 週末去哪玩"
+   ]
+  },
+  {
+   "category": "區公所",
+   "name": "峨眉鄉公所",
+   "url": "https://emei.hsinchu.gov.tw/",
+   "region": "新竹"
+  },
+  {
+   "category": "區公所",
+   "name": "新埔鎮公所",
+   "url": "https://xinpu.hsinchu.gov.tw/",
+   "region": "新竹"
+  },
+  {
+   "category": "區公所",
+   "name": "新豐鄉公所",
+   "url": "https://www.hchfe.gov.tw",
+   "region": "新竹",
+   "via": [
+    "WeKenGo 週末去哪玩"
+   ]
+  },
+  {
+   "category": "區公所",
+   "name": "橫山鄉公所",
+   "url": "https://hengshan.hsinchu.gov.tw/",
+   "region": "新竹"
+  },
+  {
+   "category": "區公所",
+   "name": "竹北市公所",
+   "url": "https://www.zhubei.gov.tw/",
+   "region": "新竹",
+   "via": [
+    "WeKenGo 週末去哪玩",
+    "新竹縣政府客家事務處"
+   ]
+  },
+  {
+   "category": "區公所",
+   "name": "竹東鎮公所",
+   "url": "https://zhudong.hsinchu.gov.tw/",
+   "region": "新竹",
+   "via": [
+    "WeKenGo 週末去哪玩",
+    "OPENTIX"
+   ]
+  },
+  {
+   "category": "區公所",
+   "name": "芎林鄉公所",
+   "url": "https://qionglin.hsinchu.gov.tw/",
+   "region": "新竹",
+   "via": [
+    "WeKenGo 週末去哪玩",
+    "KKTIX"
+   ]
+  },
+  {
+   "category": "區公所",
+   "name": "關西鎮公所",
+   "url": "https://guanxi.hsinchu.gov.tw/",
+   "region": "新竹",
+   "via": [
+    "WeKenGo 週末去哪玩"
+   ]
+  },
+  {
    "category": "市府機關",
    "name": "宜蘭縣政府（最新活動）",
    "url": "https://www.e-land.gov.tw/News.aspx?n=6&sms=9831",
@@ -2948,7 +3017,8 @@
    "category": "市府機關",
    "name": "宜蘭縣政府工商旅遊處",
    "url": "https://www.e-land.gov.tw/",
-   "region": "宜蘭"
+   "region": "宜蘭",
+   "auto": true
   },
   {
    "category": "市府機關",
@@ -2956,6 +3026,7 @@
    "url": "https://www.ilccb.gov.tw/",
    "region": "宜蘭",
    "via": [
+    "臺中市立圖書館",
     "WeKenGo 週末去哪玩"
    ]
   },
@@ -2969,7 +3040,8 @@
    "category": "市府機關",
    "name": "宜蘭縣政府教育處",
    "url": "https://www.ilc.edu.tw/",
-   "region": "宜蘭"
+   "region": "宜蘭",
+   "auto": true
   },
   {
    "category": "市府機關",
@@ -2988,10 +3060,7 @@
    "name": "國立傳統藝術中心（宜蘭傳藝園區）",
    "url": "https://www.ncfta.gov.tw/",
    "region": "宜蘭",
-   "via": [
-    "WeKenGo 週末去哪玩",
-    "觀光署活動"
-   ]
+   "auto": true
   },
   {
    "category": "藝文場館",
@@ -3018,7 +3087,8 @@
    "url": "https://www.ilccb.gov.tw/",
    "region": "宜蘭",
    "via": [
-    "WeKenGo 週末去哪玩"
+    "WeKenGo 週末去哪玩",
+    "臺中市立圖書館"
    ]
   },
   {
@@ -3220,6 +3290,52 @@
    "auto": true
   },
   {
+   "category": "區公所",
+   "name": "羅東鎮公所",
+   "url": "https://www.lotong.gov.tw/",
+   "region": "宜蘭",
+   "via": [
+    "WeKenGo 週末去哪玩",
+    "臺中市立圖書館"
+   ]
+  },
+  {
+   "category": "區公所",
+   "name": "蘇澳鎮公所",
+   "url": "https://www.suao.gov.tw/",
+   "region": "宜蘭",
+   "via": [
+    "WeKenGo 週末去哪玩"
+   ]
+  },
+  {
+   "category": "區公所",
+   "name": "壯圍鄉公所",
+   "url": "https://www.jw.gov.tw/",
+   "region": "宜蘭"
+  },
+  {
+   "category": "區公所",
+   "name": "員山鄉公所",
+   "url": "https://www.yuanshan.gov.tw/",
+   "region": "宜蘭"
+  },
+  {
+   "category": "區公所",
+   "name": "冬山鄉公所",
+   "url": "https://www.dongshan.gov.tw/",
+   "region": "宜蘭",
+   "via": [
+    "WeKenGo 週末去哪玩"
+   ]
+  },
+  {
+   "category": "區公所",
+   "name": "三星鄉公所",
+   "url": "https://www.sanshing.gov.tw/",
+   "region": "宜蘭"
+  },
+  {
    "category": "市府機關",
    "name": "苗栗縣政府（活動訊息）",
    "url": "https://www.miaoli.gov.tw/News.aspx?n=44&sms=9737",
@@ -3231,10 +3347,7 @@
    "name": "苗栗縣政府文化觀光局",
    "url": "https://www.mlc.gov.tw/",
    "region": "苗栗",
-   "via": [
-    "WeKenGo 週末去哪玩",
-    "文化部藝文活動"
-   ]
+   "auto": true
   },
   {
    "category": "市府機關",
@@ -3262,7 +3375,8 @@
    "category": "市府機關",
    "name": "苗栗縣家庭教育中心",
    "url": "https://mlc.familyedu.moe.gov.tw/",
-   "region": "苗栗"
+   "region": "苗栗",
+   "auto": true
   },
   {
    "category": "藝文場館",
@@ -3296,7 +3410,8 @@
    "url": "https://thcdc.hakka.gov.tw/",
    "region": "苗栗",
    "via": [
-    "文化部藝文活動"
+    "文化部藝文活動",
+    "臺北市政府教育局"
    ]
   },
   {
@@ -3304,10 +3419,7 @@
    "name": "三義木雕博物館",
    "url": "https://wood.mlc.gov.tw/",
    "region": "苗栗",
-   "via": [
-    "WeKenGo 週末去哪玩",
-    "文化部藝文活動"
-   ]
+   "auto": true
   },
   {
    "category": "藝文場館",
@@ -3408,7 +3520,8 @@
    "url": "https://www.shangshun.com.tw/",
    "region": "苗栗",
    "via": [
-    "WeKenGo 週末去哪玩"
+    "WeKenGo 週末去哪玩",
+    "苗栗縣政府文化觀光局"
    ]
   },
   {
@@ -3452,6 +3565,150 @@
    "url": "https://kktix.com/events?search=%E8%8B%97%E6%A0%97",
    "region": "苗栗",
    "auto": true
+  },
+  {
+   "category": "區公所",
+   "name": "三灣鄉公所",
+   "url": "https://www.sanwan.gov.tw/",
+   "region": "苗栗",
+   "via": [
+    "集集鎮公所",
+    "WeKenGo 週末去哪玩"
+   ]
+  },
+  {
+   "category": "區公所",
+   "name": "三義鄉公所",
+   "url": "https://www.sanyi.gov.tw/",
+   "region": "苗栗",
+   "via": [
+    "WeKenGo 週末去哪玩",
+    "文化部藝文活動"
+   ]
+  },
+  {
+   "category": "區公所",
+   "name": "公館鄉公所",
+   "url": "https://www.kungkuan.gov.tw/",
+   "region": "苗栗",
+   "via": [
+    "文化部藝文活動"
+   ]
+  },
+  {
+   "category": "區公所",
+   "name": "卓蘭鎮公所",
+   "url": "https://www.juolan.gov.tw/",
+   "region": "苗栗",
+   "via": [
+    "文化部藝文活動"
+   ]
+  },
+  {
+   "category": "區公所",
+   "name": "南庄鄉公所",
+   "url": "https://www.nanchuang.gov.tw/",
+   "region": "苗栗"
+  },
+  {
+   "category": "區公所",
+   "name": "大湖鄉公所",
+   "url": "https://www.dahu.gov.tw/",
+   "region": "苗栗"
+  },
+  {
+   "category": "區公所",
+   "name": "後龍鎮公所",
+   "url": "https://www.houlong.gov.tw/",
+   "region": "苗栗",
+   "via": [
+    "WeKenGo 週末去哪玩"
+   ]
+  },
+  {
+   "category": "區公所",
+   "name": "泰安鄉公所",
+   "url": "https://www.taian.gov.tw/",
+   "region": "苗栗"
+  },
+  {
+   "category": "區公所",
+   "name": "獅潭鄉公所",
+   "url": "https://www.stan.gov.tw/",
+   "region": "苗栗"
+  },
+  {
+   "category": "區公所",
+   "name": "竹南鎮公所",
+   "url": "https://www.chunan.gov.tw/",
+   "region": "苗栗"
+  },
+  {
+   "category": "區公所",
+   "name": "苑裡鎮公所",
+   "url": "https://www.yuanli.gov.tw/",
+   "region": "苗栗"
+  },
+  {
+   "category": "區公所",
+   "name": "苗栗市公所",
+   "url": "https://www.mlcg.gov.tw/",
+   "region": "苗栗",
+   "via": [
+    "WeKenGo 週末去哪玩"
+   ]
+  },
+  {
+   "category": "區公所",
+   "name": "西湖鄉公所",
+   "url": "https://www.xihu.gov.tw/",
+   "region": "苗栗"
+  },
+  {
+   "category": "區公所",
+   "name": "通霄鎮公所",
+   "url": "https://www.tungshiau.gov.tw/",
+   "region": "苗栗",
+   "via": [
+    "WeKenGo 週末去哪玩"
+   ]
+  },
+  {
+   "category": "區公所",
+   "name": "造橋鄉公所",
+   "url": "https://www.tch.gov.tw/",
+   "region": "苗栗",
+   "via": [
+    "苗栗縣政府文化觀光局"
+   ]
+  },
+  {
+   "category": "區公所",
+   "name": "銅鑼鄉公所",
+   "url": "https://www.tongluo.gov.tw/",
+   "region": "苗栗",
+   "via": [
+    "臺北市政府教育局"
+   ]
+  },
+  {
+   "category": "區公所",
+   "name": "頭份市公所",
+   "url": "https://www.toufen.gov.tw/",
+   "region": "苗栗",
+   "via": [
+    "WeKenGo 週末去哪玩",
+    "文化部藝文活動"
+   ]
+  },
+  {
+   "category": "區公所",
+   "name": "頭屋鄉公所",
+   "url": "https://www.touwu.gov.tw/",
+   "region": "苗栗",
+   "via": [
+    "WeKenGo 週末去哪玩"
+   ]
   },
   {
    "category": "市府機關",
@@ -3511,10 +3768,7 @@
    "category": "市府機關",
    "name": "臺中市政府客家事務委員會",
    "url": "https://www.hakka.taichung.gov.tw/",
-   "region": "台中",
-   "via": [
-    "WeKenGo 週末去哪玩"
-   ]
+   "region": "台中"
   },
   {
    "category": "市府機關",
@@ -3527,20 +3781,14 @@
    "name": "臺中市立圖書館",
    "url": "https://www.library.taichung.gov.tw/",
    "region": "台中",
-   "via": [
-    "WeKenGo 週末去哪玩",
-    "文化部藝文活動"
-   ]
+   "auto": true
   },
   {
    "category": "市府機關",
    "name": "臺中市文化資產處",
    "url": "https://www.tchac.taichung.gov.tw/",
    "region": "台中",
-   "via": [
-    "WeKenGo 週末去哪玩",
-    "文化部藝文活動"
-   ]
+   "auto": true
   },
   {
    "category": "藝文場館",
@@ -3665,10 +3913,7 @@
    "name": "國立中興大學",
    "url": "https://www.nchu.edu.tw/",
    "region": "台中",
-   "via": [
-    "文化部藝文活動",
-    "WeKenGo 週末去哪玩"
-   ]
+   "auto": true
   },
   {
    "category": "藝文場館",
@@ -3874,6 +4119,169 @@
    "auto": true
   },
   {
+   "category": "區公所",
+   "name": "中區公所（台中）",
+   "url": "https://www.central.taichung.gov.tw/",
+   "region": "台中"
+  },
+  {
+   "category": "區公所",
+   "name": "東區公所（台中）",
+   "url": "https://www.east.taichung.gov.tw/",
+   "region": "台中"
+  },
+  {
+   "category": "區公所",
+   "name": "南區公所（台中）",
+   "url": "https://www.south.taichung.gov.tw/",
+   "region": "台中"
+  },
+  {
+   "category": "區公所",
+   "name": "北區公所（台中）",
+   "url": "https://www.north.taichung.gov.tw/",
+   "region": "台中"
+  },
+  {
+   "category": "區公所",
+   "name": "北屯區公所（台中）",
+   "url": "https://www.beitun.taichung.gov.tw/",
+   "region": "台中",
+   "via": [
+    "WeKenGo 週末去哪玩"
+   ]
+  },
+  {
+   "category": "區公所",
+   "name": "西屯區公所（台中）",
+   "url": "https://www.xitun.taichung.gov.tw/",
+   "region": "台中",
+   "via": [
+    "WeKenGo 週末去哪玩"
+   ]
+  },
+  {
+   "category": "區公所",
+   "name": "南屯區公所（台中）",
+   "url": "https://www.nantun.taichung.gov.tw/",
+   "region": "台中",
+   "via": [
+    "觀光署活動",
+    "KKTIX"
+   ]
+  },
+  {
+   "category": "區公所",
+   "name": "太平區公所（台中）",
+   "url": "https://www.taiping.taichung.gov.tw/",
+   "region": "台中",
+   "via": [
+    "南投縣立圖書館"
+   ]
+  },
+  {
+   "category": "區公所",
+   "name": "大里區公所（台中）",
+   "url": "https://www.dali.taichung.gov.tw/",
+   "region": "台中"
+  },
+  {
+   "category": "區公所",
+   "name": "烏日區公所（台中）",
+   "url": "https://www.wuri.taichung.gov.tw/",
+   "region": "台中"
+  },
+  {
+   "category": "區公所",
+   "name": "后里區公所（台中）",
+   "url": "https://www.houli.taichung.gov.tw/",
+   "region": "台中"
+  },
+  {
+   "category": "區公所",
+   "name": "石岡區公所（台中）",
+   "url": "https://www.shigang.taichung.gov.tw/",
+   "region": "台中"
+  },
+  {
+   "category": "區公所",
+   "name": "東勢區公所（台中）",
+   "url": "https://www.dongshi.taichung.gov.tw/",
+   "region": "台中"
+  },
+  {
+   "category": "區公所",
+   "name": "和平區公所（台中）",
+   "url": "https://www.heping.taichung.gov.tw/",
+   "region": "台中"
+  },
+  {
+   "category": "區公所",
+   "name": "新社區公所（台中）",
+   "url": "https://www.xinshe.taichung.gov.tw/",
+   "region": "台中",
+   "via": [
+    "WeKenGo 週末去哪玩"
+   ]
+  },
+  {
+   "category": "區公所",
+   "name": "潭子區公所（台中）",
+   "url": "https://www.tanzi.taichung.gov.tw/",
+   "region": "台中"
+  },
+  {
+   "category": "區公所",
+   "name": "大雅區公所（台中）",
+   "url": "https://www.daya.taichung.gov.tw/",
+   "region": "台中",
+   "via": [
+    "WeKenGo 週末去哪玩"
+   ]
+  },
+  {
+   "category": "區公所",
+   "name": "神岡區公所（台中）",
+   "url": "https://www.shengang.taichung.gov.tw/",
+   "region": "台中"
+  },
+  {
+   "category": "區公所",
+   "name": "大肚區公所（台中）",
+   "url": "https://www.dadu.taichung.gov.tw/",
+   "region": "台中"
+  },
+  {
+   "category": "區公所",
+   "name": "沙鹿區公所（台中）",
+   "url": "https://www.shalu.taichung.gov.tw/",
+   "region": "台中",
+   "via": [
+    "WeKenGo 週末去哪玩"
+   ]
+  },
+  {
+   "category": "區公所",
+   "name": "龍井區公所（台中）",
+   "url": "https://www.longjing.taichung.gov.tw/",
+   "region": "台中"
+  },
+  {
+   "category": "區公所",
+   "name": "清水區公所（台中）",
+   "url": "https://www.qingshui.taichung.gov.tw/",
+   "region": "台中"
+  },
+  {
+   "category": "區公所",
+   "name": "大甲區公所（台中）",
+   "url": "https://www.dajia.taichung.gov.tw/",
+   "region": "台中",
+   "via": [
+    "臺中市政府"
+   ]
+  },
+  {
    "category": "市府機關",
    "name": "彰化縣政府（活動快訊）",
    "url": "https://www.chcg.gov.tw/ch2/actives.aspx",
@@ -3891,7 +4299,8 @@
    "category": "市府機關",
    "name": "彰化縣觀光旅遊網",
    "url": "https://tourism.chcg.gov.tw/",
-   "region": "彰化"
+   "region": "彰化",
+   "auto": true
   },
   {
    "category": "市府機關",
@@ -3907,7 +4316,8 @@
    "category": "市府機關",
    "name": "彰化縣政府社會處",
    "url": "https://www.chcg.gov.tw/",
-   "region": "彰化"
+   "region": "彰化",
+   "auto": true
   },
   {
    "category": "市府機關",
@@ -3919,7 +4329,8 @@
    "category": "市府機關",
    "name": "彰化縣家庭教育中心",
    "url": "https://chc.familyedu.moe.gov.tw/",
-   "region": "彰化"
+   "region": "彰化",
+   "auto": true
   },
   {
    "category": "藝文場館",
@@ -3976,7 +4387,10 @@
    "category": "藝文場館",
    "name": "國立彰化師範大學",
    "url": "https://www.ncue.edu.tw/",
-   "region": "彰化"
+   "region": "彰化",
+   "via": [
+    "教育局"
+   ]
   },
   {
    "category": "節慶活動",
@@ -4006,8 +4420,8 @@
    "url": "https://www.bocach.gov.tw/",
    "region": "彰化",
    "via": [
-    "WeKenGo 週末去哪玩",
-    "彰化縣文化局"
+    "彰化縣文化局",
+    "WeKenGo 週末去哪玩"
    ]
   },
   {
@@ -4098,6 +4512,203 @@
    "auto": true
   },
   {
+   "category": "區公所",
+   "name": "二林鎮公所",
+   "url": "https://www.chcg.gov.tw/TSO/erlin/",
+   "region": "彰化",
+   "via": [
+    "文化部藝文活動"
+   ]
+  },
+  {
+   "category": "區公所",
+   "name": "二水鄉公所",
+   "url": "https://www.chcg.gov.tw/TSO/ershui",
+   "region": "彰化",
+   "via": [
+    "文化部藝文活動"
+   ]
+  },
+  {
+   "category": "區公所",
+   "name": "伸港鄉公所",
+   "url": "https://www.chcg.gov.tw/TSO/shengang/",
+   "region": "彰化"
+  },
+  {
+   "category": "區公所",
+   "name": "北斗鎮公所",
+   "url": "https://www.chcg.gov.tw/TSO/beidou/",
+   "region": "彰化",
+   "via": [
+    "文化部藝文活動"
+   ]
+  },
+  {
+   "category": "區公所",
+   "name": "和美鎮公所",
+   "url": "https://www.chcg.gov.tw/TSO/hemei",
+   "region": "彰化",
+   "via": [
+    "文化部藝文活動"
+   ]
+  },
+  {
+   "category": "區公所",
+   "name": "員林市公所",
+   "url": "https://www.chcg.gov.tw/TSO/yuanlin",
+   "region": "彰化",
+   "via": [
+    "文化部藝文活動"
+   ]
+  },
+  {
+   "category": "區公所",
+   "name": "埔心鄉公所",
+   "url": "https://www.chcg.gov.tw/TSO/puxin",
+   "region": "彰化",
+   "via": [
+    "文化部藝文活動"
+   ]
+  },
+  {
+   "category": "區公所",
+   "name": "埔鹽鄉公所",
+   "url": "https://www.puyan.gov.tw",
+   "region": "彰化",
+   "auto": true
+  },
+  {
+   "category": "區公所",
+   "name": "埤頭鄉公所",
+   "url": "https://www.chcg.gov.tw/TSO/pitou/",
+   "region": "彰化"
+  },
+  {
+   "category": "區公所",
+   "name": "大城鄉公所",
+   "url": "https://www.chcg.gov.tw/TSO/dacheng/",
+   "region": "彰化",
+   "via": [
+    "文化部藝文活動"
+   ]
+  },
+  {
+   "category": "區公所",
+   "name": "大村鄉公所",
+   "url": "https://www.chcg.gov.tw/TSO/dacun/",
+   "region": "彰化"
+  },
+  {
+   "category": "區公所",
+   "name": "彰化市公所",
+   "url": "https://www.changhua.gov.tw/",
+   "region": "彰化",
+   "via": [
+    "文化部藝文活動"
+   ]
+  },
+  {
+   "category": "區公所",
+   "name": "永靖鄉公所",
+   "url": "https://www.chcg.gov.tw/TSO/yungchin/",
+   "region": "彰化"
+  },
+  {
+   "category": "區公所",
+   "name": "溪州鄉公所",
+   "url": "https://www.chcg.gov.tw/TSO/hsichou/",
+   "region": "彰化"
+  },
+  {
+   "category": "區公所",
+   "name": "溪湖鎮公所",
+   "url": "https://www.chcg.gov.tw/TSO/xihu/",
+   "region": "彰化",
+   "via": [
+    "文化部藝文活動"
+   ]
+  },
+  {
+   "category": "區公所",
+   "name": "田中鎮公所",
+   "url": "https://www.chcg.gov.tw/TSO/tianzhong/",
+   "region": "彰化",
+   "via": [
+    "文化部藝文活動",
+    "觀光署活動"
+   ]
+  },
+  {
+   "category": "區公所",
+   "name": "田尾鄉公所",
+   "url": "https://www.chcg.gov.tw/TSO/tianwei",
+   "region": "彰化"
+  },
+  {
+   "category": "區公所",
+   "name": "社頭鄉公所",
+   "url": "https://www.chcg.gov.tw/TSO/shetou/",
+   "region": "彰化"
+  },
+  {
+   "category": "區公所",
+   "name": "福興鄉公所",
+   "url": "https://www.chcg.gov.tw/TSO/fuxing/",
+   "region": "彰化",
+   "via": [
+    "WeKenGo 週末去哪玩"
+   ]
+  },
+  {
+   "category": "區公所",
+   "name": "秀水鄉公所",
+   "url": "https://www.chcg.gov.tw/TSO/xiushui/",
+   "region": "彰化"
+  },
+  {
+   "category": "區公所",
+   "name": "竹塘鄉公所",
+   "url": "https://www.chcg.gov.tw/TSO/chutang",
+   "region": "彰化"
+  },
+  {
+   "category": "區公所",
+   "name": "線西鄉公所",
+   "url": "https://www.chcg.gov.tw/TSO/xianxi/",
+   "region": "彰化"
+  },
+  {
+   "category": "區公所",
+   "name": "芬園鄉公所",
+   "url": "https://www.chcg.gov.tw/TSO/fenyuan/",
+   "region": "彰化"
+  },
+  {
+   "category": "區公所",
+   "name": "花壇鄉公所",
+   "url": "https://www.chcg.gov.tw/TSO/huatan",
+   "region": "彰化",
+   "via": [
+    "文化部藝文活動"
+   ]
+  },
+  {
+   "category": "區公所",
+   "name": "芳苑鄉公所",
+   "url": "https://www.chcg.gov.tw/TSO/fangyuan/",
+   "region": "彰化"
+  },
+  {
+   "category": "區公所",
+   "name": "鹿港鎮公所",
+   "url": "https://www.lukang.gov.tw/",
+   "region": "彰化",
+   "via": [
+    "文化部藝文活動"
+   ]
+  },
+  {
    "category": "市府機關",
    "name": "南投縣政府",
    "url": "https://www.nantou.gov.tw/",
@@ -4118,23 +4729,22 @@
    "category": "市府機關",
    "name": "南投縣觀光旅遊網",
    "url": "https://travel.nantou.gov.tw/",
-   "region": "南投"
+   "region": "南投",
+   "auto": true
   },
   {
    "category": "市府機關",
    "name": "南投縣立圖書館",
    "url": "https://www.nthcc.gov.tw/",
    "region": "南投",
-   "via": [
-    "文化部藝文活動",
-    "WeKenGo 週末去哪玩"
-   ]
+   "auto": true
   },
   {
    "category": "市府機關",
    "name": "南投縣家庭教育中心",
    "url": "https://ntc.familyedu.moe.gov.tw/",
-   "region": "南投"
+   "region": "南投",
+   "auto": true
   },
   {
    "category": "藝文場館",
@@ -4151,6 +4761,7 @@
    "url": "https://www.nthcc.gov.tw/",
    "region": "南投",
    "via": [
+    "南投縣立圖書館",
     "南投縣政府文化局"
    ]
   },
@@ -4264,8 +4875,8 @@
    "url": "https://travel.nantou.gov.tw/",
    "region": "南投",
    "via": [
-    "WeKenGo 週末去哪玩",
-    "觀光署活動"
+    "集集鎮公所",
+    "WeKenGo 週末去哪玩"
    ]
   },
   {
@@ -4279,16 +4890,16 @@
    "name": "玉山國家公園",
    "url": "https://www.ysnp.gov.tw/",
    "region": "南投",
-   "via": [
-    "文化部藝文活動",
-    "南投縣政府文化局"
-   ]
+   "auto": true
   },
   {
    "category": "觀光休閒",
    "name": "竹山・紫南宮",
    "url": "https://travel.nantou.gov.tw/",
-   "region": "南投"
+   "region": "南投",
+   "via": [
+    "集集鎮公所"
+   ]
   },
   {
    "category": "觀光休閒",
@@ -4297,7 +4908,7 @@
    "region": "南投",
    "via": [
     "文化部藝文活動",
-    "WeKenGo 週末去哪玩"
+    "南投縣立圖書館"
    ]
   },
   {
@@ -4322,12 +4933,53 @@
    "auto": true
   },
   {
+   "category": "區公所",
+   "name": "草屯鎮公所",
+   "url": "https://www.tsaotun.gov.tw/",
+   "region": "南投",
+   "via": [
+    "文化部藝文活動",
+    "WeKenGo 週末去哪玩"
+   ]
+  },
+  {
+   "category": "區公所",
+   "name": "竹山鎮公所",
+   "url": "https://www.zhushan.gov.tw/",
+   "region": "南投",
+   "auto": true
+  },
+  {
+   "category": "區公所",
+   "name": "集集鎮公所",
+   "url": "https://www.jiji.gov.tw/",
+   "region": "南投",
+   "auto": true
+  },
+  {
+   "category": "區公所",
+   "name": "鹿谷鄉公所",
+   "url": "https://www.lugu.gov.tw/",
+   "region": "南投"
+  },
+  {
+   "category": "區公所",
+   "name": "仁愛鄉公所",
+   "url": "https://www.renai.gov.tw/",
+   "region": "南投",
+   "via": [
+    "WeKenGo 週末去哪玩",
+    "文化部藝文活動"
+   ]
+  },
+  {
    "category": "市府機關",
    "name": "雲林縣政府",
    "url": "https://www.yunlin.gov.tw/",
    "region": "雲林",
    "via": [
-    "文化部藝文活動"
+    "文化部藝文活動",
+    "WeKenGo 週末去哪玩"
    ]
   },
   {

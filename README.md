@@ -7,7 +7,7 @@
 ## 怎麼運作
 
 ```
-GitHub Actions（每 30 分鐘）──抓 10 個來源──▶ data/events.json（存回這個 repo）
+GitHub Actions（每小時）──抓 10 個來源──▶ data/events.json（存回這個 repo）
                                                     │
 Cloudflare Worker（src/）◀──從 GitHub 讀──────────────┘
   ├─ 網頁 App（public/）：活動列表、搶報名、收藏、設定

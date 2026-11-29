@@ -1,0 +1,499 @@
+[
+ {
+  "site": "國立中興大學",
+  "region": "台中",
+  "url": "https://www2.nchu.edu.tw/rss.php",
+  "city": "臺中市",
+  "district": null
+ },
+ {
+  "site": "臺中市文化資產處",
+  "region": "台中",
+  "url": "https://www.tchac.taichung.gov.tw/rsscon?uid=3",
+  "city": "臺中市",
+  "district": null
+ },
+ {
+  "site": "臺中市文化資產處",
+  "region": "台中",
+  "url": "https://www.tchac.taichung.gov.tw/rsscon?uid=4",
+  "city": "臺中市",
+  "district": null
+ },
+ {
+  "site": "臺中市立圖書館",
+  "region": "台中",
+  "url": "https://www.library.taichung.gov.tw/ActiveRss?Parser=9,3,39,27,,,,,,,,1",
+  "city": "臺中市",
+  "district": null
+ },
+ {
+  "site": "臺中市立圖書館",
+  "region": "台中",
+  "url": "https://www.library.taichung.gov.tw/ActiveRss?Parser=9,3,39,27,,,,,,,,2",
+  "city": "臺中市",
+  "district": null
+ },
+ {
+  "site": "臺中市立圖書館",
+  "region": "台中",
+  "url": "https://www.library.taichung.gov.tw/NewsRss?Parser=9,3,40,27",
+  "city": "臺中市",
+  "district": null
+ },
+ {
+  "site": "牯嶺街小劇場",
+  "region": "台北",
+  "url": "https://www.glt.org.tw/?feed=rss2",
+  "city": "臺北市",
+  "district": null
+ },
+ {
+  "site": "國立中正紀念堂",
+  "region": "台北",
+  "url": "https://www.cksmh.gov.tw/OpenData.aspx?SN=221DA56BAF86EBF8",
+  "city": "臺北市",
+  "district": null
+ },
+ {
+  "site": "國立中正紀念堂",
+  "region": "台北",
+  "url": "https://www.cksmh.gov.tw/OpenData.aspx?SN=9085EE4FACB123F2",
+  "city": "臺北市",
+  "district": null
+ },
+ {
+  "site": "國立中正紀念堂",
+  "region": "台北",
+  "url": "https://www.cksmh.gov.tw/OpenData.aspx?SN=5424D3D0CF2F6BA4",
+  "city": "臺北市",
+  "district": null
+ },
+ {
+  "site": "國立臺北藝術大學",
+  "region": "台北",
+  "url": "https://w3.tnua.edu.tw/feed/",
+  "city": "臺北市",
+  "district": null
+ },
+ {
+  "site": "臺北小巨蛋",
+  "region": "台北",
+  "url": "https://www.arena.taipei/OpenData.aspx?SN=F282925F77E1B060",
+  "city": "臺北市",
+  "district": null
+ },
+ {
+  "site": "臺北市政府",
+  "region": "台北",
+  "url": "https://www.gov.taipei/OpenData.aspx?SN=7DEC7150E6BAD606",
+  "city": "臺北市",
+  "district": null
+ },
+ {
+  "site": "臺北市政府",
+  "region": "台北",
+  "url": "https://www.gov.taipei/OpenData.aspx?SN=D33B55D537402BAA",
+  "city": "臺北市",
+  "district": null
+ },
+ {
+  "site": "臺北市政府",
+  "region": "台北",
+  "url": "https://www.gov.taipei/OpenData.aspx?SN=9BB844180349DC88",
+  "city": "臺北市",
+  "district": null
+ },
+ {
+  "site": "臺北市政府",
+  "region": "台北",
+  "url": "https://www.gov.taipei/OpenData.aspx?SN=CF5DF99964D9DB8E",
+  "city": "臺北市",
+  "district": null
+ },
+ {
+  "site": "臺北市政府教育局",
+  "region": "台北",
+  "url": "https://www.doe.gov.taipei/OpenData.aspx?SN=C9413224249DB760",
+  "city": "臺北市",
+  "district": null
+ },
+ {
+  "site": "臺北市政府教育局",
+  "region": "台北",
+  "url": "https://www.doe.gov.taipei/OpenData.aspx?SN=E02A813B076CA0B2",
+  "city": "臺北市",
+  "district": null
+ },
+ {
+  "site": "臺北市政府教育局",
+  "region": "台北",
+  "url": "https://www.doe.gov.taipei/OpenData.aspx?SN=8A3B3293C269E096",
+  "city": "臺北市",
+  "district": null
+ },
+ {
+  "site": "臺北市政府教育局",
+  "region": "台北",
+  "url": "https://www.doe.gov.taipei/OpenData.aspx?SN=B9AA8B48AE218D8F",
+  "city": "臺北市",
+  "district": null
+ },
+ {
+  "site": "臺北市政府教育局",
+  "region": "台北",
+  "url": "https://www.doe.gov.taipei/OpenData.aspx?SN=91C62694654C9EE3",
+  "city": "臺北市",
+  "district": null
+ },
+ {
+  "site": "臺北市政府教育局",
+  "region": "台北",
+  "url": "https://www.doe.gov.taipei/OpenData.aspx?SN=5466BE0DAF37BCE7",
+  "city": "臺北市",
+  "district": null
+ },
+ {
+  "site": "臺北市政府教育局",
+  "region": "台北",
+  "url": "https://www.doe.gov.taipei/OpenData.aspx?SN=EAD443F4DC057FFB",
+  "city": "臺北市",
+  "district": null
+ },
+ {
+  "site": "臺北市運動中心",
+  "region": "台北",
+  "url": "https://sports.gov.taipei/OpenData.aspx?SN=FFA3D5C692B4849A",
+  "city": "臺北市",
+  "district": null
+ },
+ {
+  "site": "臺北市運動中心",
+  "region": "台北",
+  "url": "https://sports.gov.taipei/OpenData.aspx?SN=DFBB21ED60A31940",
+  "city": "臺北市",
+  "district": null
+ },
+ {
+  "site": "貓空纜車",
+  "region": "台北",
+  "url": "https://www.gondola.taipei/OpenData.aspx?SN=E41D297AC14160B7",
+  "city": "臺北市",
+  "district": null
+ },
+ {
+  "site": "貓空纜車",
+  "region": "台北",
+  "url": "https://www.gondola.taipei/OpenData.aspx?SN=864B334E59D6AD86",
+  "city": "臺北市",
+  "district": null
+ },
+ {
+  "site": "PIPE Live Music",
+  "region": "台北",
+  "url": "https://pipelivemusic.com/feed/",
+  "city": "臺北市",
+  "district": null
+ },
+ {
+  "site": "宜蘭縣政府工商旅遊處",
+  "region": "宜蘭",
+  "url": "https://www.e-land.gov.tw/OpenData.aspx?SN=7E7F28876E1CB175",
+  "city": "宜蘭縣",
+  "district": null
+ },
+ {
+  "site": "宜蘭縣政府工商旅遊處",
+  "region": "宜蘭",
+  "url": "https://www.e-land.gov.tw/OpenData.aspx?SN=9A04EB8000006B72",
+  "city": "宜蘭縣",
+  "district": null
+ },
+ {
+  "site": "宜蘭縣政府工商旅遊處",
+  "region": "宜蘭",
+  "url": "https://www.e-land.gov.tw/OpenData.aspx?SN=EE82FF9A568BCE08",
+  "city": "宜蘭縣",
+  "district": null
+ },
+ {
+  "site": "宜蘭縣政府工商旅遊處",
+  "region": "宜蘭",
+  "url": "https://www.e-land.gov.tw/OpenData.aspx?SN=6025BD1FEA2C2643",
+  "city": "宜蘭縣",
+  "district": null
+ },
+ {
+  "site": "宜蘭縣政府教育處",
+  "region": "宜蘭",
+  "url": "https://ilcmain.ilc.edu.tw/edursstop8?kind=1111111",
+  "city": "宜蘭縣",
+  "district": null
+ },
+ {
+  "site": "國立傳統藝術中心（宜蘭傳藝園區）",
+  "region": "宜蘭",
+  "url": "https://www.ncfta.gov.tw/OpenData.aspx?SN=E81DC2F252BA30BD",
+  "city": "宜蘭縣",
+  "district": null
+ },
+ {
+  "site": "玉山國家公園",
+  "region": "南投",
+  "url": "https://www.ysnp.gov.tw/Rss?ModuleName=Announcement&TypeCode=C001000",
+  "city": "南投縣",
+  "district": null
+ },
+ {
+  "site": "竹山鎮公所",
+  "region": "南投",
+  "url": "https://www.zhushan.gov.tw/1475/Home/RSSFeed",
+  "city": "南投縣",
+  "district": "竹山鎮"
+ },
+ {
+  "site": "南投縣立圖書館",
+  "region": "南投",
+  "url": "https://www.nthcc.gov.tw/rss/1",
+  "city": "南投縣",
+  "district": null
+ },
+ {
+  "site": "南投縣家庭教育中心",
+  "region": "南投",
+  "url": "https://ntc.familyedu.moe.gov.tw/rss.ashx?uid=3364&pid=3363",
+  "city": "南投縣",
+  "district": null
+ },
+ {
+  "site": "南投縣家庭教育中心",
+  "region": "南投",
+  "url": "https://ntc.familyedu.moe.gov.tw/rss.ashx?uid=3365&pid=3363",
+  "city": "南投縣",
+  "district": null
+ },
+ {
+  "site": "南投縣觀光旅遊網",
+  "region": "南投",
+  "url": "https://travel.nantou.gov.tw/feed/",
+  "city": "南投縣",
+  "district": null
+ },
+ {
+  "site": "集集鎮公所",
+  "region": "南投",
+  "url": "https://www.jiji.gov.tw/1472/Home/RSSFeed",
+  "city": "南投縣",
+  "district": "集集鎮"
+ },
+ {
+  "site": "三義木雕博物館",
+  "region": "苗栗",
+  "url": "https://wood.mlc.gov.tw/NewsRss.aspx?Parser=10,3,20",
+  "city": "苗栗縣",
+  "district": null
+ },
+ {
+  "site": "三義木雕博物館",
+  "region": "苗栗",
+  "url": "https://wood.mlc.gov.tw/NewsRss.aspx?Parser=9,3,21",
+  "city": "苗栗縣",
+  "district": null
+ },
+ {
+  "site": "苗栗縣政府文化觀光局",
+  "region": "苗栗",
+  "url": "https://www.mlc.gov.tw/NewsRss.aspx?Parser=10,3,24",
+  "city": "苗栗縣",
+  "district": null
+ },
+ {
+  "site": "苗栗縣政府文化觀光局",
+  "region": "苗栗",
+  "url": "https://www.mlc.gov.tw/NewsRss.aspx?Parser=9,3,25",
+  "city": "苗栗縣",
+  "district": null
+ },
+ {
+  "site": "苗栗縣政府文化觀光局",
+  "region": "苗栗",
+  "url": "https://www.mlc.gov.tw/NewsRss.aspx?Parser=10,3,26",
+  "city": "苗栗縣",
+  "district": null
+ },
+ {
+  "site": "苗栗縣家庭教育中心",
+  "region": "苗栗",
+  "url": "https://mlc.familyedu.moe.gov.tw/rss.ashx?uid=3287&pid=3286",
+  "city": "苗栗縣",
+  "district": null
+ },
+ {
+  "site": "大溪木藝生態博物館",
+  "region": "桃園",
+  "url": "https://wem.tycg.gov.tw/OpenData.aspx?SN=B633D577DC4DA7E0",
+  "city": "桃園市",
+  "district": null
+ },
+ {
+  "site": "中原大學",
+  "region": "桃園",
+  "url": "https://www.cycu.edu.tw/?feed=rss2",
+  "city": "桃園市",
+  "district": null
+ },
+ {
+  "site": "文化局",
+  "region": "桃園",
+  "url": "https://culture.tycg.gov.tw/OpenData.aspx?SN=F78550DFC41C052C",
+  "city": "桃園市",
+  "district": null
+ },
+ {
+  "site": "文化局",
+  "region": "桃園",
+  "url": "https://culture.tycg.gov.tw/OpenData.aspx?SN=02F6BBD8CDDB0E16",
+  "city": "桃園市",
+  "district": null
+ },
+ {
+  "site": "教育局",
+  "region": "桃園",
+  "url": "https://www.tyc.edu.tw/OpenData.aspx?SN=A375E937B3C16973",
+  "city": "桃園市",
+  "district": null
+ },
+ {
+  "site": "銘傳大學",
+  "region": "桃園",
+  "url": "https://web2.mcu.edu.tw/feed/",
+  "city": "桃園市",
+  "district": null
+ },
+ {
+  "site": "龜山區公所",
+  "region": "桃園",
+  "url": "https://www.guishan.tycg.gov.tw/OpenData.aspx?SN=D99B831B9ADB7AB9",
+  "city": "桃園市",
+  "district": "龜山區"
+ },
+ {
+  "site": "基隆市政府客家事務",
+  "region": "基隆",
+  "url": "https://www.klcg.gov.tw/tw/klcg1/3168-RSS.html",
+  "city": "基隆市",
+  "district": null
+ },
+ {
+  "site": "基隆市政府客家事務",
+  "region": "基隆",
+  "url": "https://www.klcg.gov.tw/tw/klcg1/3187-RSS.html",
+  "city": "基隆市",
+  "district": null
+ },
+ {
+  "site": "基隆家庭教育中心",
+  "region": "基隆",
+  "url": "https://kl.familyedu.moe.gov.tw/rss.ashx?uid=3229&pid=3228",
+  "city": "基隆市",
+  "district": null
+ },
+ {
+  "site": "新竹市公共圖書館",
+  "region": "新竹",
+  "url": "https://library.hccg.gov.tw/chhcml/app/rss/News",
+  "city": "新竹市",
+  "district": null
+ },
+ {
+  "site": "新竹縣政府客家事務處",
+  "region": "新竹",
+  "url": "https://www.hsinchu.gov.tw/OpenData.aspx?SN=92F93E5891B49161",
+  "city": "新竹縣",
+  "district": null
+ },
+ {
+  "site": "新竹縣政府客家事務處",
+  "region": "新竹",
+  "url": "https://www.hsinchu.gov.tw/OpenData.aspx?SN=500EF38A54D59729",
+  "city": "新竹縣",
+  "district": null
+ },
+ {
+  "site": "綠世界生態農場",
+  "region": "新竹",
+  "url": "https://www.green-world.com.tw/feed.xml",
+  "city": "新竹市",
+  "district": null
+ },
+ {
+  "site": "埔鹽鄉公所",
+  "region": "彰化",
+  "url": "https://www.puyan.gov.tw/NewsRss.aspx?Parser=9,3,23",
+  "city": "彰化縣",
+  "district": "埔鹽鄉"
+ },
+ {
+  "site": "埔鹽鄉公所",
+  "region": "彰化",
+  "url": "https://www.puyan.gov.tw/NewsRss.aspx?Parser=9,3,26",
+  "city": "彰化縣",
+  "district": "埔鹽鄉"
+ },
+ {
+  "site": "彰化縣政府社會處",
+  "region": "彰化",
+  "url": "http://www.chcg.gov.tw/ch2/rssnews2.aspx",
+  "city": "彰化縣",
+  "district": null
+ },
+ {
+  "site": "彰化縣政府社會處",
+  "region": "彰化",
+  "url": "http://www.chcg.gov.tw/ch2/rssnews2b.aspx",
+  "city": "彰化縣",
+  "district": null
+ },
+ {
+  "site": "彰化縣家庭教育中心",
+  "region": "彰化",
+  "url": "https://chc.familyedu.moe.gov.tw/rss.ashx?uid=3335&pid=3334",
+  "city": "彰化縣",
+  "district": null
+ },
+ {
+  "site": "彰化縣觀光旅遊網",
+  "region": "彰化",
+  "url": "https://tourism.chcg.gov.tw/rss.ashx?id=11",
+  "city": "彰化縣",
+  "district": null
+ },
+ {
+  "site": "彰化縣觀光旅遊網",
+  "region": "彰化",
+  "url": "https://tourism.chcg.gov.tw/rss.ashx?id=12",
+  "city": "彰化縣",
+  "district": null
+ },
+ {
+  "site": "彰化縣觀光旅遊網",
+  "region": "彰化",
+  "url": "https://tourism.chcg.gov.tw/rss.ashx?id=27",
+  "city": "彰化縣",
+  "district": null
+ },
+ {
+  "site": "彰化縣觀光旅遊網",
+  "region": "彰化",
+  "url": "https://tourism.chcg.gov.tw/rss.ashx?id=28",
+  "city": "彰化縣",
+  "district": null
+ },
+ {
+  "site": "彰化縣觀光旅遊網",
+  "region": "彰化",
+  "url": "https://tourism.chcg.gov.tw/rss.ashx?id=29",
+  "city": "彰化縣",
+  "district": null
+ }
+]

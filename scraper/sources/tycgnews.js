@@ -33,7 +33,7 @@ export const TYCG_FEEDS = [
 // 是民眾可以參加的活動
 export const EVENT_RE = /活動|講座|課程|研習|工作坊|市集|音樂會|演唱|表演|展覽|特展|展出|體驗|導覽|走讀|營隊|夏令營|冬令營|比賽|競賽|升旗|晚會|嘉年華|節|祭|電影|放映|健走|路跑|親子|說故事|讀書會|園遊會|博覽會|義診|篩檢|領養|晚會|演出|音樂|藝術|文化季|農遊|採果|小旅行|揪團|報名|燈會|燈季|燈節|藝術季|音樂季|花季|畫展|個展|聯展|書展|攝影展|演唱會/;
 // 不是活動（公告、招募、行政）
-export const SKIP_RE = /實施計畫|入選|遴選|徵文|提案|湧入|人次|一覽表|評選|表揚|媒合|營運資訊|變更|財產|創生|說明會|宣導|講習會|研討|論壇|座談|檔案展|招生|簡章|招商|攤商|學分|學程|碩士|博士|在職專班|海外|圓夢|基金|獎學金|徵件|徵稿|投稿|徵選|志工招募|徵才|招募|招考|甄選|甄試|約僱|職缺|錄取|榜單|招標|標案|決標|補助|補貼|津貼|申請|申辦|租金|停水|停電|施工|封閉|管制|交通改道|颱風|防災|地震|疫苗|稅|繳費|公告.*名單|成果|花絮|名單公告|圓滿|感謝|新聞稿|記者會|會議|說明會.*(工程|都更|計畫)|服務時程|輔具|據點|開放時間異動|休館|閉館|暫停/;
+export const SKIP_RE = /實施計畫|入選|遴選|徵文|提案|湧入|人次|一覽表|評選|表揚|媒合|營運資訊|變更|財產|創生|說明會|宣導|講習會|研討|論壇|座談|檔案展|招生|簡章|招商|攤商|學分|學程|碩士|博士|在職專班|海外|圓夢|基金|獎學金|徵件|徵稿|投稿|徵選|志工招募|徵才|招募|招考|甄選|甄試|約僱|職缺|錄取|榜單|招標|標案|決標|補助|補貼|津貼|申請|申辦|租金|停水|停電|施工|封閉|管制|交通改道|颱風|防災|地震|疫苗|稅|繳費|公告.*名單|成果|花絮|名單公告|徵求|候選人|優惠|圓滿|感謝|新聞稿|記者會|會議|說明會.*(工程|都更|計畫)|服務時程|輔具|據點|開放時間異動|休館|閉館|暫停/;
 
 const OTHER_CITY_RE = /臺北|台北|新北|基隆|新竹|苗栗|臺中|台中|彰化|南投|雲林|嘉義|臺南|台南|高雄|屏東|宜蘭|花蓮|臺東|台東|澎湖|金門|連江|馬祖/;
 // 台北的來源：寫了雙北以外縣市、又沒提到雙北的不收
@@ -202,8 +202,20 @@ export const library = {
   },
 };
 
+// 標題寫了「已結束」、或寫了比今年早的民國年（例如今年是 115 年，標題寫 114 年度）就是舊活動
+const ROC_NOW = new Date(Date.now() + 8 * 3600000).getUTCFullYear() - 1911;
+export function isStale(title) {
+  if (/已結束|已截止|已額滿|活動結束/.test(title)) return true;
+  const y = title.match(/(?<![\d.])(1[01]\d)\s*(學年|年)/);
+  if (!y) return false;
+  // 學年度從 8 月開始：115 年 1～7 月時 114 學年度還在進行
+  const month = new Date(Date.now() + 8 * 3600000).getUTCMonth() + 1;
+  const current = y[2] === '學年' && month < 8 ? ROC_NOW - 1 : ROC_NOW;
+  return Number(y[1]) < current;
+}
+
 /** 市府 RSS 來源：feeds 是 [單位, RSS 網址, 預設行政區, 這個單位的縣市（沒寫就用 city）]；city 是這組來源的縣市。 */
-function makeFeedSource({ id, name, feeds, city, homeRe, otherRe, inferCity = true, townOk = false }) {
+function makeFeedSource({ id, name, feeds, city, homeRe, otherRe, inferCity = true, townOk = false, fullHost = false, concurrency = 0 }) {
   return {
   id,
   name,
@@ -212,13 +224,19 @@ function makeFeedSource({ id, name, feeds, city, homeRe, otherRe, inferCity = tr
     const out = [];
     const errors = [];
     const today = todayTaipei();
-    await Promise.all(
-      feeds.map(async ([office, url, district, feedCity = city]) => {
+    // concurrency：一次最多抓幾個 feed（feed 很多時不要一次全開）
+    const runAll = async (fn) => {
+      if (!concurrency) return Promise.all(feeds.map(fn));
+      const q = [...feeds];
+      await Promise.all(Array.from({ length: concurrency }, async () => { while (q.length) await fn(q.shift()); }));
+    };
+    await runAll(
+      async ([office, url, district, feedCity = city]) => {
         try {
           const xml = await fetchText(url, {}, { timeoutMs: 90000, retries: 2 });
           for (const it of parseFeedItems(xml)) {
             const title = it.title.replace(/^(轉知|轉知-|【轉知】|\[轉知\])\s*[-－:：]?\s*/, '');
-            if (!EVENT_RE.test(title) || SKIP_RE.test(title)) continue;
+            if (!EVENT_RE.test(title) || SKIP_RE.test(title) || isStale(title)) continue;
             const pub = Date.parse(it.pubDate) || Date.now();
             const dates = extractEventDates(`${title} ${it.text}`, pub);
             if (!dates) continue;
@@ -245,7 +263,7 @@ function makeFeedSource({ id, name, feeds, city, homeRe, otherRe, inferCity = tr
             const named = findCity(venue, title);
             const evCity = named && SUPPORTED_CITIES.includes(named) ? named : inferCity ? supportedCity(venue, title) ?? feedCity : feedCity;
             out.push(
-              makeEvent({ id: this.id, name: office }, `${new URL(url).host.split('.')[0]}:${key}`, {
+              makeEvent({ id: this.id, name: office }, `${fullHost ? new URL(url).host.replace(/^www\./, '') : new URL(url).host.split('.')[0]}:${key}`, {
                 title,
                 start: dates.start,
                 end: dates.end,
@@ -262,7 +280,7 @@ function makeFeedSource({ id, name, feeds, city, homeRe, otherRe, inferCity = tr
         } catch (err) {
           errors.push(`${office}: ${err.message}`);
         }
-      }),
+      },
     );
     for (const e of out) delete e._k;
     if (errors.length && !out.length) throw new Error(errors.join('; '));
@@ -310,4 +328,18 @@ export const tycgNews = makeFeedSource({ id: 'tycgnews', name: '桃園市府局�
 export const taipeiNews = makeFeedSource({ id: 'tpenews', name: '臺北市府局處與區公所', feeds: TAIPEI_FEEDS, city: '臺北市', homeRe: /臺北|台北|新北/, otherRe: NOT_TAIPEI_RE });
 export const hsinchuNews = makeFeedSource({ id: 'hcnews', name: '新竹縣市政府', feeds: HSINCHU_FEEDS, city: '新竹市', homeRe: /新竹|竹北|竹東/, otherRe: NOT_HSINCHU_RE });
 export const midNews = makeFeedSource({ id: 'midnews', name: '中部與宜蘭縣府、館所', feeds: MID_FEEDS, city: '臺中市', homeRe: /宜蘭|苗栗|臺中|台中|彰化|南投|雲林/, otherRe: NOT_MID_RE, townOk: true });
+// 網站頁上各單位的 RSS（tools/discover-feeds.js 自動找、tools/build-feeds.js 篩選）：區公所、鄉鎮公所、圖書館、場館…
+import SITE_FEEDS from '../site-feeds.json' with { type: 'json' };
+const NOT_SUPPORTED_RE = /嘉義|臺南|台南|高雄|屏東|花蓮|臺東|台東|澎湖|金門|連江|馬祖/;
+export const siteFeeds = makeFeedSource({
+  id: 'sitefeeds',
+  name: '各單位 RSS',
+  feeds: SITE_FEEDS.map((f) => [f.site.replace(/（[^）]*）$/, ''), f.url, f.district, f.city]),
+  city: '臺北市',
+  homeRe: /桃園|臺北|台北|新北|基隆|新竹|宜蘭|苗栗|臺中|台中|彰化|南投|雲林/,
+  otherRe: NOT_SUPPORTED_RE,
+  townOk: true,
+  fullHost: true,
+  concurrency: 10,
+});
 export const keelungNews = makeFeedSource({ id: 'klnews', name: '基隆市府與區公所', feeds: KEELUNG_FEEDS, city: '基隆市', homeRe: /基隆/, otherRe: NOT_KEELUNG_RE, inferCity: false });

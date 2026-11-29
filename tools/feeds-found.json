@@ -1,0 +1,2022 @@
+{
+ "feeds": [
+  {
+   "site": "警察局",
+   "region": "桃園",
+   "url": "https://www.typd.gov.tw/rss.php?cid=2&action=view",
+   "items": 20,
+   "events": 3,
+   "latest": null,
+   "sample": [
+    "FOCASA馬戲團演出",
+    "衛生局宣導標語",
+    "富岡鐵道藝術生活節"
+   ]
+  },
+  {
+   "site": "警察局",
+   "region": "桃園",
+   "url": "https://www.typd.gov.tw/rss.php?cid=3&action=view",
+   "items": 20,
+   "events": 2,
+   "latest": null,
+   "sample": [
+    "迷途街頭徬徨無助！8旬失智婦餓肚子　大園警暖心協助返家",
+    "機車故障徒步返家迷途！8旬婦深夜徬徨無助 大園警暖心協助平安返家",
+    "溪中老翁、身旁拐杖　中壢警消鄰里合力助89歲翁送醫"
+   ]
+  },
+  {
+   "site": "警察局",
+   "region": "桃園",
+   "url": "https://www.typd.gov.tw/rss.php?cid=4&action=view",
+   "items": 20,
+   "events": 0,
+   "latest": null,
+   "sample": [
+    "防制毒駕宣導 拒絕毒駕",
+    "交通安全宣導影片-無號誌路口停讓勿爭先",
+    "交通安全宣導影片-行人安全"
+   ]
+  },
+  {
+   "site": "警察局",
+   "region": "桃園",
+   "url": "https://www.typd.gov.tw/rss.php?cid=1&action=view",
+   "items": 20,
+   "events": 2,
+   "latest": null,
+   "sample": [
+    "選前治安零容忍！桃園警局長親自坐鎮 強勢掃蕩黑幫活動處所！！！",
+    "桃園市政府少年輔導委員會115年第2次聘用人員招募",
+    "115年第3屆暑假  「全能尬舞場」青少年反毒反詐熱舞比賽活動"
+   ]
+  },
+  {
+   "site": "警察局",
+   "region": "桃園",
+   "url": "https://www.typd.gov.tw/rss.php?cid=5&action=view",
+   "items": 20,
+   "events": 0,
+   "latest": null,
+   "sample": [
+    "「身心障礙者權利公約」宣導",
+    "【平鎮分局秋節監察宣導】",
+    "【宣導】115年國家防災日海嘯警報試放（本市不發放警報，請民眾安心作息）"
+   ]
+  },
+  {
+   "site": "警察局",
+   "region": "桃園",
+   "url": "https://www.typd.gov.tw/rss.php?cid=6&action=view",
+   "items": 3,
+   "events": 0,
+   "latest": null,
+   "sample": [
+    "別成為詐欺集團幫兇(Do not become a scam gang acco",
+    "禁止無照駕駛(Cannot be driven without a drivin",
+    "交通安全宣導(Traffic Safety Propaganda)"
+   ]
+  },
+  {
+   "site": "警察局",
+   "region": "桃園",
+   "url": "https://www.typd.gov.tw/rss.php?cid=7&action=view",
+   "items": 2,
+   "events": 0,
+   "latest": null,
+   "sample": [
+    "非營利組織澄清專區",
+    "政府機關澄清專區"
+   ]
+  },
+  {
+   "site": "銘傳大學",
+   "region": "桃園",
+   "url": "https://web2.mcu.edu.tw/feed/",
+   "items": 10,
+   "events": 1,
+   "latest": "2026-11-25",
+   "sample": [
+    "銘傳⼤學 2027 追求⾼教卓越國際學術研討會",
+    "116學年度學士班特殊選才即日起（115/11/16~115/12/2）受理考生",
+    "2026年11月14日（六）台北校區及桃園校區對外網路防火牆系統升級公告"
+   ]
+  },
+  {
+   "site": "龜山區公所",
+   "region": "桃園",
+   "url": "https://www.guishan.tycg.gov.tw/OpenData.aspx?SN=D99B831B9ADB7AB9",
+   "items": 50,
+   "events": 9,
+   "latest": "2026-11-26",
+   "sample": [
+    "停水通知：115年12月1日9時起至15時共計6小時為提升龜山區大同、福源、兔坑",
+    "山頂里(宏德新村)含周邊巷弄115 年 12 月 1 日 22 時起至 115 ",
+    "公告本公所課員2職缺面試甄選結果(115.11.24)"
+   ]
+  },
+  {
+   "site": "桃園區農業改良場",
+   "region": "桃園",
+   "url": "https://www.tydares.gov.tw/api.php?func=news&format=rss",
+   "items": 8,
+   "events": 0,
+   "latest": "2026-10-12",
+   "sample": [
+    "零廢棄加工新技術—山藥及仙草全物利用",
+    "減碳增匯雙贏！桃園場推果園草生栽培 翻轉果園雜草形象",
+    "桃園場打造新竹尖石高山青蔥示範區 穩定夏蔥供需、創高收益"
+   ]
+  },
+  {
+   "site": "桃園區農業改良場",
+   "region": "桃園",
+   "url": "https://www.tydares.gov.tw/api.php?func=explain&format=rss",
+   "items": 2,
+   "events": 0,
+   "latest": "2026-03-27",
+   "sample": [
+    "桃園區農業改良場嚴正聲明：桃園區農業改良場從未於社群平台販售水蜜桃或其他農產品，",
+    "關於高香草醛之香草莢加工技術記者會問題之回應"
+   ]
+  },
+  {
+   "site": "中原大學",
+   "region": "桃園",
+   "url": "https://www.cycu.edu.tw/?feed=rss2",
+   "items": 10,
+   "events": 2,
+   "latest": "2026-11-27",
+   "sample": [
+    "中原大學31位教授獲選2026年「全球前2%頂尖科學家」創歷年新高！",
+    "中原大學115學年度全人師鐸獎頒獎典禮",
+    "中原大學攜手桃園市政府舉辦創新創業競賽　學生團隊勇奪三獎展現跨域實力"
+   ]
+  },
+  {
+   "site": "文化局",
+   "region": "桃園",
+   "url": "https://culture.tycg.gov.tw/OpenData.aspx?SN=F78550DFC41C052C",
+   "items": 46,
+   "events": 26,
+   "latest": "2026-11-27",
+   "sample": [
+    "全球菁英藝術畫院-藝海寰宇：全球菁英創作交流展",
+    "鋒發韻流2026傅狷夫書畫學會會員聯展",
+    "2027馬祖語故事劇場  演員培訓熱烈招募中！"
+   ]
+  },
+  {
+   "site": "教育局",
+   "region": "桃園",
+   "url": "https://www.tyc.edu.tw/OpenData.aspx?SN=A375E937B3C16973",
+   "items": 50,
+   "events": 13,
+   "latest": "2026-11-27",
+   "sample": [
+    "【公告】桃園市116學年度國民小學未足齡資賦優異兒童提早入學鑑定簡章及宣傳單張",
+    "【公告】桃園市115學年度品牌學校方案評選進入決選名單，請查照。",
+    "轉知「THE ONE校長學校」辦理中小學校長「影響力治理」跨域賦能計畫永續同行學"
+   ]
+  },
+  {
+   "site": "臺北市政府教育局",
+   "region": "台北",
+   "url": "https://www.doe.gov.taipei/OpenData.aspx?SN=C9413224249DB760",
+   "items": 50,
+   "events": 15,
+   "latest": "2026-11-26",
+   "sample": [
+    "【轉知】臺灣大學師資培育中心辦理115年教育理論與實務對話研討會",
+    "社團法人中華民國更生少年關懷協會「616少年夢工廠」12月份辦理職業探索相關課程",
+    "【轉知】高雄市永安區天文宮辦理「天文獎第五十七屆全國書法比賽暨第二十九屆全國寫生"
+   ]
+  },
+  {
+   "site": "臺北市政府教育局",
+   "region": "台北",
+   "url": "https://www.doe.gov.taipei/OpenData.aspx?SN=E20A501306E87CC8",
+   "items": 26,
+   "events": 1,
+   "latest": "2026-06-01",
+   "sample": [
+    "【公告】臺北市115學年度公立幼兒園招生辦理階段後缺額一覽表",
+    "【公告】臺北市115學年度公立幼兒園及非營利幼兒園暨職場教保中心招生辦理階段總缺",
+    "【修正】【公告】臺北市115學年度公立幼兒園招生簡章及問答集"
+   ]
+  },
+  {
+   "site": "臺北市政府教育局",
+   "region": "台北",
+   "url": "https://www.doe.gov.taipei/OpenData.aspx?SN=E02A813B076CA0B2",
+   "items": 50,
+   "events": 7,
+   "latest": "2026-11-24",
+   "sample": [
+    "臺北市116學年度國民小學一般智能資賦優異學生鑑定安置初選評量通過名單公告",
+    "【轉知】國立臺灣美術館辦理「時尚流聲：穿在身上的語言」展覽",
+    "【轉知】國家海洋研究院於本（115）年11月4日假大臺南會展中心辦理新建置之「海"
+   ]
+  },
+  {
+   "site": "臺北市政府教育局",
+   "region": "台北",
+   "url": "https://www.doe.gov.taipei/OpenData.aspx?SN=8A3B3293C269E096",
+   "items": 50,
+   "events": 2,
+   "latest": "2026-07-21",
+   "sample": [
+    "公告臺北市115學年度市立國民中學正式教師聯合甄選第2次分發作業名單暨第3次分發",
+    "臺北市115學年度國民中學正式教師聯合甄選第2次分發注意事項",
+    "公告臺北市115學年度市立國民中學正式教師聯合甄選第2次分發各校缺額核定表"
+   ]
+  },
+  {
+   "site": "臺北市政府教育局",
+   "region": "台北",
+   "url": "https://www.doe.gov.taipei/OpenData.aspx?SN=B9AA8B48AE218D8F",
+   "items": 35,
+   "events": 5,
+   "latest": "2026-11-27",
+   "sample": [
+    "公告「臺北市115學年度STEAM及新科技教育學生國際參訪見學團」計畫一案",
+    "臺北市116學年度身心障礙學生十二年就學安置高級中等學校簡章",
+    "【轉知】社團法人中華心理衛生協會辦理數位時代的社會情緒學習（SEL）實踐活動"
+   ]
+  },
+  {
+   "site": "臺北市政府教育局",
+   "region": "台北",
+   "url": "https://www.doe.gov.taipei/OpenData.aspx?SN=91C62694654C9EE3",
+   "items": 12,
+   "events": 2,
+   "latest": "2026-09-23",
+   "sample": [
+    "【活動資訊】115年臺北樂齡月《樂遊臺北  跨齡同行》開跑！邀請民眾一起共襄盛舉",
+    "國家資通安全研究院（下稱資安院）發布《資安星際指南 》全5冊，請貴班協助宣傳推廣",
+    "【轉知】春節將屆，為防止引發火災等公共安全意外事故，請貴機 關學校加強宣導爆竹煙"
+   ]
+  },
+  {
+   "site": "臺北市政府教育局",
+   "region": "台北",
+   "url": "https://www.doe.gov.taipei/OpenData.aspx?SN=05C6A7CBE65F1A13",
+   "items": 17,
+   "events": 1,
+   "latest": "2025-12-04",
+   "sample": [
+    "時薪制特教助理人員相關勞動權益函釋彙整表(114.12.1)",
+    "轉知國立臺南大學辦理「2023美感扎根，十年幼成-幼兒美感教育國際學術研討會」論",
+    "【轉知】原住民族委員會辦理「111學年度沉浸式族語教學幼兒園」新辦幼兒園遴選"
+   ]
+  },
+  {
+   "site": "臺北市政府教育局",
+   "region": "台北",
+   "url": "https://www.doe.gov.taipei/OpenData.aspx?SN=5466BE0DAF37BCE7",
+   "items": 50,
+   "events": 27,
+   "latest": "2026-07-08",
+   "sample": [
+    "【轉知】伊甸基金會新移民家庭成長中心變更地址及連絡電話",
+    "【轉知】客家委員會修正「客家委員會客家貢獻獎頒給要點」 第3點、第7點，並自中華",
+    "【轉知】國立故宮博物院南部院區115學年度「移動博物館教具箱藝術教育公益合作計畫"
+   ]
+  },
+  {
+   "site": "臺北市政府教育局",
+   "region": "台北",
+   "url": "https://www.doe.gov.taipei/OpenData.aspx?SN=8F701B978FB94233",
+   "items": 20,
+   "events": 4,
+   "latest": "2025-12-04",
+   "sample": [
+    "時薪制特教助理人員相關勞動權益函釋彙整表(114.12.1)",
+    "【轉知】臺北市政府社會局、善藝術有限公司合辦「生命禮讚感恩藝術音樂會」相關訊息",
+    "【轉知】臺南市政府文化局「2025臺南管樂藝術季」報名資訊"
+   ]
+  },
+  {
+   "site": "臺北市政府教育局",
+   "region": "台北",
+   "url": "https://www.doe.gov.taipei/OpenData.aspx?SN=EAD443F4DC057FFB",
+   "items": 25,
+   "events": 9,
+   "latest": "2026-07-08",
+   "sample": [
+    "【轉知】伊甸基金會新移民家庭成長中心變更地址及連絡電話",
+    "【轉知】客家委員會修正「客家委員會客家貢獻獎頒給要點」 第3點、第7點，並自中華",
+    "時薪制特教助理人員相關勞動權益函釋彙整表(114.12.1)"
+   ]
+  },
+  {
+   "site": "臺北市政府",
+   "region": "台北",
+   "url": "https://www.gov.taipei/OpenData.aspx?SN=7DEC7150E6BAD606",
+   "items": 50,
+   "events": 6,
+   "latest": "2026-11-29",
+   "sample": [
+    "年末轉職搶先卡位！北市20家企業642個職缺招募 YouBike夜班月薪近5萬、",
+    "兼顧公共安全與樹木健康　中山北路五段11/29、12/3及士東路12/8進行樹木",
+    "守護北市龜寶!兩溼地喜見原生極度瀕危物種"
+   ]
+  },
+  {
+   "site": "臺北市政府",
+   "region": "台北",
+   "url": "https://www.gov.taipei/OpenData.aspx?SN=D33B55D537402BAA",
+   "items": 50,
+   "events": 7,
+   "latest": "2026-11-29",
+   "sample": [
+    "本市測站AQI達橘警",
+    "預報29日空品不良",
+    "財政部臺北國稅局中北稽徵所稅務宣導"
+   ]
+  },
+  {
+   "site": "臺北市政府",
+   "region": "台北",
+   "url": "https://www.gov.taipei/OpenData.aspx?SN=9BB844180349DC88",
+   "items": 50,
+   "events": 4,
+   "latest": "2026-11-28",
+   "sample": [
+    "為本所辦理115年度逾期未辦繼承登記土地及建物移送國有財產署標售，茲因被繼承人陳",
+    "公示送達許○雄君申領「110年衛生福利部因應疫情擴大急難紓困金」溢領追繳通知書。",
+    "公告訂定「臺北市事業單位癌症病友勞動權益指導原則」"
+   ]
+  },
+  {
+   "site": "臺北市政府",
+   "region": "台北",
+   "url": "https://www.gov.taipei/OpenData.aspx?SN=CA60F31A88AF3736",
+   "items": 50,
+   "events": 0,
+   "latest": "2026-11-18",
+   "sample": [
+    "捷運汐止東湖線建設計畫（SB10車站出入口及SB10至SB11路線段）工程",
+    "臺北都會區大眾捷運系統萬大－中和－樹林線（第二期工程）LG20站捷運系統用地（捷",
+    "成福路121巷56弄至60弄道路興建工程"
+   ]
+  },
+  {
+   "site": "文化局",
+   "region": "桃園",
+   "url": "https://culture.tycg.gov.tw/OpenData.aspx?SN=02F6BBD8CDDB0E16",
+   "items": 50,
+   "events": 12,
+   "latest": "2026-11-26",
+   "sample": [
+    "桃園市政府文化局演藝廳開放116年度檔期租借，115年12月3日(星期四)上午9",
+    "【公告】2026台灣設計展@桃園「B1-多元文化展區」填問卷得獎名單✨",
+    "公告本局文創影視科聘用職務代理人及約僱助理甄選面試錄取名單"
+   ]
+  },
+  {
+   "site": "臺北市政府",
+   "region": "台北",
+   "url": "https://www.gov.taipei/OpenData.aspx?SN=CF5DF99964D9DB8E",
+   "items": 50,
+   "events": 8,
+   "latest": "2026-11-24",
+   "sample": [
+    "出席第5屆淨零產業競爭力卓越獎頒獎典禮 林奕華：北市積極協助企業節能減碳 近三年",
+    "出席金鑽獎優良志工表揚大會　林奕華：讓良善成為城市的一道光",
+    "大龍國小歡慶130週年校慶　林奕華肯定「越在地、越國際」辦學成果"
+   ]
+  },
+  {
+   "site": "大溪木藝生態博物館",
+   "region": "桃園",
+   "url": "https://wem.tycg.gov.tw/OpenData.aspx?SN=B633D577DC4DA7E0",
+   "items": 50,
+   "events": 7,
+   "latest": "2026-11-24",
+   "sample": [
+    "12月開館公告",
+    "11月開館公告",
+    "桃園市立大溪木藝生態博物館 「115木博館特約商店」展售合作方案（115/10/"
+   ]
+  },
+  {
+   "site": "臺北市政府",
+   "region": "台北",
+   "url": "https://www.gov.taipei/OpenData.aspx?SN=337EA9B16C7004DE",
+   "items": 2,
+   "events": 0,
+   "latest": "2025-12-30",
+   "sample": [
+    "歷史發展探源",
+    "歷史發展探源"
+   ]
+  },
+  {
+   "site": "臺北市政府",
+   "region": "台北",
+   "url": "https://www.gov.taipei/OpenData.aspx?SN=B0BB1EEC5A9D1C82",
+   "items": 50,
+   "events": 0,
+   "latest": "2026-11-17",
+   "sample": [
+    "秘書處116年度預算案書(PDF)",
+    "秘書處115年度預算案書(PDF)",
+    "秘書處115年度法定預算書(PDF)"
+   ]
+  },
+  {
+   "site": "臺北市政府",
+   "region": "台北",
+   "url": "https://www.gov.taipei/OpenData.aspx?SN=995B5B3B379F7F9C",
+   "items": 40,
+   "events": 0,
+   "latest": "2019-01-30",
+   "sample": [
+    "106年交通安全宣導短片防制酒後駕車篇(30秒版)",
+    "酒駕零容忍酒前酒後不開車",
+    "熊讚X酒駕防制"
+   ]
+  },
+  {
+   "site": "國立中正紀念堂",
+   "region": "台北",
+   "url": "https://www.cksmh.gov.tw/OpenData.aspx?SN=221DA56BAF86EBF8",
+   "items": 13,
+   "events": 3,
+   "latest": "2026-11-11",
+   "sample": [
+    "115年11月至116年6月場地申請使用審查通過清單",
+    "本處受理拾得遺失物招領公告(115年6月至10月)",
+    "「自由花蕊系列講座」第二彈起跑了！手刀報名去！"
+   ]
+  },
+  {
+   "site": "國立中正紀念堂",
+   "region": "台北",
+   "url": "https://www.cksmh.gov.tw/OpenData.aspx?SN=081F65A916A3456C",
+   "items": 2,
+   "events": 0,
+   "latest": "2026-11-24",
+   "sample": [
+    "11605--116年度中正紀念公園喬木修剪及植栽天然災害復原作業案",
+    "11524--主堂體屋頂簷口及椽樑修繕工程委託規劃設計暨監造技術服務"
+   ]
+  },
+  {
+   "site": "國立中正紀念堂",
+   "region": "台北",
+   "url": "https://www.cksmh.gov.tw/OpenData.aspx?SN=9085EE4FACB123F2",
+   "items": 50,
+   "events": 5,
+   "latest": "2026-11-27",
+   "sample": [
+    "【轉知、國立臺灣藝術大學藝術管理與文化政策研究所「來，我們同藝政 線！」碩博士招",
+    "【轉知】行政院「建置智慧韌性設施農業及農機輔導體系」政策措施",
+    "【轉知】行政院推出「失智綱領暨行動方案3.0」"
+   ]
+  },
+  {
+   "site": "國立中正紀念堂",
+   "region": "台北",
+   "url": "https://www.cksmh.gov.tw/OpenData.aspx?SN=5424D3D0CF2F6BA4",
+   "items": 50,
+   "events": 33,
+   "latest": "2026-11-26",
+   "sample": [
+    "中正紀念堂志工服務獲肯定　 廖彩官勇奪金質獎、許文源榮獲銀質獎",
+    "中正紀念堂榮獲臺北市績優公廁金質獎 清潔服務獲國際旅客肯定",
+    "神馳─臺灣女書法家學會國際交流展隆重登場 海內外書家歡聚 展現書藝跨域新風貌"
+   ]
+  },
+  {
+   "site": "淡江大學",
+   "region": "台北",
+   "url": "https://www.tku.edu.tw/tku/?feed=rss2",
+   "items": 10,
+   "events": 1,
+   "latest": "2024-12-16",
+   "sample": [
+    "test01",
+    "社團活動",
+    "Test related URL"
+   ]
+  },
+  {
+   "site": "國立臺北藝術大學",
+   "region": "台北",
+   "url": "https://w3.tnua.edu.tw/feed/",
+   "items": 10,
+   "events": 1,
+   "latest": "2026-11-27",
+   "sample": [
+    "北藝大食農教育　六畝園收成了",
+    "學務處學生宿舍服務組徵一等專員1名",
+    "11/28 07:00-12:00 NAS版本升級"
+   ]
+  },
+  {
+   "site": "貓空纜車",
+   "region": "台北",
+   "url": "https://www.gondola.taipei/OpenData.aspx?SN=E41D297AC14160B7",
+   "items": 7,
+   "events": 3,
+   "latest": "2026-11-16",
+   "sample": [
+    "【貓纜迎新首發｜登天空綠洲 饗名店早餐】",
+    "【活動公告】臺北市政府敬軍活動專屬優惠",
+    "115年度「國軍守護．榮耀同行」敬軍活動各項優惠內容"
+   ]
+  },
+  {
+   "site": "李梅樹紀念館",
+   "region": "台北",
+   "url": "https://tw.limeishu.org/feed/",
+   "items": 12,
+   "events": 7,
+   "latest": "2026-05-14",
+   "sample": [
+    "公告",
+    "休館公告",
+    "梅樹來聽講座/講題｜那些年，我在京都學美術：日治時期臺灣的京都留學生"
+   ]
+  },
+  {
+   "site": "PIPE Live Music",
+   "region": "台北",
+   "url": "https://pipelivemusic.com/feed/",
+   "items": 10,
+   "events": 2,
+   "latest": "2026-07-30",
+   "sample": [
+    "夏末紀事：Illuvan(KR)、狗才樂團、我們的日子",
+    "DEMO 2 LIVE vol.1",
+    "八月節目表 August Event"
+   ]
+  },
+  {
+   "site": "PIPE Live Music",
+   "region": "台北",
+   "url": "https://pipelivemusic.com/comments/feed/",
+   "items": 4,
+   "events": 0,
+   "latest": "2022-04-01",
+   "sample": [
+    "Comment on 4/2 夢的房間-我是機車少女&石青羅林 by pipel",
+    "Comment on 4/2 夢的房間-我是機車少女&石青羅林 by 黃佳容",
+    "Comment on 頂上對決 (9/6) by 持久藥"
+   ]
+  },
+  {
+   "site": "臺北小巨蛋",
+   "region": "台北",
+   "url": "https://www.arena.taipei/OpenData.aspx?SN=F282925F77E1B060",
+   "items": 8,
+   "events": 3,
+   "latest": "2026-11-25",
+   "sample": [
+    "冰上樂園115年12月5日至6日暫停營業",
+    "冰上樂園「開學季-平日團體優惠」活動",
+    "【活動公告】臺北市政府敬軍活動專屬優惠"
+   ]
+  },
+  {
+   "site": "大稻埕戲苑",
+   "region": "台北",
+   "url": "https://www.tapo.gov.taipei/OpenData.aspx?SN=F23E3AFF3A4E0A7C",
+   "items": 5,
+   "events": 5,
+   "latest": "2020-09-30",
+   "sample": [
+    "如何查詢本處藝文大樓展覽活動？",
+    "本週有無藝文活動?活動主題及內容為何？",
+    "如何租用本處藝文大樓展覽室？"
+   ]
+  },
+  {
+   "site": "大稻埕戲苑",
+   "region": "台北",
+   "url": "https://www.tapo.gov.taipei/OpenData.aspx?SN=3B770880CF2CDE7D",
+   "items": 2,
+   "events": 0,
+   "latest": "2026-04-22",
+   "sample": [
+    "展覽申請-展覽場地申請審查須知及使用注意事項(PDF檔案)",
+    "展覽申請-展覽場地申請簡章(ODT檔案)"
+   ]
+  },
+  {
+   "site": "貓空纜車",
+   "region": "台北",
+   "url": "https://www.gondola.taipei/OpenData.aspx?SN=864B334E59D6AD86",
+   "items": 50,
+   "events": 8,
+   "latest": "2026-11-06",
+   "sample": [
+    "北捷遊憩ITF旅展優惠登場！搭貓纜、玩兒樂享限定好康 新北市民專屬「買5送5」　",
+    "北捷遊憩攜手日本DAYTONA INTERNATIONAL簽署合作備忘錄 FRE",
+    "臺北捷運10月25日全線正常營運  把握連假  搭捷運輕鬆出遊"
+   ]
+  },
+  {
+   "site": "朋丁 pon ding",
+   "region": "台北",
+   "url": "https://pon-ding.com/pon-ding?format=rss",
+   "items": 20,
+   "events": 2,
+   "latest": "2024-07-27",
+   "sample": [
+    "｜柔軟痕跡 Traces of Softness⁣｜小佳碧玉 Pieces of",
+    "｜HOUTH 10年展⁣｜Chaos and Grid 混亂與秩序⁣",
+    "｜Mist 霧⁣⁣⁣⁣｜清水 美於奈 Miona Shimizu⁣⁣、萩原 睦 "
+   ]
+  },
+  {
+   "site": "牯嶺街小劇場",
+   "region": "台北",
+   "url": "https://www.glt.org.tw/?feed=rss2",
+   "items": 10,
+   "events": 7,
+   "latest": "2026-11-25",
+   "sample": [
+    "2026生藝人計畫—機械城",
+    "Ground Level/Rebel Cinema 台日實驗電影放映 Vol.7",
+    "張庭溦《完美女兒》階段性讀劇呈現"
+   ]
+  },
+  {
+   "site": "臺北小巨蛋",
+   "region": "台北",
+   "url": "https://www.arena.taipei/OpenData.aspx?SN=8AFE16FBFC992363",
+   "items": 2,
+   "events": 0,
+   "latest": "2026-07-01",
+   "sample": [
+    "臺北小巨蛋1樓商店街改裝公告",
+    "第一名店小巨蛋店營運公告"
+   ]
+  },
+  {
+   "site": "臺北小巨蛋",
+   "region": "台北",
+   "url": "https://www.arena.taipei/OpenData.aspx?SN=61D033B91EF040CB",
+   "items": 3,
+   "events": 0,
+   "latest": "2026-11-26",
+   "sample": [
+    "「臺北小巨蛋主場館一般檔期審議委員會『116年下半年度一般檔期及117年上半年度",
+    "臺北小巨蛋主場館開放受理零星檔期臨時申請",
+    "「臺北小巨蛋主場館一般檔期審議委員會『115年11月、116年1月空餘檔期申請案"
+   ]
+  },
+  {
+   "site": "臺北市運動中心",
+   "region": "台北",
+   "url": "https://sports.gov.taipei/OpenData.aspx?SN=FFA3D5C692B4849A",
+   "items": 50,
+   "events": 9,
+   "latest": "2026-11-27",
+   "sample": [
+    "臺北市棒球隊116年度打擊教練遴選",
+    "【公告】116年度「基層競技運動選手訓練站」設置及相關專案審核結果公告",
+    "有關「臺北市政府促進青年國際發展補助要點」部分規定已修正，並自116年1月1日生"
+   ]
+  },
+  {
+   "site": "Zepp New Taipei",
+   "region": "台北",
+   "url": "https://www.zepp.co.jp/feed/",
+   "items": 10,
+   "events": 0,
+   "latest": "2026-11-28",
+   "sample": [
+    "稲嶺幸乃 (Yukino Inamine) インタビュー",
+    "Zepp Asia (Zeppアジア)　最新情報",
+    "連載企画「Zepp Navi」　ZeppDiverCity(TOKYO)編"
+   ]
+  },
+  {
+   "site": "臺北市運動中心",
+   "region": "台北",
+   "url": "https://sports.gov.taipei/OpenData.aspx?SN=2D58889BB41F75D7",
+   "items": 2,
+   "events": 1,
+   "latest": "2026-10-30",
+   "sample": [
+    "臺北市政府體育局115年11月份體育活動行事曆",
+    "115年11月臺北田徑場主場及暖身場活動一覽表"
+   ]
+  },
+  {
+   "site": "臺北市運動中心",
+   "region": "台北",
+   "url": "https://sports.gov.taipei/OpenData.aspx?SN=DFBB21ED60A31940",
+   "items": 50,
+   "events": 14,
+   "latest": "2026-11-28",
+   "sample": [
+    "2026臺北城市盃跆拳道邀請賽29日開戰　亞運銅牌林唯均、世錦賽銀牌周柔均代言",
+    "【採訪通知】「2026臺北城市盃跆拳道邀請賽」開幕典禮",
+    "【採訪通知】「2026臺北城市盃跆拳道邀請賽」賽前記者會"
+   ]
+  },
+  {
+   "site": "潮境智能海洋館",
+   "region": "基隆",
+   "url": "https://www.nmmst.gov.tw/chhtml/rss1",
+   "items": 38,
+   "events": 3,
+   "latest": "0115-11-26",
+   "sample": [
+    "【徵才公告】本館工務機電組徵求電機工程職系技士 1名",
+    "【徵才公告】本館展示教育組誠徵教育部大博物館計畫助理2名",
+    "【參觀公告】海科館近期施工及參觀調整公告"
+   ]
+  },
+  {
+   "site": "潮境智能海洋館",
+   "region": "基隆",
+   "url": "https://www.nmmst.gov.tw/chhtml/rss2",
+   "items": 17,
+   "events": 10,
+   "latest": "0115-11-26",
+   "sample": [
+    "116年水下文化資產教育種子教師研習營（北部場）",
+    "企鵝大使跨館集章活動（115年10月1日開始）",
+    "海洋劇場115年現正熱映-鯊魚王國"
+   ]
+  },
+  {
+   "site": "基隆家庭教育中心",
+   "region": "基隆",
+   "url": "https://kl.familyedu.moe.gov.tw/rss.ashx?uid=3229&pid=3228",
+   "items": 100,
+   "events": 46,
+   "latest": "2026-11-25",
+   "sample": [
+    "【幸福你我他💗讓愛有溫度，讓幸福串起來！】活動花絮",
+    "🎉【12/5 基隆市第20屆終身學習博覽會 熱鬧登場！】💛",
+    "🌷 【生活調適力—女性觀點下的幸福練習】活動紀實"
+   ]
+  },
+  {
+   "site": "基隆家庭教育中心",
+   "region": "基隆",
+   "url": "https://kl.familyedu.moe.gov.tw/Rss.ashx?uid=1058&pid=1057",
+   "items": 7,
+   "events": 0,
+   "latest": "2020-12-09",
+   "sample": [
+    "下次認證會議時間為110年1月21日（四），收件截止日為110年1月07日（四）",
+    "下次認證會議時間為109年11月20日（五），收件截止日為109年11月06日（",
+    "下次認證會議時間為109/9/17（四），收件截止日為109/9/7（一）（以郵"
+   ]
+  },
+  {
+   "site": "基隆家庭教育中心",
+   "region": "基隆",
+   "url": "https://kl.familyedu.moe.gov.tw/Rss.ashx?uid=1059&pid=1057",
+   "items": 58,
+   "events": 1,
+   "latest": "2026-11-23",
+   "sample": [
+    "第124次認證會議時間",
+    "【課程訊息轉知】輔仁大學辦理家庭教育專業課程學士學分專班（週六輔大班）",
+    "第123次認證會議時間"
+   ]
+  },
+  {
+   "site": "新竹市公共圖書館",
+   "region": "新竹",
+   "url": "https://library.hccg.gov.tw/chhcml/app/rss/News",
+   "items": 19,
+   "events": 9,
+   "latest": "2026-11-27",
+   "sample": [
+    "12/2(三)鹽水分館廁所不開放使用",
+    "【動物園分館FUN映廳】台灣國際兒童影展放映",
+    "【動物園分館主題書展】錢包變大的魔法：小小生活理財家"
+   ]
+  },
+  {
+   "site": "湖口鄉公所",
+   "region": "新竹",
+   "url": "https://www.hukou.gov.tw/rss/1760.xml",
+   "items": 3,
+   "events": 0,
+   "latest": "2026-11-18",
+   "sample": [
+    "�O�ҳd���]�߿��I�A�A���B�P�X�@���q��115�~1",
+    "��f�m���Ҹ��O�޲z�t�ΤW�u",
+    "���n���i�U���B�F����"
+   ]
+  },
+  {
+   "site": "新竹縣美術館",
+   "region": "新竹",
+   "url": "https://www.hchcc.gov.tw/Tw/Common/Rss?filter=58dd03be-c37d-40af-a540-6d34b3790b4c",
+   "items": 8,
+   "events": 8,
+   "latest": null,
+   "sample": [
+    "2026/07/11~2026/12/24-2026新竹縣新響藝術季-表演藝術科",
+    "2026/12/04~2026/12/0614:30/19:30-艸雨田舞蹈劇場",
+    "2026/12/12~2026/12/1210:30/19:30-如果兒童劇團-"
+   ]
+  },
+  {
+   "site": "新竹縣美術館",
+   "region": "新竹",
+   "url": "https://www.hchcc.gov.tw/Tw/Common/Rss?filter=e2ce565c-7042-466e-9b77-bb81937b8cf9",
+   "items": 16,
+   "events": 8,
+   "latest": null,
+   "sample": [
+    "2022/09/05~2022/12/31-【2022年吳濁流文學獎】得獎名單-",
+    "2022/09/25~2022/09/258:00-12:00-【111年新竹縣",
+    "2023/09/11~2023/09/11-2023年吳濁流文學獎得獎名單-藝文"
+   ]
+  },
+  {
+   "site": "新竹市家庭教育中心",
+   "region": "新竹",
+   "url": "https://hcc.familyedu.moe.gov.tw/rss.ashx?uid=3260&pid=3259",
+   "items": 20,
+   "events": 0,
+   "latest": "2026-11-20",
+   "sample": [
+    "有關新竹縣政府教育局辦理116年度青年百億海外圓夢基金計畫「M-2-7 跨域共創",
+    "函轉內政部移民署「新住民培力發展資訊網站官方LINE帳號」宣導圖卡1式2份，詳如",
+    "有關台灣展翅協會與Google台灣合作辦理「AI世代的兒少網路安全 與數位素養－"
+   ]
+  },
+  {
+   "site": "新竹市家庭教育中心",
+   "region": "新竹",
+   "url": "https://hcc.familyedu.moe.gov.tw/rss.ashx?uid=9047&pid=3259",
+   "items": 35,
+   "events": 0,
+   "latest": "2026-11-20",
+   "sample": [
+    "新竹縣家庭教育中心115年度10月份月報公告資訊",
+    "新竹縣家庭教育中心115年度9月份月報公告資訊",
+    "新竹縣家庭教育中心114年度6月份月報公告資訊"
+   ]
+  },
+  {
+   "site": "新竹市家庭教育中心",
+   "region": "新竹",
+   "url": "https://hcc.familyedu.moe.gov.tw/Rss.ashx?uid=1058&pid=1057",
+   "items": 7,
+   "events": 0,
+   "latest": "2020-12-09",
+   "sample": [
+    "下次認證會議時間為110年1月21日（四），收件截止日為110年1月07日（四）",
+    "下次認證會議時間為109年11月20日（五），收件截止日為109年11月06日（",
+    "下次認證會議時間為109/9/17（四），收件截止日為109/9/7（一）（以郵"
+   ]
+  },
+  {
+   "site": "新竹市家庭教育中心",
+   "region": "新竹",
+   "url": "https://hcc.familyedu.moe.gov.tw/Rss.ashx?uid=1059&pid=1057",
+   "items": 58,
+   "events": 1,
+   "latest": "2026-11-23",
+   "sample": [
+    "第124次認證會議時間",
+    "【課程訊息轉知】輔仁大學辦理家庭教育專業課程學士學分專班（週六輔大班）",
+    "第123次認證會議時間"
+   ]
+  },
+  {
+   "site": "綠世界生態農場",
+   "region": "新竹",
+   "url": "https://www.green-world.com.tw/feed.xml",
+   "items": 20,
+   "events": 3,
+   "latest": "2026-11-06",
+   "sample": [
+    "【2026台北國際旅展】綠世界雙人套票只要＄699！11/6～11/9 旅展瘋搶",
+    "【薔琵颱風20261024(六）休園公告typhoon】:",
+    "【薔琵颱風20261023(五）休園公告typhoon】:"
+   ]
+  },
+  {
+   "site": "尖石鄉公所",
+   "region": "新竹",
+   "url": "https://www.hccst.gov.tw/rss/1760.xml",
+   "items": 3,
+   "events": 0,
+   "latest": "2026-11-23",
+   "sample": [
+    "�ા�Ÿq�������s�m���ҭq�w�u�Ÿq�������s�m�ฮ�",
+    "�����A�~�����ϹA�~��}���ԭq��(115)�~11��20",
+    "115�~11��28��(�P����)��115�~�a�褽¾�H�����"
+   ]
+  },
+  {
+   "site": "尖石鄉公所",
+   "region": "新竹",
+   "url": "https://www.hccst.gov.tw/rss/1761.xml",
+   "items": 3,
+   "events": 0,
+   "latest": "2026-11-19",
+   "sample": [
+    "�s�˿��y�۶m�ȹC�v������102�~02��21�饿���ҥΡC",
+    "�]�߿��T�W�m���ҿ�z�u2026�~�T�W�a��`�v����",
+    "�s�˿��F�����P�x�W���N�Хͤ�ư���|�q��115�~1"
+   ]
+  },
+  {
+   "site": "新竹市政府社會處",
+   "region": "新竹",
+   "url": "https://www.hccg.gov.tw/hccg/app/rss/News",
+   "items": 100,
+   "events": 16,
+   "latest": "2026-11-29",
+   "sample": [
+    "「2026新竹城市馬拉松」12/6樹林頭公園起跑 高虹安市長：交管措施一次看",
+    "串聯異國美食與地方故事　竹市新住民共創城市走讀新路線  高虹安市長：發掘城市多元",
+    "新竹通結合地方產業推限量4款皮卡玻璃御守　高虹安市長邀民眾走進城市願景展"
+   ]
+  },
+  {
+   "site": "新竹縣政府客家事務處",
+   "region": "新竹",
+   "url": "https://www.hsinchu.gov.tw/OpenData.aspx?SN=92F93E5891B49161",
+   "items": 15,
+   "events": 4,
+   "latest": "2026-11-29",
+   "sample": [
+    "跨越百年的客庄樂聲!竹縣《百年迴響，世代樂章》新書發表 見證關西「祖傳隴西八音團",
+    "中、重度失能者長照復能找回生活自主力　竹縣府籲使用長照3.0減輕家庭照顧負擔",
+    "新竹縣流感、新冠疫苗接種送百元禮券！11月30日起開跑 數量有限送完為止"
+   ]
+  },
+  {
+   "site": "基隆市政府客家事務",
+   "region": "基隆",
+   "url": "https://www.klcg.gov.tw/tw/klcg1/3168-RSS.html",
+   "items": 30,
+   "events": 2,
+   "latest": "2026-11-28",
+   "sample": [
+    "基隆推動有愛無礙共融職場 方定安表揚績優企業及優秀身障員工",
+    "11月24日田寮河奇幻光帶啟動 每周周末限定IP別針扭蛋同步登場",
+    "基隆「最愛戰鬥陀螺」21日優勝出爐 謝國樑頒獎鼓勵青少年展現競技實力"
+   ]
+  },
+  {
+   "site": "新竹縣政府客家事務處",
+   "region": "新竹",
+   "url": "https://www.hsinchu.gov.tw/OpenData.aspx?SN=500EF38A54D59729",
+   "items": 15,
+   "events": 1,
+   "latest": "2026-11-27",
+   "sample": [
+    "勞動部勞動力發展署桃竹苗分署12月19日（星期六）於新瓦屋辦理「微光市集・創業分",
+    "縣道122線道路竹東鎮東寧路一段及中興路四段道路刨鋪施工封閉因受降雨影響施工延期",
+    "公告甄選「116年兒少及家庭社區支持服務方案(守護家庭小衛星)」執行單位(115"
+   ]
+  },
+  {
+   "site": "新竹縣政府客家事務處",
+   "region": "新竹",
+   "url": "https://www.hsinchu.gov.tw/OpenData.aspx?SN=3E00E932A813B364",
+   "items": 15,
+   "events": 10,
+   "latest": "2026-11-18",
+   "sample": [
+    "竹縣社福●無限幸福 12月社福活動彙整表",
+    "本府農業處定於115年12月辦理獎勵輔導造林宣導講習會共3場次，歡迎縣轄造林人及",
+    "115年新竹縣農遊軸帶人才培力課程"
+   ]
+  },
+  {
+   "site": "宜蘭縣政府教育處",
+   "region": "宜蘭",
+   "url": "https://ilcmain.ilc.edu.tw/edursstop8?kind=1111111",
+   "items": 8,
+   "events": 3,
+   "latest": null,
+   "sample": [
+    "轉知本府辦理116年度青年百億海外圓夢基金計畫「M-2-11越飛南向：數位研發實",
+    "轉知一零四資訊科技股份有限公司辦理「2026高中職公益教材徵稿競賽」活動資訊更新",
+    "本府核定補助各校辦理115學年度第1學期國民中小學學生無力繳交代收代辦費經費一案"
+   ]
+  },
+  {
+   "site": "基隆市政府客家事務",
+   "region": "基隆",
+   "url": "https://www.klcg.gov.tw/tw/klcg1/3169-RSS.html",
+   "items": 30,
+   "events": 14,
+   "latest": "2026-11-19",
+   "sample": [
+    "🚂七堵室內兒童樂園大童區　開幕小活動！🚂",
+    "🎉2025基隆鎖管季限定活動「夜釣體驗送好禮」🎉",
+    "📣不動產防詐宣導說明會暖暖、安樂區場次，歡迎市民踴躍報名參加"
+   ]
+  },
+  {
+   "site": "國立傳統藝術中心（宜蘭傳藝園區）",
+   "region": "宜蘭",
+   "url": "https://www.ncfta.gov.tw/OpenData.aspx?SN=E81DC2F252BA30BD",
+   "items": 50,
+   "events": 22,
+   "latest": "2026-11-03",
+   "sample": [
+    "戲釀青春，完成體進行式11/6-11/22 傳藝中心「駐團演訓計畫」戲曲新生代熱",
+    "從繪本走入國樂！臺灣國樂團《出大甲城》繪本劇場音樂會 重現臺灣小鎮人神共處的奇幻",
+    "休園公告:受薔琵颱風影響，宜蘭園區明日(10/24)休園一天"
+   ]
+  },
+  {
+   "site": "基隆市政府客家事務",
+   "region": "基隆",
+   "url": "https://www.klcg.gov.tw/tw/klcg1/3187-RSS.html",
+   "items": 30,
+   "events": 1,
+   "latest": "2026-09-15",
+   "sample": [
+    "愛爾麗偷拍案消基會提團體訴訟，請消費者於115年11月30日前提出",
+    "欣象多媒體整合行銷股份有限公司無正當理由，不派員出席消費爭議申訴協商會議。",
+    "修羅之門工作室無正當理由，不派員出席消費爭議申訴協商會議。"
+   ]
+  },
+  {
+   "site": "基隆市政府客家事務",
+   "region": "基隆",
+   "url": "https://www.klcg.gov.tw/tw/klcg1/3210-RSS.html",
+   "items": 30,
+   "events": 0,
+   "latest": "2026-09-14",
+   "sample": [
+    "基隆市議會第20屆第8次定期會市長施政總報告",
+    "基隆市議會第20屆第7次定期會市長施政總報告",
+    "114年施政績效成果報告"
+   ]
+  },
+  {
+   "site": "苗栗縣政府文化觀光局",
+   "region": "苗栗",
+   "url": "https://www.mlc.gov.tw/NewsRss.aspx?Parser=10,3,24",
+   "items": 54,
+   "events": 34,
+   "latest": "2026-11-25",
+   "sample": [
+    "轉嘉義市政府辦理「2026嘉義市國際管樂節」",
+    "「苗栗縣好望角風景區觀光增建營運移轉（ROT）案」公聽會紀錄",
+    "轉客家委員會辦理「2027客家合唱比賽」及「現代阿卡貝拉表演賽」"
+   ]
+  },
+  {
+   "site": "苗栗縣政府文化觀光局",
+   "region": "苗栗",
+   "url": "https://www.mlc.gov.tw/NewsRss.aspx?Parser=9,3,25",
+   "items": 19,
+   "events": 6,
+   "latest": "2026-11-26",
+   "sample": [
+    "「共陶一桌」首度登場　串聯苗栗陶藝與企業資源",
+    "116年「羊來好運尞客庄」客語日曆 12月5日開放索取 大家共下來講客",
+    "百年老建築 迎賓松長青 南庄展風華！ 苗栗縣歷史建築「林務局南庄大同路宿舍」華麗"
+   ]
+  },
+  {
+   "site": "苗栗縣政府文化觀光局",
+   "region": "苗栗",
+   "url": "https://www.mlc.gov.tw/NewsRss.aspx?Parser=10,3,26",
+   "items": 19,
+   "events": 3,
+   "latest": "2026-11-19",
+   "sample": [
+    "(轉知)教育部-培訓之本土語言意識培力宣講人員及研發之教材，歡迎多加推廣",
+    "轉知台灣銀行防範詐騙及假訊息專區",
+    "修正「客家委員會辦理客家幣發放作業要點」第1點、第4點、第5點，並自即日生效，請"
+   ]
+  },
+  {
+   "site": "三義木雕博物館",
+   "region": "苗栗",
+   "url": "https://wood.mlc.gov.tw/NewsRss.aspx?Parser=10,3,20",
+   "items": 112,
+   "events": 53,
+   "latest": "2026-11-20",
+   "sample": [
+    "【假日課程】12月木藝體驗｜聖誕暖心手作",
+    "【假日課程】11月木藝手作體驗｜走進三義，感受手作的溫度",
+    "【當期展覽】藝馬登峰－台中市雕塑學會40週年特展"
+   ]
+  },
+  {
+   "site": "三義木雕博物館",
+   "region": "苗栗",
+   "url": "https://wood.mlc.gov.tw/NewsRss.aspx?Parser=9,3,21",
+   "items": 42,
+   "events": 21,
+   "latest": "2026-11-23",
+   "sample": [
+    "財團法人苗栗縣文化基金會116年預算公告",
+    "從人本價值探索三義木雕文化 常設展更新研究成果發表 暨「痕跡」成果展",
+    "【補助公告】文化部116－117年度「博物館與地方文化館深耕計畫」受理提案"
+   ]
+  },
+  {
+   "site": "苗栗縣家庭教育中心",
+   "region": "苗栗",
+   "url": "https://mlc.familyedu.moe.gov.tw/rss.ashx?uid=3287&pid=3286",
+   "items": 100,
+   "events": 44,
+   "latest": "2026-11-19",
+   "sample": [
+    "116年「412-8185全國家庭教育諮詢專線」於國定假日及彈性調整之連續假日暫",
+    "轉知：教育部反詐騙國民年金原住民給付宣導",
+    "苗栗縣115年「雙人舞幸福婚姻成長工作坊」用愛保養幸福婚姻！"
+   ]
+  },
+  {
+   "site": "苗栗縣家庭教育中心",
+   "region": "苗栗",
+   "url": "https://mlc.familyedu.moe.gov.tw/Rss.ashx?uid=1058&pid=1057",
+   "items": 7,
+   "events": 0,
+   "latest": "2020-12-09",
+   "sample": [
+    "下次認證會議時間為110年1月21日（四），收件截止日為110年1月07日（四）",
+    "下次認證會議時間為109年11月20日（五），收件截止日為109年11月06日（",
+    "下次認證會議時間為109/9/17（四），收件截止日為109/9/7（一）（以郵"
+   ]
+  },
+  {
+   "site": "苗栗縣家庭教育中心",
+   "region": "苗栗",
+   "url": "https://mlc.familyedu.moe.gov.tw/Rss.ashx?uid=1059&pid=1057",
+   "items": 58,
+   "events": 1,
+   "latest": "2026-11-23",
+   "sample": [
+    "第124次認證會議時間",
+    "【課程訊息轉知】輔仁大學辦理家庭教育專業課程學士學分專班（週六輔大班）",
+    "第123次認證會議時間"
+   ]
+  },
+  {
+   "site": "宜蘭縣政府工商旅遊處",
+   "region": "宜蘭",
+   "url": "https://www.e-land.gov.tw/OpenData.aspx?SN=7E7F28876E1CB175",
+   "items": 50,
+   "events": 5,
+   "latest": "2026-11-27",
+   "sample": [
+    "城市夥伴相挺失智友善「憶起來開唱」",
+    "2027杏輝宜蘭馬拉松 公私協力挺在地體育 邀全民4/10「勁好宜蘭，耀健康」",
+    "宜縣鄭允顥獲第35屆全國十大神農"
+   ]
+  },
+  {
+   "site": "宜蘭縣政府工商旅遊處",
+   "region": "宜蘭",
+   "url": "https://www.e-land.gov.tw/OpenData.aspx?SN=B8019591A275A340",
+   "items": 50,
+   "events": 0,
+   "latest": "2026-11-16",
+   "sample": [
+    "宜蘭縣政府第437期公報",
+    "宜蘭縣政府第436期公報",
+    "宜蘭縣政府第435期公報"
+   ]
+  },
+  {
+   "site": "宜蘭縣政府工商旅遊處",
+   "region": "宜蘭",
+   "url": "https://www.e-land.gov.tw/OpenData.aspx?SN=9A04EB8000006B72",
+   "items": 50,
+   "events": 5,
+   "latest": "2026-11-27",
+   "sample": [
+    "城市夥伴相挺失智友善「憶起來開唱」",
+    "2027杏輝宜蘭馬拉松 公私協力挺在地體育 邀全民4/10「勁好宜蘭，耀健康」",
+    "宜縣鄭允顥獲第35屆全國十大神農"
+   ]
+  },
+  {
+   "site": "宜蘭縣政府工商旅遊處",
+   "region": "宜蘭",
+   "url": "https://www.e-land.gov.tw/OpenData.aspx?SN=BEC00A6A11D67445",
+   "items": 50,
+   "events": 26,
+   "latest": "2026-11-24",
+   "sample": [
+    "2026宜蘭國際移民嘉年華-宜同築心家 綻放新力量",
+    "從空間出發--文化空間開箱",
+    "慶祝中華民國115年國慶升旗典禮暨全民活力健行活動"
+   ]
+  },
+  {
+   "site": "宜蘭縣政府工商旅遊處",
+   "region": "宜蘭",
+   "url": "https://www.e-land.gov.tw/OpenData.aspx?SN=EE82FF9A568BCE08",
+   "items": 47,
+   "events": 4,
+   "latest": "2026-11-27",
+   "sample": [
+    "因本府網路設備訂於115年12月3日(星期四)18時至22時進行設備維護，將短暫",
+    "【2026青銀聯合徵才活動｜12/5溪南場熱烈登場！】",
+    "宜蘭縣116學年度國民小學一般智能資賦優異學生鑑定116年1月8日起至14日開放"
+   ]
+  },
+  {
+   "site": "宜蘭縣政府工商旅遊處",
+   "region": "宜蘭",
+   "url": "https://www.e-land.gov.tw/OpenData.aspx?SN=6025BD1FEA2C2643",
+   "items": 16,
+   "events": 1,
+   "latest": "2026-10-22",
+   "sample": [
+    "宜蘭縣115學年度公立幼兒園加置照顧服務人力甄選",
+    "宜蘭縣動植物防疫所約僱人員徵才公告",
+    "宜蘭縣115學年度公立幼兒園加置照顧服務人力甄選"
+   ]
+  },
+  {
+   "site": "臺中市立圖書館",
+   "region": "台中",
+   "url": "https://www.library.taichung.gov.tw/ActiveRss?Parser=9,3,39,27,,,,,,,,1",
+   "items": 24,
+   "events": 20,
+   "latest": "2026-11-24",
+   "sample": [
+    "【總館】2026年 11/3-1/3 賴馬30週年繪本主題書展",
+    "【總館】「散步森林．臺中市圖十週年」主題書展",
+    "【總館】穿山甲勇士-2026臺中市立圖書館故事志工劇團全新製作演出"
+   ]
+  },
+  {
+   "site": "臺中市立圖書館",
+   "region": "台中",
+   "url": "https://www.library.taichung.gov.tw/ActiveRss?Parser=9,3,39,27,,,,,,,,2",
+   "items": 781,
+   "events": 427,
+   "latest": "2026-11-28",
+   "sample": [
+    "【西區分館】01/09 親子讀經班(第11期)",
+    "【西區分館】01/06 小天使書車-惠華幼兒園班訪",
+    "【大里分館】01/01-01/31 行動圖書車閱讀駐點服務"
+   ]
+  },
+  {
+   "site": "臺中市立圖書館",
+   "region": "台中",
+   "url": "https://www.library.taichung.gov.tw/NewsRss?Parser=9,3,40,27",
+   "items": 16,
+   "events": 5,
+   "latest": "2026-11-26",
+   "sample": [
+    "【轉知】中華大墩教育推廣協會「2027第四十五屆大墩陽光冬令營」",
+    "【轉知】臺北醫學大學圖書館「圖書館員AI知能增能實務論壇」",
+    "【轉知】本市家庭教育中心辦理115年12月份活動一覽表"
+   ]
+  },
+  {
+   "site": "臺中市文化資產處",
+   "region": "台中",
+   "url": "https://www.tchac.taichung.gov.tw/rsscon?uid=3",
+   "items": 98,
+   "events": 18,
+   "latest": null,
+   "sample": [
+    "臺中市第4屆古蹟歷史建築紀念建築聚落建築群史蹟及文化景觀審議會115年第4次會議",
+    "【轉知】臺中市政府「性平友善專科法律諮詢」服務",
+    "【公告】市定古蹟「臺灣府儒考棚」委託經營管理標租案決標公告"
+   ]
+  },
+  {
+   "site": "臺中市文化資產處",
+   "region": "台中",
+   "url": "https://www.tchac.taichung.gov.tw/rsscon?uid=4",
+   "items": 100,
+   "events": 21,
+   "latest": null,
+   "sample": [
+    "從「臺中第一街」到環山部落！ 中市無形文資推廣深入和平區校園  傳承泰雅古調",
+    "中市古蹟活化成果豐碩  歷史建築轉型城市文化新亮點",
+    "牛罵頭遺址文化園區最新特展登場！ 文資處攜手科博館解密「番仔園文化」"
+   ]
+  },
+  {
+   "site": "國立中興大學",
+   "region": "台中",
+   "url": "https://www2.nchu.edu.tw/rss.php",
+   "items": 100,
+   "events": 17,
+   "latest": "2026-11-27",
+   "sample": [
+    "【轉知/計畫徵求Call for Proposals】海委會修正116年度「海洋",
+    "【轉知】青年百億海外圓夢基金計畫「生醫跨界・達拉斯啟航」與「未來醫學・波士頓連線",
+    "【公關中心】興大花卉育種再創佳績　入選年度十大推薦花卉新品種 麗格秋海棠「維尼熊"
+   ]
+  },
+  {
+   "site": "彰化縣家庭教育中心",
+   "region": "彰化",
+   "url": "https://chc.familyedu.moe.gov.tw/rss.ashx?uid=3335&pid=3334",
+   "items": 100,
+   "events": 11,
+   "latest": "2026-11-25",
+   "sample": [
+    "本縣「平權共融 伴你同行-115年度彰化縣國際身心障礙者日園遊會暨特殊教育表揚大",
+    "轉知：彰化縣田中鎮公所辦理「2026焢八焢焢-堡圳焢窯暨健行逍遙遊」活動交通管制",
+    "彰化縣家庭教育中心電臺宣導活動「數位時代的親子關係」"
+   ]
+  },
+  {
+   "site": "彰化縣家庭教育中心",
+   "region": "彰化",
+   "url": "https://chc.familyedu.moe.gov.tw/Rss.ashx?uid=1058&pid=1057",
+   "items": 7,
+   "events": 0,
+   "latest": "2020-12-09",
+   "sample": [
+    "下次認證會議時間為110年1月21日（四），收件截止日為110年1月07日（四）",
+    "下次認證會議時間為109年11月20日（五），收件截止日為109年11月06日（",
+    "下次認證會議時間為109/9/17（四），收件截止日為109/9/7（一）（以郵"
+   ]
+  },
+  {
+   "site": "彰化縣家庭教育中心",
+   "region": "彰化",
+   "url": "https://chc.familyedu.moe.gov.tw/Rss.ashx?uid=1059&pid=1057",
+   "items": 58,
+   "events": 1,
+   "latest": "2026-11-23",
+   "sample": [
+    "第124次認證會議時間",
+    "【課程訊息轉知】輔仁大學辦理家庭教育專業課程學士學分專班（週六輔大班）",
+    "第123次認證會議時間"
+   ]
+  },
+  {
+   "site": "彰化縣觀光旅遊網",
+   "region": "彰化",
+   "url": "https://tourism.chcg.gov.tw/rss.ashx?id=11",
+   "items": 29,
+   "events": 10,
+   "latest": "2026-11-24",
+   "sample": [
+    "✷ 【2026 潮派鹿港｜交通管制資訊 】 ✷",
+    "🌞 9/1 開始報名，一起成為卦山無限旅行社的一員吧!!",
+    "📣 《2026彰化蔬食節嘉年華》10/3（六）「澎派」登場！"
+   ]
+  },
+  {
+   "site": "彰化縣觀光旅遊網",
+   "region": "彰化",
+   "url": "https://tourism.chcg.gov.tw/rss.ashx?id=12",
+   "items": 14,
+   "events": 4,
+   "latest": "2026-11-27",
+   "sample": [
+    "宜蘭縣政府公告「安農溪泛舟等水域遊憩活動限制及活動注意事項」、廢止「本縣轄內水域",
+    "10月3日溪州公園雲端健步走活動，邀您一起健走野餐趣！",
+    "公告115年中秋節及教師節連續假期期期間·於溪湖鎮148縣道 員鹿路一段(東行往"
+   ]
+  },
+  {
+   "site": "彰化縣觀光旅遊網",
+   "region": "彰化",
+   "url": "https://tourism.chcg.gov.tw/rss.ashx?id=27",
+   "items": 338,
+   "events": 20,
+   "latest": "2026-11-17",
+   "sample": [
+    "扇形車庫",
+    "鹿港老街",
+    "彰化溪州公園"
+   ]
+  },
+  {
+   "site": "彰化縣觀光旅遊網",
+   "region": "彰化",
+   "url": "https://tourism.chcg.gov.tw/rss.ashx?id=28",
+   "items": 313,
+   "events": 1,
+   "latest": "2026-10-16",
+   "sample": [
+    "怕胖鴨木瓜牛奶專賣所",
+    "老担阿璋肉圓",
+    "菁芳園 落羽松花園景觀餐廳"
+   ]
+  },
+  {
+   "site": "彰化縣觀光旅遊網",
+   "region": "彰化",
+   "url": "https://tourism.chcg.gov.tw/rss.ashx?id=29",
+   "items": 136,
+   "events": 1,
+   "latest": "2026-07-29",
+   "sample": [
+    "富晴汽車旅館(彰化縣旅館005號)",
+    "歐遊國際連鎖精品旅館彰化館(彰化縣旅館048號)",
+    "七星汽車旅館(彰化縣旅館037號)"
+   ]
+  },
+  {
+   "site": "埔鹽鄉公所",
+   "region": "彰化",
+   "url": "https://www.puyan.gov.tw/NewsRss.aspx?Parser=9,3,23",
+   "items": 65,
+   "events": 6,
+   "latest": "2026-11-24",
+   "sample": [
+    "國家發展委員會116年度補助「地方創生青年培力工作站」申請須知",
+    "海洋委員會海洋保育署辦理「海洋委員會海洋保育署促進個人、民間團體、原住民各族參與",
+    "轉知屏東縣牡丹鄉公所修正「屏東縣牡丹鄉補助鄉民生活扶助費自治條例」"
+   ]
+  },
+  {
+   "site": "埔鹽鄉公所",
+   "region": "彰化",
+   "url": "https://www.puyan.gov.tw/NewsRss.aspx?Parser=9,3,26",
+   "items": 9,
+   "events": 7,
+   "latest": "2026-11-25",
+   "sample": [
+    "【電影播放】埔鹽鄉立圖書館12月份「電影閱讀趣」活動",
+    "轉知中華大墩教育推廣協會寒假1月21日～2月3日舉辦2027第四十五屆大墩陽光冬",
+    "轉知二林鎮公所辦理「2027二林鎮創意花燈彩繪比賽及展覽」"
+   ]
+  },
+  {
+   "site": "彰化縣政府社會處",
+   "region": "彰化",
+   "url": "http://www.chcg.gov.tw/ch2/rssnews1.aspx",
+   "items": 10,
+   "events": 0,
+   "latest": null,
+   "sample": [
+    "公告開放申請「彰化漁港能源專用區域碼頭一般泊位及簡易泊位承租」",
+    "【污水下水道用戶接管-和美鎮第一期】",
+    "【污水下水道用戶接管-彰化市第二期】"
+   ]
+  },
+  {
+   "site": "彰化縣政府社會處",
+   "region": "彰化",
+   "url": "http://www.chcg.gov.tw/ch2/rssnews2.aspx",
+   "items": 10,
+   "events": 1,
+   "latest": null,
+   "sample": [
+    "2026「書香彰化－與大師有約~讀家盛會go!」專題講座第12場 單車上顧盼人生",
+    "垃圾燒完變建材！彰化底渣100%循環再造 減碳獲國家認證",
+    "115年地方公職人員選舉日 投下神聖一票"
+   ]
+  },
+  {
+   "site": "彰化縣政府社會處",
+   "region": "彰化",
+   "url": "http://www.chcg.gov.tw/ch2/rssnews2b.aspx",
+   "items": 10,
+   "events": 1,
+   "latest": null,
+   "sample": [
+    "2026「書香彰化－與大師有約~讀家盛會go!」專題講座第12場 單車上顧盼人生",
+    "垃圾燒完變建材！彰化底渣100%循環再造 減碳獲國家認證",
+    "115年地方公職人員選舉日 投下神聖一票"
+   ]
+  },
+  {
+   "site": "南投縣家庭教育中心",
+   "region": "南投",
+   "url": "https://ntc.familyedu.moe.gov.tw/rss.ashx?uid=3364&pid=3363",
+   "items": 100,
+   "events": 39,
+   "latest": "2026-11-23",
+   "sample": [
+    "轉知有關社團法人台灣自殺防治學會辦理「裂縫中的微光」台灣自殺防治20年特展，歡迎",
+    "數位樂齡、智匯日月潭！  「潭影·智匯」南投縣樂齡學習數位示範體驗場域盛大揭牌",
+    "轉知「AI世代的兒少網路安全與數位素養－座談會暨研習營」簡章－鼓勵民眾踴躍報名參"
+   ]
+  },
+  {
+   "site": "南投縣家庭教育中心",
+   "region": "南投",
+   "url": "https://ntc.familyedu.moe.gov.tw/rss.ashx?uid=3365&pid=3363",
+   "items": 94,
+   "events": 93,
+   "latest": "2026-11-02",
+   "sample": [
+    "115年11月活動表",
+    "115年10月活動表",
+    "115年9月活動表"
+   ]
+  },
+  {
+   "site": "南投縣家庭教育中心",
+   "region": "南投",
+   "url": "https://ntc.familyedu.moe.gov.tw/Rss.ashx?uid=1058&pid=1057",
+   "items": 7,
+   "events": 0,
+   "latest": "2020-12-09",
+   "sample": [
+    "下次認證會議時間為110年1月21日（四），收件截止日為110年1月07日（四）",
+    "下次認證會議時間為109年11月20日（五），收件截止日為109年11月06日（",
+    "下次認證會議時間為109/9/17（四），收件截止日為109/9/7（一）（以郵"
+   ]
+  },
+  {
+   "site": "南投縣家庭教育中心",
+   "region": "南投",
+   "url": "https://ntc.familyedu.moe.gov.tw/Rss.ashx?uid=1059&pid=1057",
+   "items": 58,
+   "events": 1,
+   "latest": "2026-11-23",
+   "sample": [
+    "第124次認證會議時間",
+    "【課程訊息轉知】輔仁大學辦理家庭教育專業課程學士學分專班（週六輔大班）",
+    "第123次認證會議時間"
+   ]
+  },
+  {
+   "site": "南投縣觀光旅遊網",
+   "region": "南投",
+   "url": "https://travel.nantou.gov.tw/feed/",
+   "items": 12,
+   "events": 4,
+   "latest": "2026-11-24",
+   "sample": [
+    "南投花卉嘉年華12/1登場！賞梅追櫻泡溫泉、連續三個月花海活動一次看",
+    "台灣1知名景點大升級！11/20啟用「免門票好逛、賞火車山景」交通便利，地點一次",
+    "南投縣府舉辦首場「南投旅宿暨特色旅遊推介會」"
+   ]
+  },
+  {
+   "site": "彰化縣政府社會處",
+   "region": "彰化",
+   "url": "http://www.chcg.gov.tw/ch2/rssnews3.aspx",
+   "items": 10,
+   "events": 0,
+   "latest": null,
+   "sample": [
+    "長者騎車身體不適 北斗警暖心護送返家",
+    "大村警積極調閱監視器民眾失而復得現金",
+    "熱心警巡邏發現轎車【顧路】協助排除故障"
+   ]
+  },
+  {
+   "site": "玉山國家公園",
+   "region": "南投",
+   "url": "https://www.ysnp.gov.tw/Rss?ModuleName=Announcement&TypeCode=C001000",
+   "items": 190,
+   "events": 33,
+   "latest": "2026-11-16",
+   "sample": [
+    "轉公告週知觀高護管所〈觀高山屋〉禁止使用",
+    "搭乘大眾運輸玩「塔塔加」！不是夢！",
+    "108年度教育訓練講座-我國國家公園原住民族狩獵議題之探討"
+   ]
+  },
+  {
+   "site": "玉山國家公園",
+   "region": "南投",
+   "url": "https://www.ysnp.gov.tw/Rss?ModuleName=Announcement&TypeCode=E001000",
+   "items": 33,
+   "events": 0,
+   "latest": "2026-09-09",
+   "sample": [
+    "YSNPH main events for November 2018",
+    "Main Events for the Yushan National Park",
+    "Main Events for the Yushan National Park"
+   ]
+  },
+  {
+   "site": "玉山國家公園",
+   "region": "南投",
+   "url": "https://www.ysnp.gov.tw/Rss?ModuleName=Announcement&TypeCode=J001000",
+   "items": 8,
+   "events": 0,
+   "latest": "2020-05-01",
+   "sample": [
+    "玉山国家公園管理処2018年11 月の主要イベント",
+    "玉山国家公園管理処2019年1 月の主要イベント",
+    "玉山国家公園管理処2019年6月の主要イベント"
+   ]
+  },
+  {
+   "site": "彰化縣政府社會處",
+   "region": "彰化",
+   "url": "http://www.chcg.gov.tw/ch2/rssnews4.aspx",
+   "items": 2,
+   "events": 2,
+   "latest": null,
+   "sample": [
+    "2027彰化月影燈季",
+    "2026彰化歲末演唱會"
+   ]
+  },
+  {
+   "site": "南投縣立圖書館",
+   "region": "南投",
+   "url": "https://www.nthcc.gov.tw/rss/1",
+   "items": 581,
+   "events": 118,
+   "latest": "2026-11-26",
+   "sample": [
+    "筆墨迎春展才華！南投縣學生書法比賽12月5日登場",
+    "南投縣民揪伴講台語！加入台語學習家庭、社群領限定好禮",
+    "函轉衛生福利部社會及家庭署115年11月出版品「身心障礙者權利公約第3次國家報告"
+   ]
+  },
+  {
+   "site": "竹山鎮公所",
+   "region": "南投",
+   "url": "https://www.zhushan.gov.tw/1475/Home/RSSFeed",
+   "items": 44,
+   "events": 8,
+   "latest": null,
+   "sample": [
+    "115年度報廢財產車輛及廢棄金屬壹批第2次標售案",
+    "公告本所116年度社區、社團補助金額",
+    "公告本所116年度老人會補助金額"
+   ]
+  },
+  {
+   "site": "南投縣立圖書館",
+   "region": "南投",
+   "url": "https://www.nthcc.gov.tw/rss/2",
+   "items": 10,
+   "events": 3,
+   "latest": "2026-12-18",
+   "sample": [
+    "繁花盛開-羅立君油畫個展",
+    "《雲煙之境》陳麗真水墨創作展",
+    "2026形．色話語-李又亘西畫創作展"
+   ]
+  },
+  {
+   "site": "集集鎮公所",
+   "region": "南投",
+   "url": "https://www.jiji.gov.tw/1472/Home/RSSFeed",
+   "items": 99,
+   "events": 17,
+   "latest": null,
+   "sample": [
+    "南投縣第23屆(南投市第13屆、水里鄉第22屆)鄉(鎮、市)民代表選舉候選人名單",
+    "南投縣第23屆村（里）長選舉候選人名單、競選活動之起、止日期及每日競選活動之起、",
+    "南投縣115年地方公職人員選舉選舉人人數及全國性公民投票第22案投票權人人數公告"
+   ]
+  }
+ ],
+ "scanned": [
+  "https://www.tycg.gov.tw",
+  "https://culture.tycg.gov.tw",
+  "https://www.oge.tycg.gov.tw",
+  "https://www.guishan.tycg.gov.tw",
+  "https://recreation.forest.gov.tw",
+  "https://www.tyc.edu.tw",
+  "https://wem.tycg.gov.tw",
+  "https://tynewimmigrants.tycg.gov.tw",
+  "https://www.typd.gov.tw",
+  "https://www.tyfd.gov.tw",
+  "https://wem.fonticket.com",
+  "https://ntyac.cyc.org.tw",
+  "https://art.ncu.edu.tw",
+  "https://www.yzu.edu.tw",
+  "https://www.taoyuancf.org.tw",
+  "https://www.cgu.edu.tw",
+  "https://www.knu.edu.tw",
+  "https://www.ntsu.edu.tw",
+  "https://www.vnu.edu.tw",
+  "https://www.lhu.edu.tw",
+  "https://tmofa.tycg.gov.tw/ch",
+  "https://www.metrowalk.com.tw",
+  "https://www.uch.edu.tw",
+  "https://www.skm.com.tw",
+  "https://www.feds.com.tw",
+  "https://www.taoyuan-airport.com",
+  "https://www.cycu.edu.tw",
+  "https://www.leofoo.com.tw",
+  "https://www.taiwanplace21.org.tw",
+  "https://www.mcu.edu.tw",
+  "https://www.ikea.com.tw",
+  "https://www.daxitea.com",
+  "https://tyagri.tycg.gov.tw",
+  "https://www.tydares.gov.tw",
+  "https://tpbl.basketball",
+  "https://www.gov.taipei",
+  "https://running.biji.co",
+  "https://www.doe.gov.taipei",
+  "https://www.rakutenmonkeys.com",
+  "https://family.gov.taipei",
+  "https://bao-ming.com",
+  "https://newtaipei.travel",
+  "https://www.youth.ntpc.gov.tw",
+  "https://www.sw.ntpc.gov.tw",
+  "https://www.hakka.ntpc.gov.tw",
+  "https://www.ntpc.edu.tw",
+  "https://www.banqiao.ntpc.gov.tw",
+  "https://www.sanchong.ntpc.gov.tw",
+  "https://www.agriculture.ntpc.gov.tw",
+  "https://www.ipb.ntpc.gov.tw",
+  "https://www.xindian.ntpc.gov.tw",
+  "https://www.xinzhuang.ntpc.gov.tw",
+  "https://www.tamsui.ntpc.gov.tw",
+  "https://www.zhonghe.ntpc.gov.tw",
+  "https://www.yonghe.ntpc.gov.tw",
+  "https://youth.gov.taipei",
+  "https://www.xizhi.ntpc.gov.tw",
+  "https://www.tucheng.ntpc.gov.tw",
+  "https://www.luzhou.ntpc.gov.tw",
+  "https://www.sanxia.ntpc.gov.tw",
+  "https://www.shulin.ntpc.gov.tw",
+  "https://www.ruifang.ntpc.gov.tw",
+  "https://www.tpac-taipei.org",
+  "https://www.linkou.ntpc.gov.tw",
+  "https://www.cksmh.gov.tw",
+  "https://www.npm.gov.tw",
+  "https://www.yingge.ntpc.gov.tw",
+  "https://npac-ntch.org",
+  "https://hotspringmuseum.taipei",
+  "https://kishuan.org.tw",
+  "https://www.linyutang.org.tw",
+  "https://www.spot.org.tw",
+  "https://museum.post.gov.tw",
+  "https://www.kingcarart.org.tw",
+  "https://www.ntnu.edu.tw",
+  "https://www.sinica.edu.tw",
+  "https://www.tfai.org.tw",
+  "https://www.ntsec.edu.tw",
+  "https://www.tnua.edu.tw",
+  "https://www.cloudgate.org.tw",
+  "https://www.ntua.edu.tw",
+  "https://www.tku.edu.tw",
+  "https://www.artistvillage.org",
+  "https://www.fju.edu.tw",
+  "https://www.ticc.com.tw",
+  "https://www.gondola.taipei",
+  "https://www.juming.org.tw",
+  "https://www.ymsnp.gov.tw",
+  "https://www.northguan-nsa.gov.tw",
+  "https://www.ylgeopark.org.tw",
+  "https://www.ceramics.ntpc.gov.tw",
+  "https://www.taipei-101.com.tw",
+  "https://www.breezecenter.com",
+  "https://www.necoast-nsa.gov.tw",
+  "https://www.uni-ustyle.com.tw",
+  "https://www.limeishu.org",
+  "https://mitsui-shopping-park.com.tw/lalaport/nangang",
+  "https://mitsui-shopping-park.com.tw/mop/linkou",
+  "https://www.kuos.com",
+  "https://www.honhui.com.tw",
+  "https://meet.eslite.com",
+  "https://www.qsquare.com.tw",
+  "https://www.taipeidome.com.tw",
+  "https://www.att4fun.com.tw",
+  "https://www.fubonguardians.com",
+  "https://www.arena.taipei",
+  "https://www.legacy.com.tw",
+  "https://www.twglobalmall.com",
+  "https://www.riverside.com.tw",
+  "https://www.miramar.com.tw",
+  "https://www.taipeicitymarathon.com",
+  "https://www.instagram.com/sub.taipei",
+  "https://www.syntrend.com.tw",
+  "https://www.pipelivemusic.com",
+  "https://www.sogo.com.tw",
+  "https://www.tapo.gov.taipei",
+  "https://witchhouse.org",
+  "https://www.gardencity.com.tw",
+  "https://www.glt.org.tw",
+  "https://pon-ding.com",
+  "https://www.zepp.co.jp/hall/newtaipei",
+  "https://www.taipeipuppet.com",
+  "https://www.eslitecorp.com",
+  "https://www.mocataipei.org.tw",
+  "https://ncpi.ntmofa.gov.tw",
+  "https://kdmofa.tnua.edu.tw",
+  "https://www.michaelkugallery.com",
+  "https://www.huashan1914.com",
+  "https://www.bopiliao.taipei",
+  "https://sports.gov.taipei",
+  "https://www.eslitegallery.com",
+  "https://www.shuangxi.ntpc.gov.tw",
+  "https://www.projectfulfill.com",
+  "https://www.gongliao.ntpc.gov.tw",
+  "https://www.wanli.ntpc.gov.tw",
+  "https://www.shimen.ntpc.gov.tw",
+  "https://www.pingxi.ntpc.gov.tw",
+  "https://www.shiding.ntpc.gov.tw",
+  "https://www.shenkeng.ntpc.gov.tw",
+  "https://www.bali.ntpc.gov.tw",
+  "https://www.sanzhi.ntpc.gov.tw",
+  "https://www.jinshan.ntpc.gov.tw",
+  "https://www.wulai.ntpc.gov.tw",
+  "https://www.wugu.ntpc.gov.tw",
+  "https://www.atayal.ntpc.gov.tw",
+  "https://www.taishan.ntpc.gov.tw",
+  "https://www.pinglin.ntpc.gov.tw",
+  "https://www.oceanworld.com.tw",
+  "https://www.ddm.org.tw",
+  "https://kl.familyedu.moe.gov.tw",
+  "https://travel.klcg.gov.tw",
+  "https://www.nmmst.gov.tw",
+  "https://klctb.klcg.gov.tw/News3.aspx",
+  "https://www.ymmfoundation.org",
+  "https://klctb.klcg.gov.tw",
+  "https://klctb.klcg.gov.tw/Default.aspx",
+  "https://www.ntou.edu.tw",
+  "https://www.cufa.edu.tw",
+  "https://kl.twport.com.tw",
+  "https://www.hpipark.org",
+  "https://www.stadium.klcg.gov.tw",
+  "https://www.kl.edu.tw",
+  "https://www.klcg.gov.tw",
+  "https://www.opentix.life",
+  "https://tourism.hccg.gov.tw",
+  "https://zoo.hccg.gov.tw",
+  "https://www.klcg.gov.tw/tw/klcg1/3169.html",
+  "https://www.klepb.klcg.gov.tw",
+  "https://www.klaphio.klcg.gov.tw",
+  "https://library.hccg.gov.tw",
+  "https://www.hcepb.gov.tw",
+  "https://hcc.familyedu.moe.gov.tw",
+  "https://event.hchcc.gov.tw",
+  "https://travel.hsinchu.gov.tw",
+  "https://www.hsinchu.gov.tw",
+  "https://www.klfd.klcg.gov.tw",
+  "https://www.hukou.gov.tw",
+  "https://www.beipu.gov.tw",
+  "https://culture.hccg.gov.tw",
+  "https://www.hchcc.gov.tw",
+  "https://arts.nthu.edu.tw",
+  "https://www.sipa.gov.tw",
+  "https://www.klcg.gov.tw/tw/industry",
+  "https://www.hccg.gov.tw",
+  "https://arts.nycu.edu.tw",
+  "https://www.spnp.gov.tw",
+  "https://www.trimt-nsa.gov.tw",
+  "https://www.green-world.com.tw",
+  "https://www.bigcity.com.tw",
+  "https://www.itri.org.tw",
+  "https://travel.hsinchu.gov.tw/Event/2026starrynightfestival",
+  "https://wufeng.hsinchu.gov.tw",
+  "https://baoshan.hsinchu.gov.tw",
+  "http://www.hccst.gov.tw/home.php",
+  "https://emei.hsinchu.gov.tw",
+  "https://xinpu.hsinchu.gov.tw",
+  "https://www.hchfe.gov.tw",
+  "https://hengshan.hsinchu.gov.tw",
+  "https://www.zhubei.gov.tw",
+  "https://zhudong.hsinchu.gov.tw",
+  "https://qionglin.hsinchu.gov.tw",
+  "https://guanxi.hsinchu.gov.tw",
+  "https://www.klcg.gov.tw/tw/social",
+  "https://www.e-land.gov.tw",
+  "https://www.ilccb.gov.tw",
+  "https://www.ilc.edu.tw",
+  "https://ilc.familyedu.moe.gov.tw",
+  "https://www.ncfta.gov.tw",
+  "https://www.niu.edu.tw",
+  "https://www.yicfff.tw",
+  "https://www.lotong.gov.tw",
+  "https://www.kavalanwhisky.com",
+  "https://www.suao.gov.tw",
+  "https://www.jw.gov.tw",
+  "https://www.fgu.edu.tw",
+  "https://www.yuanshan.gov.tw",
+  "https://www.lym.gov.tw",
+  "https://www.sanshing.gov.tw",
+  "https://www.miaoli.gov.tw",
+  "https://thcdc.hakka.gov.tw",
+  "https://mlc.familyedu.moe.gov.tw",
+  "https://www.mlc.gov.tw",
+  "https://wood.mlc.gov.tw",
+  "https://www.dongshan.gov.tw",
+  "https://www.nuu.edu.tw",
+  "https://miaolitravel.net",
+  "https://www.westlake.com.tw",
+  "https://www.sanyi.gov.tw",
+  "https://www.shangshun.com.tw",
+  "https://www.flyingcow.com.tw",
+  "https://www.sanwan.gov.tw",
+  "https://www.kungkuan.gov.tw",
+  "https://www.juolan.gov.tw",
+  "https://www.nanchuang.gov.tw",
+  "https://www.dahu.gov.tw",
+  "https://www.houlong.gov.tw",
+  "https://www.taian.gov.tw",
+  "https://www.stan.gov.tw",
+  "https://www.chunan.gov.tw",
+  "https://www.yuanli.gov.tw",
+  "https://www.mlcg.gov.tw",
+  "https://www.xihu.gov.tw",
+  "https://www.tungshiau.gov.tw",
+  "https://www.tch.gov.tw",
+  "https://www.toufen.gov.tw",
+  "https://www.tongluo.gov.tw",
+  "https://www.touwu.gov.tw",
+  "https://www.news.taichung.gov.tw",
+  "https://www.tc.edu.tw",
+  "https://www.epb.taichung.gov.tw",
+  "https://www.library.taichung.gov.tw",
+  "https://www.society.taichung.gov.tw",
+  "https://www.tchac.taichung.gov.tw",
+  "https://www.npac-ntt.org",
+  "https://www.ntso.gov.tw",
+  "https://www.wtctxg.org.tw",
+  "https://www.economic.taichung.gov.tw",
+  "https://www.thu.edu.tw",
+  "https://www.culture.taichung.gov.tw",
+  "https://www.fcu.edu.tw",
+  "https://taichung.travel",
+  "https://www.nchu.edu.tw",
+  "https://mitsui-shopping-park.com.tw/mop/taichung",
+  "https://www.east.taichung.gov.tw",
+  "https://www.central.taichung.gov.tw",
+  "https://www.dajiamazu.org.tw",
+  "https://www.south.taichung.gov.tw",
+  "https://www.xitun.taichung.gov.tw",
+  "https://www.nantun.taichung.gov.tw",
+  "https://www.north.taichung.gov.tw",
+  "https://www.taiping.taichung.gov.tw",
+  "https://www.beitun.taichung.gov.tw",
+  "https://www.dali.taichung.gov.tw",
+  "https://www.houli.taichung.gov.tw",
+  "https://www.dongshi.taichung.gov.tw",
+  "https://www.labor.taichung.gov.tw",
+  "https://www.shigang.taichung.gov.tw",
+  "https://www.heping.taichung.gov.tw",
+  "https://www.xinshe.taichung.gov.tw",
+  "https://www.tanzi.taichung.gov.tw",
+  "https://www.wuri.taichung.gov.tw",
+  "https://www.daya.taichung.gov.tw",
+  "https://www.hakka.taichung.gov.tw",
+  "https://www.bocach.gov.tw",
+  "https://www.shengang.taichung.gov.tw",
+  "https://www.chcg.gov.tw",
+  "https://www.dadu.taichung.gov.tw",
+  "https://www.chc.edu.tw",
+  "https://www.ncue.edu.tw",
+  "https://chc.familyedu.moe.gov.tw",
+  "https://www.shalu.taichung.gov.tw",
+  "https://www.longjing.taichung.gov.tw",
+  "https://www.qingshui.taichung.gov.tw",
+  "https://www.dajia.taichung.gov.tw",
+  "https://tourism.chcg.gov.tw",
+  "https://www.chcg.gov.tw/TSO/hemei",
+  "https://www.puyan.gov.tw",
+  "https://www.chcg.gov.tw/TSO/beidou",
+  "https://www.chcg.gov.tw/TSO/ershui",
+  "https://www.chcg.gov.tw/TSO/shengang",
+  "https://www.changhua.gov.tw",
+  "https://www.chcg.gov.tw/TSO/erlin",
+  "https://www.chcg.gov.tw/TSO/puxin",
+  "https://www.chcg.gov.tw/TSO/yuanlin",
+  "https://www.chcg.gov.tw/TSO/pitou",
+  "https://www.chcg.gov.tw/TSO/dacheng",
+  "https://www.chcg.gov.tw/TSO/dacun",
+  "https://www.chcg.gov.tw/TSO/yungchin",
+  "https://www.chcg.gov.tw/TSO/xiushui",
+  "https://www.chcg.gov.tw/TSO/chutang",
+  "https://www.chcg.gov.tw/TSO/hsichou",
+  "https://www.chcg.gov.tw/TSO/xianxi",
+  "https://www.chcg.gov.tw/TSO/fenyuan",
+  "https://www.chcg.gov.tw/TSO/huatan",
+  "https://www.chcg.gov.tw/TSO/fangyuan",
+  "https://www.nantou.gov.tw",
+  "https://travel.nantou.gov.tw",
+  "https://www.lukang.gov.tw",
+  "https://www.chcg.gov.tw/TSO/xihu",
+  "https://ntc.familyedu.moe.gov.tw",
+  "https://www.chcg.gov.tw/TSO/tianzhong",
+  "https://www.ntcri.gov.tw",
+  "https://www.th.gov.tw",
+  "https://www.ncnu.edu.tw",
+  "https://www.nthcc.gov.tw",
+  "https://www.ttl.com.tw",
+  "https://www.nine.com.tw",
+  "https://www.sunmoonlake.gov.tw",
+  "https://www.exfo.ntu.edu.tw",
+  "https://www.mingshan.com.tw",
+  "https://www.ysnp.gov.tw",
+  "https://www.zhushan.gov.tw",
+  "https://www.cingjing.gov.tw",
+  "https://www.yunlin.gov.tw",
+  "https://www.jiji.gov.tw",
+  "https://www.lugu.gov.tw",
+  "https://ylc.familyedu.moe.gov.tw",
+  "https://www.renai.gov.tw",
+  "https://www.yuntech.edu.tw",
+  "https://www.tsaotun.gov.tw",
+  "https://www.matsu.org.tw",
+  "https://tour.yunlin.gov.tw",
+  "https://www.janfusun.com.tw",
+  "https://www.nfu.edu.tw",
+  "https://www.chcg.gov.tw/TSO/tianwei",
+  "https://www.chcg.gov.tw/TSO/shetou",
+  "https://www.chcg.gov.tw/TSO/fuxing"
+ ]
+}

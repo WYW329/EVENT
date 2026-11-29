@@ -13,22 +13,31 @@ const fromStamp = (s) => {
   return `${t.getUTCFullYear()}-${p(t.getUTCMonth() + 1)}-${p(t.getUTCDate())}T${p(t.getUTCHours())}:${p(t.getUTCMinutes())}:00+08:00`;
 };
 
-// ---------- 臺中市政府全球資訊網活動訊息（data.gov.tw 84940） ----------
-const TC_GOV = 'https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=a013118c-4b64-4a82-9d3e-3e804e16d8b9';
+// ---------- 臺中市政府活動行事曆（市府網站的 JSON 匯出，含各局處、區公所的活動；比 data.gov.tw 的版本多） ----------
+const ymdSlash = (ms) => new Date(ms + 8 * 3600000).toISOString().slice(0, 10).replace(/-/g, '/');
+const tcGovUrl = () => `https://www.taichung.gov.tw/umbraco/Export/ExportDataApi/GetData?contentId=12026&startDate=${ymdSlash(Date.now())}&endDate=${ymdSlash(Date.now() + 180 * 86400000)}&rows=500&dateAlias=activitycloseOnly`;
 
 export const taichungGov = {
   id: 'tcgov',
   name: '臺中市政府',
   city: '臺中市',
   async fetch() {
-    const list = await fetchJson(TC_GOV);
-    if (!Array.isArray(list)) throw new Error('資料格式不對');
+    const data = await fetchJson(tcGovUrl());
+    if (!Array.isArray(data?.Children)) throw new Error('資料格式不對');
+    // 每筆活動的欄位在 Properties 裡（alias → value），轉成和開放資料一樣的欄位名
+    const NAME = { title: 'title_活動名稱', activitystart: 'activitystart_活動起日', activityclose: 'activityclose_活動迄日', content: 'content_內容', area: 'area_行政區', relatedLink: 'relatedLink_相關連結', mainImage: 'mainImage_文章主圖', mainunit: 'mainunit_主辦單位' };
+    const list = data.Children.map((c) => {
+      const r = { 'Id_編號': c.Id, url: c.Url?.replace(/^http:/, 'https:') };
+      for (const p of c.Properties ?? []) if (NAME[p.alias]) r[NAME[p.alias]] = p.value;
+      return r;
+    });
     const today = todayTaipei();
     const out = [];
     for (const r of list) {
       const title = cleanText(r['title_活動名稱'], 120);
-      const start = fromStamp(r['activitystart_活動起日']);
-      let end = fromStamp(r['activityclose_活動迄日']);
+      // 時間欄位有的是 UTC、有的是本地時間，不一致，所以只用日期
+      const start = fromStamp(r['activitystart_活動起日'])?.slice(0, 10) && String(r['activitystart_活動起日']).replace(/^(\d{4})(\d{2})(\d{2}).*/, '$1-$2-$3');
+      let end = r['activityclose_活動迄日'] ? String(r['activityclose_活動迄日']).replace(/^(\d{4})(\d{2})(\d{2}).*/, '$1-$2-$3') : null;
       if (!title || !start || SKIP_RE.test(title) || /徵才|篩檢|租稅|宣導/.test(title)) continue;
       if (end && end < start) end = start.slice(0, 10);
       if ((end ?? start).slice(0, 10) < today) continue;
@@ -41,7 +50,7 @@ export const taichungGov = {
         end,
         city: '臺中市',
         district: findDistrict({ city: '臺中市' }, area, title, text.slice(0, 500)),
-        url: r['relatedLink_相關連結'] || `https://www.taichung.gov.tw/8868/8872/12026/${r['Id_編號']}/post`,
+        url: r.url || r['relatedLink_相關連結'] || `https://www.taichung.gov.tw/${r['Id_編號']}/post`,
         image: r['mainImage_文章主圖'] || null,
         summary: text,
         extra: { organizer: cleanText(r['mainunit_主辦單位'], 40) || '臺中市政府' },

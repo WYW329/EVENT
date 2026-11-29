@@ -41,9 +41,12 @@ const MID = [
 ];
 const FILE_OF = { 宜蘭: 'yilan', 苗栗: 'miaoli', 台中: 'taichung', 彰化: 'changhua', 南投: 'nantou', 雲林: 'yunlin' };
 
+// 自動找到 RSS 的網站（scraper/site-feeds.json）也算自動收錄
+const FEED_SITES = new Set(JSON.parse(await readFile('scraper/site-feeds.json', 'utf8').catch(() => '[]')).map((f) => `${f.region}|${f.site}`));
+
 const readTsv = async (file, region = '台北', auto = TAIPEI_AUTO) => (await readFile(file, 'utf8')).split(/\r?\n/).filter((l) => l.trim() && !l.startsWith('#')).map((l) => {
   const [category, name, url, match] = l.split('\t');
-  return { category, name, url, region, ...(match ? { match } : {}), ...(auto.has(name) ? { auto: true } : {}) };
+  return { category, name, url, region, ...(match ? { match } : {}), ...(auto.has(name) || FEED_SITES.has(`${region}|${name}`) ? { auto: true } : {}) };
 });
 const taipeiRows = [];
 for (const r of [...(await readTsv('tools/sites-taipei.tsv')), ...(await readTsv('tools/sites-taipei-more.tsv')), ...(await readTsv('tools/sites-ntpc-coast.tsv'))]) {
@@ -64,7 +67,8 @@ const taipeiNames = new Set(taipeiRows.map((s) => s.name));
 const base = cur.sites
   .filter((s) => !['台北', '基隆', '新竹', ...MID.map(([r]) => r)].includes(s.region))
   .filter((s) => !taipeiUrls.has(s.url) && !taipeiNames.has(s.name))
-  .map(({ via, ...s }) => ({ ...s, region: NATIONAL.has(s.category) ? '全台' : '桃園' }));
+  .map(({ via, ...s }) => ({ ...s, region: NATIONAL.has(s.category) ? '全台' : '桃園' }))
+  .map((s) => (FEED_SITES.has(`${s.region}|${s.name}`) ? { ...s, auto: true } : s));
 
 const sites = [...base.filter((s) => s.region === '桃園'), ...taipeiRows, ...keelungRows, ...hsinchuRows, ...midRows, ...base.filter((s) => s.region === '全台')];
 

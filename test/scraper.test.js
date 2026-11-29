@@ -186,3 +186,13 @@ test('平台的英文縣市名', async () => {
   assert.equal(cityFromEn('New Taipei City'), '新北市');
   assert.equal(cityFromEn('Kaohsiung City'), null);
 });
+
+test('標題寫了去年的民國年就是舊活動', async () => {
+  const { isStale } = await import('../scraper/sources/tycgnews.js');
+  const roc = new Date(Date.now() + 8 * 3600000).getUTCFullYear() - 1911;
+  assert.equal(isStale(`${roc - 1}年度市定古蹟踏查小旅行`), true);
+  assert.equal(isStale(`${roc}年度客家文化主題公園遊園活動`), false);
+  assert.equal(isStale(`${roc + 1}年春節活動`), false);
+  assert.equal(isStale('(已結束報名)古蹟踏查'), true);
+  assert.equal(isStale('2026臺中購物節'), false);
+});

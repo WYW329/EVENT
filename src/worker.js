@@ -176,11 +176,11 @@ async function sendReminders(env, now = Date.now()) {
 }
 
 /**
- * GitHub 的免費排程在新 repo 常常延後好幾小時，所以改由這裡每 30 分鐘叫 GitHub 執行抓取。
+ * GitHub 的免費排程在新 repo 常常延後好幾小時，所以改由這裡每小時（第 3 分）叫 GitHub 執行抓取。
  * 需要 secret GH_TOKEN（只有 EVENT repo 的 Actions 讀寫權限）。
  */
 async function triggerScrape(env, now = new Date()) {
-  if (!env.GH_TOKEN || now.getUTCMinutes() % 30 !== 3) return null;
+  if (!env.GH_TOKEN || now.getUTCMinutes() !== 3) return null;
   const res = await fetch(`https://api.github.com/repos/${env.GH_REPO || 'WYW329/EVENT'}/actions/workflows/scrape.yml/dispatches`, {
     method: 'POST',
     headers: { Authorization: `Bearer ${env.GH_TOKEN}`, Accept: 'application/vnd.github+json', 'User-Agent': 'event-radar', 'Content-Type': 'application/json' },
