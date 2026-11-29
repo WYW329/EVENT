@@ -46,6 +46,8 @@ const FEED_SITES = new Set([
   ...JSON.parse(await readFile('scraper/site-feeds.json', 'utf8').catch(() => '[]')),
   // 沒有 RSS、但讀得到消息列表的網站（scraper/page-lists.json）
   ...JSON.parse(await readFile('scraper/page-lists.json', 'utf8').catch(() => '[]')),
+  // 台中市府系統的活動行事曆（scraper/umbraco-lists.json）
+  ...JSON.parse(await readFile('scraper/umbraco-lists.json', 'utf8').catch(() => '[]')).filter((f) => !/徵才/.test(f.node)).map((f) => ({ ...f, region: '台中' })),
 ].map((f) => `${f.region}|${f.site}`));
 
 const readTsv = async (file, region = '台北', auto = TAIPEI_AUTO) => (await readFile(file, 'utf8')).split(/\r?\n/).filter((l) => l.trim() && !l.startsWith('#')).map((l) => {
@@ -88,6 +90,15 @@ for (const s of sites) {
   const count = new Map();
   for (const h of hits) count.set(h.src, (count.get(h.src) ?? 0) + 1);
   s.via = [...count].sort((a, b) => b[1] - a[1]).slice(0, 2).map(([src]) => src);
+}
+// 景點、節慶這類條目常連到縣市觀光網、縣府網站：那個網站已經自動抓的話，也算間接收錄（經由那個網站）
+const hostOf = (u) => { try { return new URL(u).host.replace(/^www\./, ''); } catch { return null; } };
+const autoHost = new Map();
+for (const s of sites) if (s.auto && hostOf(s.url) && !autoHost.has(`${s.region}|${hostOf(s.url)}`)) autoHost.set(`${s.region}|${hostOf(s.url)}`, s.name);
+for (const s of sites) {
+  if (s.auto || s.via || s.region === '全台') continue;
+  const by = autoHost.get(`${s.region}|${hostOf(s.url)}`);
+  if (by && by !== s.name) s.via = [by];
 }
 for (const s of sites) delete s.match;
 

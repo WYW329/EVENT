@@ -1624,7 +1624,8 @@
    "url": "https://www.artistvillage.org/",
    "region": "台北",
    "via": [
-    "各單位網站"
+    "各單位網站",
+    "WeKenGo 週末去哪玩"
    ]
   },
   {
@@ -1778,25 +1779,37 @@
    "category": "東北角",
    "name": "金瓜石・水湳洞",
    "url": "https://newtaipei.travel/",
-   "region": "台北"
+   "region": "台北",
+   "via": [
+    "新北市觀光旅遊網（活動行事曆）"
+   ]
   },
   {
    "category": "東北角",
    "name": "猴硐貓村",
    "url": "https://newtaipei.travel/",
-   "region": "台北"
+   "region": "台北",
+   "via": [
+    "新北市觀光旅遊網（活動行事曆）"
+   ]
   },
   {
    "category": "東北角",
    "name": "平溪天燈節",
    "url": "https://newtaipei.travel/",
-   "region": "台北"
+   "region": "台北",
+   "via": [
+    "新北市觀光旅遊網（活動行事曆）"
+   ]
   },
   {
    "category": "東北角",
    "name": "十分老街・菁桐",
    "url": "https://newtaipei.travel/",
-   "region": "台北"
+   "region": "台北",
+   "via": [
+    "新北市觀光旅遊網（活動行事曆）"
+   ]
   },
   {
    "category": "東北角",
@@ -1821,37 +1834,55 @@
    "category": "東北角",
    "name": "貢寮國際海洋音樂祭",
    "url": "https://www.necoast-nsa.gov.tw/",
-   "region": "台北"
+   "region": "台北",
+   "via": [
+    "東北角暨宜蘭海岸國家風景區"
+   ]
   },
   {
    "category": "東北角",
    "name": "鼻頭角・龍洞",
    "url": "https://www.necoast-nsa.gov.tw/",
-   "region": "台北"
+   "region": "台北",
+   "via": [
+    "東北角暨宜蘭海岸國家風景區"
+   ]
   },
   {
    "category": "東北角",
    "name": "貢寮水梯田（和禾）",
    "url": "https://newtaipei.travel/",
-   "region": "台北"
+   "region": "台北",
+   "via": [
+    "新北市觀光旅遊網（活動行事曆）"
+   ]
   },
   {
    "category": "東北角",
    "name": "三貂角燈塔",
    "url": "https://www.necoast-nsa.gov.tw/",
-   "region": "台北"
+   "region": "台北",
+   "via": [
+    "東北角暨宜蘭海岸國家風景區"
+   ]
   },
   {
    "category": "東北角",
    "name": "雙溪 牡丹老街",
    "url": "https://newtaipei.travel/",
-   "region": "台北"
+   "region": "台北",
+   "via": [
+    "新北市觀光旅遊網（活動行事曆）"
+   ]
   },
   {
    "category": "北海岸",
    "name": "金山老街・磺港蹦火仔",
    "url": "https://newtaipei.travel/",
-   "region": "台北"
+   "region": "台北",
+   "via": [
+    "新北市觀光旅遊網（活動行事曆）"
+   ]
   },
   {
    "category": "北海岸",
@@ -1907,13 +1938,19 @@
    "category": "山區",
    "name": "深坑老街",
    "url": "https://newtaipei.travel/",
-   "region": "台北"
+   "region": "台北",
+   "via": [
+    "新北市觀光旅遊網（活動行事曆）"
+   ]
   },
   {
    "category": "山區",
    "name": "石碇老街・千島湖",
    "url": "https://newtaipei.travel/",
-   "region": "台北"
+   "region": "台北",
+   "via": [
+    "新北市觀光旅遊網（活動行事曆）"
+   ]
   },
   {
    "category": "山區",
@@ -1928,7 +1965,10 @@
    "category": "山區",
    "name": "三峽老街・祖師廟",
    "url": "https://newtaipei.travel/",
-   "region": "台北"
+   "region": "台北",
+   "via": [
+    "新北市觀光旅遊網（活動行事曆）"
+   ]
   },
   {
    "category": "博物館",
@@ -2014,7 +2054,10 @@
    "category": "博物館",
    "name": "臺灣博物館南門園區",
    "url": "https://www.ntm.gov.tw/",
-   "region": "台北"
+   "region": "台北",
+   "via": [
+    "國立臺灣博物館"
+   ]
   },
   {
    "category": "博物館",
@@ -2059,7 +2102,7 @@
    "region": "台北",
    "via": [
     "各單位網站",
-    "華山1914文化創意產業園區"
+    "WeKenGo 週末去哪玩"
    ]
   },
   {
@@ -2254,7 +2297,10 @@
    "category": "公園休閒",
    "name": "華中露營場",
    "url": "https://www.travel.taipei/",
-   "region": "台北"
+   "region": "台北",
+   "via": [
+    "臺北旅遊網"
+   ]
   },
   {
    "category": "公園休閒",
@@ -2288,7 +2334,10 @@
    "category": "公園休閒",
    "name": "四四南村・信義區",
    "url": "https://www.travel.taipei/",
-   "region": "台北"
+   "region": "台北",
+   "via": [
+    "臺北旅遊網"
+   ]
   },
   {
    "category": "公園休閒",
@@ -2356,7 +2405,10 @@
    "category": "市府機關",
    "name": "基隆市政府兒童及少年事務處",
    "url": "https://www.klcg.gov.tw/tw/klcg1/3169.html",
-   "region": "基隆"
+   "region": "基隆",
+   "via": [
+    "基隆市政府（活動訊息）"
+   ]
   },
   {
    "category": "市府機關",
@@ -2516,13 +2568,19 @@
    "category": "觀光休閒",
    "name": "基隆廟口夜市",
    "url": "https://travel.klcg.gov.tw/",
-   "region": "基隆"
+   "region": "基隆",
+   "via": [
+    "基隆旅遊網"
+   ]
   },
   {
    "category": "觀光休閒",
    "name": "八斗子・望幽谷",
    "url": "https://travel.klcg.gov.tw/",
-   "region": "基隆"
+   "region": "基隆",
+   "via": [
+    "基隆旅遊網"
+   ]
   },
   {
    "category": "觀光休閒",
@@ -2535,13 +2593,19 @@
    "category": "觀光休閒",
    "name": "基隆嶼",
    "url": "https://travel.klcg.gov.tw/",
-   "region": "基隆"
+   "region": "基隆",
+   "via": [
+    "基隆旅遊網"
+   ]
   },
   {
    "category": "觀光休閒",
    "name": "大武崙砲台・情人湖",
    "url": "https://travel.klcg.gov.tw/",
-   "region": "基隆"
+   "region": "基隆",
+   "via": [
+    "基隆旅遊網"
+   ]
   },
   {
    "category": "觀光休閒",
@@ -2553,7 +2617,10 @@
    "category": "節慶活動",
    "name": "雞籠中元祭",
    "url": "https://klctb.klcg.gov.tw/Default.aspx",
-   "region": "基隆"
+   "region": "基隆",
+   "via": [
+    "基隆市文化觀光局"
+   ]
   },
   {
    "category": "節慶活動",
@@ -2621,7 +2688,10 @@
    "category": "商場百貨",
    "name": "東岸廣場",
    "url": "https://travel.klcg.gov.tw/",
-   "region": "基隆"
+   "region": "基隆",
+   "via": [
+    "基隆旅遊網"
+   ]
   },
   {
    "category": "平台",
@@ -2655,7 +2725,10 @@
    "category": "市府機關",
    "name": "基隆市政府產業發展處",
    "url": "https://www.klcg.gov.tw/tw/industry/",
-   "region": "基隆"
+   "region": "基隆",
+   "via": [
+    "基隆市政府（活動訊息）"
+   ]
   },
   {
    "category": "市府機關",
@@ -2700,13 +2773,19 @@
    "category": "藝文場館",
    "name": "阿根納造船廠遺構",
    "url": "https://travel.klcg.gov.tw/",
-   "region": "基隆"
+   "region": "基隆",
+   "via": [
+    "基隆旅遊網"
+   ]
   },
   {
    "category": "藝文場館",
    "name": "基隆港西岸旅運中心",
    "url": "https://kl.twport.com.tw/",
-   "region": "基隆"
+   "region": "基隆",
+   "via": [
+    "基隆港（臺灣港務公司）"
+   ]
   },
   {
    "category": "藝文場館",
@@ -2731,31 +2810,46 @@
    "category": "藝文場館",
    "name": "中正公園・主普壇",
    "url": "https://travel.klcg.gov.tw/",
-   "region": "基隆"
+   "region": "基隆",
+   "via": [
+    "基隆旅遊網"
+   ]
   },
   {
    "category": "藝文場館",
    "name": "獅球嶺砲台",
    "url": "https://travel.klcg.gov.tw/",
-   "region": "基隆"
+   "region": "基隆",
+   "via": [
+    "基隆旅遊網"
+   ]
   },
   {
    "category": "藝文場館",
    "name": "白米甕砲台",
    "url": "https://travel.klcg.gov.tw/",
-   "region": "基隆"
+   "region": "基隆",
+   "via": [
+    "基隆旅遊網"
+   ]
   },
   {
    "category": "藝文場館",
    "name": "二沙灣砲台（海門天險）",
    "url": "https://travel.klcg.gov.tw/",
-   "region": "基隆"
+   "region": "基隆",
+   "via": [
+    "基隆旅遊網"
+   ]
   },
   {
    "category": "藝文場館",
    "name": "仙洞巖",
    "url": "https://travel.klcg.gov.tw/",
-   "region": "基隆"
+   "region": "基隆",
+   "via": [
+    "基隆旅遊網"
+   ]
   },
   {
    "category": "藝文場館",
@@ -2770,31 +2864,46 @@
    "category": "觀光休閒",
    "name": "潮境公園",
    "url": "https://travel.klcg.gov.tw/",
-   "region": "基隆"
+   "region": "基隆",
+   "via": [
+    "基隆旅遊網"
+   ]
   },
   {
    "category": "觀光休閒",
    "name": "外木山海岸",
    "url": "https://travel.klcg.gov.tw/",
-   "region": "基隆"
+   "region": "基隆",
+   "via": [
+    "基隆旅遊網"
+   ]
   },
   {
    "category": "觀光休閒",
    "name": "碧砂漁港",
    "url": "https://travel.klcg.gov.tw/",
-   "region": "基隆"
+   "region": "基隆",
+   "via": [
+    "基隆旅遊網"
+   ]
   },
   {
    "category": "觀光休閒",
    "name": "暖暖親水公園",
    "url": "https://travel.klcg.gov.tw/",
-   "region": "基隆"
+   "region": "基隆",
+   "via": [
+    "基隆旅遊網"
+   ]
   },
   {
    "category": "觀光休閒",
    "name": "七堵 瑪陵・泰安瀑布",
    "url": "https://travel.klcg.gov.tw/",
-   "region": "基隆"
+   "region": "基隆",
+   "via": [
+    "基隆旅遊網"
+   ]
   },
   {
    "category": "學校社團",
@@ -2979,7 +3088,10 @@
    "category": "藝文場館",
    "name": "新竹市文化局演藝廳",
    "url": "https://culture.hccg.gov.tw/",
-   "region": "新竹"
+   "region": "新竹",
+   "via": [
+    "新竹市文化局"
+   ]
   },
   {
    "category": "藝文場館",
@@ -3085,7 +3197,10 @@
    "category": "藝文場館",
    "name": "新竹市立棒球場",
    "url": "https://www.hccg.gov.tw/",
-   "region": "新竹"
+   "region": "新竹",
+   "via": [
+    "新竹市政府"
+   ]
   },
   {
    "category": "觀光休閒",
@@ -3159,25 +3274,37 @@
    "category": "觀光休閒",
    "name": "內灣老街",
    "url": "https://travel.hsinchu.gov.tw/",
-   "region": "新竹"
+   "region": "新竹",
+   "via": [
+    "新竹縣旅遊網"
+   ]
   },
   {
    "category": "觀光休閒",
    "name": "北埔老街",
    "url": "https://travel.hsinchu.gov.tw/",
-   "region": "新竹"
+   "region": "新竹",
+   "via": [
+    "新竹縣旅遊網"
+   ]
   },
   {
    "category": "觀光休閒",
    "name": "新埔義民廟",
    "url": "https://travel.hsinchu.gov.tw/",
-   "region": "新竹"
+   "region": "新竹",
+   "via": [
+    "新竹縣旅遊網"
+   ]
   },
   {
    "category": "觀光休閒",
    "name": "司馬庫斯",
    "url": "https://travel.hsinchu.gov.tw/",
-   "region": "新竹"
+   "region": "新竹",
+   "via": [
+    "新竹縣旅遊網"
+   ]
   },
   {
    "category": "觀光休閒",
@@ -3195,7 +3322,10 @@
    "category": "觀光休閒",
    "name": "新竹漁港・新豐紅樹林",
    "url": "https://travel.hsinchu.gov.tw/",
-   "region": "新竹"
+   "region": "新竹",
+   "via": [
+    "新竹縣旅遊網"
+   ]
   },
   {
    "category": "商場百貨",
@@ -3236,7 +3366,10 @@
    "category": "節慶活動",
    "name": "新竹縣客家義民祭",
    "url": "https://travel.hsinchu.gov.tw/",
-   "region": "新竹"
+   "region": "新竹",
+   "via": [
+    "新竹縣旅遊網"
+   ]
   },
   {
    "category": "節慶活動",
@@ -3462,7 +3595,10 @@
    "category": "藝文場館",
    "name": "宜蘭設治紀念館",
    "url": "https://www.ilccb.gov.tw/",
-   "region": "宜蘭"
+   "region": "宜蘭",
+   "via": [
+    "宜蘭縣政府文化局"
+   ]
   },
   {
    "category": "藝文場館",
@@ -3520,7 +3656,10 @@
    "category": "節慶活動",
    "name": "宜蘭綠色博覽會",
    "url": "https://www.e-land.gov.tw/",
-   "region": "宜蘭"
+   "region": "宜蘭",
+   "via": [
+    "宜蘭縣政府（最新活動）"
+   ]
   },
   {
    "category": "節慶活動",
@@ -3536,7 +3675,10 @@
    "category": "節慶活動",
    "name": "頭城搶孤",
    "url": "https://www.e-land.gov.tw/",
-   "region": "宜蘭"
+   "region": "宜蘭",
+   "via": [
+    "宜蘭縣政府（最新活動）"
+   ]
   },
   {
    "category": "觀光休閒",
@@ -3551,7 +3693,10 @@
    "category": "觀光休閒",
    "name": "羅東林業文化園區",
    "url": "https://www.e-land.gov.tw/",
-   "region": "宜蘭"
+   "region": "宜蘭",
+   "via": [
+    "宜蘭縣政府（最新活動）"
+   ]
   },
   {
    "category": "觀光休閒",
@@ -3573,7 +3718,10 @@
    "category": "觀光休閒",
    "name": "頭城老街・烏石港",
    "url": "https://www.e-land.gov.tw/",
-   "region": "宜蘭"
+   "region": "宜蘭",
+   "via": [
+    "宜蘭縣政府（最新活動）"
+   ]
   },
   {
    "category": "觀光休閒",
@@ -3595,7 +3743,10 @@
    "category": "觀光休閒",
    "name": "羅東夜市・羅東運動公園",
    "url": "https://www.e-land.gov.tw/",
-   "region": "宜蘭"
+   "region": "宜蘭",
+   "via": [
+    "宜蘭縣政府（最新活動）"
+   ]
   },
   {
    "category": "觀光休閒",
@@ -3610,7 +3761,10 @@
    "category": "觀光休閒",
    "name": "幾米廣場・丟丟噹森林",
    "url": "https://www.e-land.gov.tw/",
-   "region": "宜蘭"
+   "region": "宜蘭",
+   "via": [
+    "宜蘭縣政府（最新活動）"
+   ]
   },
   {
    "category": "觀光休閒",
@@ -3631,7 +3785,10 @@
    "category": "觀光休閒",
    "name": "福山植物園",
    "url": "https://www.e-land.gov.tw/",
-   "region": "宜蘭"
+   "region": "宜蘭",
+   "via": [
+    "宜蘭縣政府（最新活動）"
+   ]
   },
   {
    "category": "平台",
@@ -3728,7 +3885,10 @@
    "category": "市府機關",
    "name": "苗栗縣政府社會處",
    "url": "https://www.miaoli.gov.tw/",
-   "region": "苗栗"
+   "region": "苗栗",
+   "via": [
+    "苗栗縣政府（活動訊息）"
+   ]
   },
   {
    "category": "市府機關",
@@ -3758,7 +3918,10 @@
    "category": "藝文場館",
    "name": "苗栗縣政府中興堂",
    "url": "https://www.mlc.gov.tw/",
-   "region": "苗栗"
+   "region": "苗栗",
+   "via": [
+    "苗栗縣政府文化觀光局"
+   ]
   },
   {
    "category": "藝文場館",
@@ -3788,7 +3951,10 @@
    "category": "藝文場館",
    "name": "苗栗鐵道文物展示館",
    "url": "https://www.mlc.gov.tw/",
-   "region": "苗栗"
+   "region": "苗栗",
+   "via": [
+    "苗栗縣政府文化觀光局"
+   ]
   },
   {
    "category": "藝文場館",
@@ -3801,13 +3967,19 @@
    "category": "節慶活動",
    "name": "苗栗火旁龍",
    "url": "https://www.mlc.gov.tw/",
-   "region": "苗栗"
+   "region": "苗栗",
+   "via": [
+    "苗栗縣政府文化觀光局"
+   ]
   },
   {
    "category": "節慶活動",
    "name": "苗栗國際假面藝術節",
    "url": "https://www.mlc.gov.tw/",
-   "region": "苗栗"
+   "region": "苗栗",
+   "via": [
+    "苗栗縣政府文化觀光局"
+   ]
   },
   {
    "category": "節慶活動",
@@ -3848,7 +4020,10 @@
    "category": "觀光休閒",
    "name": "南庄老街・向天湖",
    "url": "https://www.mlc.gov.tw/",
-   "region": "苗栗"
+   "region": "苗栗",
+   "via": [
+    "苗栗縣政府文化觀光局"
+   ]
   },
   {
    "category": "觀光休閒",
@@ -3864,7 +4039,10 @@
    "category": "觀光休閒",
    "name": "竹南崎頂・後龍好望角",
    "url": "https://www.mlc.gov.tw/",
-   "region": "苗栗"
+   "region": "苗栗",
+   "via": [
+    "苗栗縣政府文化觀光局"
+   ]
   },
   {
    "category": "觀光休閒",
@@ -3908,7 +4086,10 @@
    "category": "觀光休閒",
    "name": "苑裡藺草文化館",
    "url": "https://www.mlc.gov.tw/",
-   "region": "苗栗"
+   "region": "苗栗",
+   "via": [
+    "苗栗縣政府文化觀光局"
+   ]
   },
   {
    "category": "平台",
@@ -4109,7 +4290,8 @@
    "category": "市府機關",
    "name": "臺中市政府勞工局",
    "url": "https://www.labor.taichung.gov.tw/",
-   "region": "台中"
+   "region": "台中",
+   "auto": true
   },
   {
    "category": "市府機關",
@@ -4219,7 +4401,10 @@
    "category": "藝文場館",
    "name": "臺中文學館",
    "url": "https://www.culture.taichung.gov.tw/",
-   "region": "台中"
+   "region": "台中",
+   "via": [
+    "臺中市政府文化局"
+   ]
   },
   {
    "category": "藝文場館",
@@ -4235,13 +4420,19 @@
    "category": "藝文場館",
    "name": "臺中文創園區（舊酒廠）",
    "url": "https://www.culture.taichung.gov.tw/",
-   "region": "台中"
+   "region": "台中",
+   "via": [
+    "臺中市政府文化局"
+   ]
   },
   {
    "category": "藝文場館",
    "name": "審計新村",
    "url": "https://www.culture.taichung.gov.tw/",
-   "region": "台中"
+   "region": "台中",
+   "via": [
+    "臺中市政府文化局"
+   ]
   },
   {
    "category": "藝文場館",
@@ -4307,13 +4498,19 @@
    "category": "節慶活動",
    "name": "臺中媽祖國際觀光文化節",
    "url": "https://www.culture.taichung.gov.tw/",
-   "region": "台中"
+   "region": "台中",
+   "via": [
+    "臺中市政府文化局"
+   ]
   },
   {
    "category": "節慶活動",
    "name": "臺中花都藝術節",
    "url": "https://www.culture.taichung.gov.tw/",
-   "region": "台中"
+   "region": "台中",
+   "via": [
+    "臺中市政府文化局"
+   ]
   },
   {
    "category": "節慶活動",
@@ -4357,13 +4554,19 @@
    "category": "觀光休閒",
    "name": "草悟道・勤美",
    "url": "https://taichung.travel/",
-   "region": "台中"
+   "region": "台中",
+   "via": [
+    "臺中觀光旅遊網"
+   ]
   },
   {
    "category": "觀光休閒",
    "name": "秋紅谷",
    "url": "https://taichung.travel/",
-   "region": "台中"
+   "region": "台中",
+   "via": [
+    "臺中觀光旅遊網"
+   ]
   },
   {
    "category": "觀光休閒",
@@ -4388,13 +4591,19 @@
    "category": "觀光休閒",
    "name": "東勢林場",
    "url": "https://taichung.travel/",
-   "region": "台中"
+   "region": "台中",
+   "via": [
+    "臺中觀光旅遊網"
+   ]
   },
   {
    "category": "觀光休閒",
    "name": "武陵農場・大雪山",
    "url": "https://taichung.travel/",
-   "region": "台中"
+   "region": "台中",
+   "via": [
+    "臺中觀光旅遊網"
+   ]
   },
   {
    "category": "觀光休閒",
@@ -4716,13 +4925,19 @@
    "category": "藝文場館",
    "name": "鹿港藝術村",
    "url": "https://www.bocach.gov.tw/",
-   "region": "彰化"
+   "region": "彰化",
+   "via": [
+    "彰化縣文化局"
+   ]
   },
   {
    "category": "藝文場館",
    "name": "彰化扇形車庫",
    "url": "https://www.bocach.gov.tw/",
-   "region": "彰化"
+   "region": "彰化",
+   "via": [
+    "彰化縣文化局"
+   ]
   },
   {
    "category": "藝文場館",
@@ -4745,13 +4960,19 @@
    "category": "節慶活動",
    "name": "鹿港慶端陽",
    "url": "https://www.chcg.gov.tw/",
-   "region": "彰化"
+   "region": "彰化",
+   "via": [
+    "彰化縣政府（活動快訊）"
+   ]
   },
   {
    "category": "節慶活動",
    "name": "彰化傳統戲曲節",
    "url": "https://www.bocach.gov.tw/",
-   "region": "彰化"
+   "region": "彰化",
+   "via": [
+    "彰化縣文化局"
+   ]
   },
   {
    "category": "節慶活動",
@@ -4767,7 +4988,10 @@
    "category": "節慶活動",
    "name": "田尾公路花園",
    "url": "https://tourism.chcg.gov.tw/",
-   "region": "彰化"
+   "region": "彰化",
+   "via": [
+    "彰化縣觀光旅遊網"
+   ]
   },
   {
    "category": "觀光休閒",
@@ -4785,8 +5009,8 @@
    "url": "https://tourism.chcg.gov.tw/",
    "region": "彰化",
    "via": [
-    "各單位網站",
-    "文化部藝文活動"
+    "文化部藝文活動",
+    "各單位網站"
    ]
   },
   {
@@ -4813,15 +5037,18 @@
    "url": "https://tourism.chcg.gov.tw/",
    "region": "彰化",
    "via": [
-    "各單位網站",
-    "文化部藝文活動"
+    "文化部藝文活動",
+    "各單位網站"
    ]
   },
   {
    "category": "觀光休閒",
    "name": "員林百果山",
    "url": "https://tourism.chcg.gov.tw/",
-   "region": "彰化"
+   "region": "彰化",
+   "via": [
+    "彰化縣觀光旅遊網"
+   ]
   },
   {
    "category": "平台",
@@ -4864,15 +5091,18 @@
    "url": "https://www.chcg.gov.tw/TSO/ershui",
    "region": "彰化",
    "via": [
-    "各單位網站",
-    "文化部藝文活動"
+    "文化部藝文活動",
+    "各單位網站"
    ]
   },
   {
    "category": "區公所",
    "name": "伸港鄉公所",
    "url": "https://www.chcg.gov.tw/TSO/shengang/",
-   "region": "彰化"
+   "region": "彰化",
+   "via": [
+    "彰化縣政府（活動快訊）"
+   ]
   },
   {
    "category": "區公所",
@@ -4931,7 +5161,10 @@
    "category": "區公所",
    "name": "大村鄉公所",
    "url": "https://www.chcg.gov.tw/TSO/dacun/",
-   "region": "彰化"
+   "region": "彰化",
+   "via": [
+    "彰化縣政府（活動快訊）"
+   ]
   },
   {
    "category": "區公所",
@@ -4944,13 +5177,19 @@
    "category": "區公所",
    "name": "永靖鄉公所",
    "url": "https://www.chcg.gov.tw/TSO/yungchin/",
-   "region": "彰化"
+   "region": "彰化",
+   "via": [
+    "彰化縣政府（活動快訊）"
+   ]
   },
   {
    "category": "區公所",
    "name": "溪州鄉公所",
    "url": "https://www.chcg.gov.tw/TSO/hsichou/",
-   "region": "彰化"
+   "region": "彰化",
+   "via": [
+    "彰化縣政府（活動快訊）"
+   ]
   },
   {
    "category": "區公所",
@@ -4973,13 +5212,19 @@
    "category": "區公所",
    "name": "田尾鄉公所",
    "url": "https://www.chcg.gov.tw/TSO/tianwei",
-   "region": "彰化"
+   "region": "彰化",
+   "via": [
+    "彰化縣政府（活動快訊）"
+   ]
   },
   {
    "category": "區公所",
    "name": "社頭鄉公所",
    "url": "https://www.chcg.gov.tw/TSO/shetou/",
-   "region": "彰化"
+   "region": "彰化",
+   "via": [
+    "彰化縣政府（活動快訊）"
+   ]
   },
   {
    "category": "區公所",
@@ -4992,13 +5237,19 @@
    "category": "區公所",
    "name": "秀水鄉公所",
    "url": "https://www.chcg.gov.tw/TSO/xiushui/",
-   "region": "彰化"
+   "region": "彰化",
+   "via": [
+    "彰化縣政府（活動快訊）"
+   ]
   },
   {
    "category": "區公所",
    "name": "竹塘鄉公所",
    "url": "https://www.chcg.gov.tw/TSO/chutang",
-   "region": "彰化"
+   "region": "彰化",
+   "via": [
+    "彰化縣政府（活動快訊）"
+   ]
   },
   {
    "category": "區公所",
@@ -5011,7 +5262,10 @@
    "category": "區公所",
    "name": "芬園鄉公所",
    "url": "https://www.chcg.gov.tw/TSO/fenyuan/",
-   "region": "彰化"
+   "region": "彰化",
+   "via": [
+    "彰化縣政府（活動快訊）"
+   ]
   },
   {
    "category": "區公所",
@@ -5112,7 +5366,10 @@
    "category": "藝文場館",
    "name": "九二一地震教育園區",
    "url": "https://www.nthcc.gov.tw/",
-   "region": "南投"
+   "region": "南投",
+   "via": [
+    "南投縣政府文化局"
+   ]
   },
   {
    "category": "藝文場館",
@@ -5127,7 +5384,10 @@
    "category": "藝文場館",
    "name": "紙教堂（桃米生態村）",
    "url": "https://www.nthcc.gov.tw/",
-   "region": "南投"
+   "region": "南投",
+   "via": [
+    "南投縣政府文化局"
+   ]
   },
   {
    "category": "藝文場館",
@@ -5157,7 +5417,10 @@
    "category": "節慶活動",
    "name": "日月潭國際萬人泳渡",
    "url": "https://www.sunmoonlake.gov.tw/",
-   "region": "南投"
+   "region": "南投",
+   "via": [
+    "日月潭花火音樂嘉年華"
+   ]
   },
   {
    "category": "節慶活動",
@@ -5214,7 +5477,10 @@
    "category": "觀光休閒",
    "name": "合歡山・奧萬大",
    "url": "https://travel.nantou.gov.tw/",
-   "region": "南投"
+   "region": "南投",
+   "via": [
+    "南投縣觀光旅遊網"
+   ]
   },
   {
    "category": "觀光休閒",
@@ -5402,7 +5668,10 @@
    "category": "節慶活動",
    "name": "古坑咖啡節",
    "url": "https://tour.yunlin.gov.tw/",
-   "region": "雲林"
+   "region": "雲林",
+   "via": [
+    "雲林縣觀光旅遊網"
+   ]
   },
   {
    "category": "觀光休閒",
@@ -5444,7 +5713,10 @@
    "category": "觀光休閒",
    "name": "成龍溼地・口湖",
    "url": "https://tour.yunlin.gov.tw/",
-   "region": "雲林"
+   "region": "雲林",
+   "via": [
+    "雲林縣觀光旅遊網"
+   ]
   },
   {
    "category": "觀光休閒",
