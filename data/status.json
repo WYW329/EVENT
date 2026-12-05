@@ -1,0 +1,541 @@
+{
+  "updatedAt": "2026-12-05T22:53:08.578Z",
+  "tookMs": 324025,
+  "total": 3573,
+  "sources": [
+    {
+      "id": "tytravel",
+      "name": "桃園觀光導覽網",
+      "ok": true,
+      "count": 87,
+      "kept": 14,
+      "ms": 36734,
+      "error": null,
+      "warnings": null
+    },
+    {
+      "id": "tptravel",
+      "name": "臺北旅遊網",
+      "ok": true,
+      "count": 28,
+      "kept": 28,
+      "ms": 1345,
+      "error": null,
+      "warnings": null
+    },
+    {
+      "id": "huashan",
+      "name": "華山1914文化創意產業園區",
+      "ok": true,
+      "count": 35,
+      "kept": 35,
+      "ms": 68462,
+      "error": null,
+      "warnings": null
+    },
+    {
+      "id": "songshan",
+      "name": "松山文創園區",
+      "ok": true,
+      "count": 14,
+      "kept": 14,
+      "ms": 1398,
+      "error": null,
+      "warnings": null
+    },
+    {
+      "id": "tfam",
+      "name": "臺北市立美術館",
+      "ok": true,
+      "count": 26,
+      "kept": 25,
+      "ms": 30280,
+      "error": null,
+      "warnings": null
+    },
+    {
+      "id": "tmc",
+      "name": "臺北流行音樂中心",
+      "ok": true,
+      "count": 9,
+      "kept": 9,
+      "ms": 3621,
+      "error": null,
+      "warnings": null
+    },
+    {
+      "id": "clab",
+      "name": "臺灣當代文化實驗場 C-LAB",
+      "ok": true,
+      "count": 1,
+      "kept": 1,
+      "ms": 3428,
+      "error": null,
+      "warnings": null
+    },
+    {
+      "id": "moca",
+      "name": "台北當代藝術館",
+      "ok": true,
+      "count": 3,
+      "kept": 2,
+      "ms": 2194,
+      "error": null,
+      "warnings": null
+    },
+    {
+      "id": "twtc",
+      "name": "台北世貿・南港展覽館",
+      "ok": true,
+      "count": 11,
+      "kept": 11,
+      "ms": 26797,
+      "error": null,
+      "warnings": null
+    },
+    {
+      "id": "natvenue",
+      "name": "國父紀念館・臺灣博物館",
+      "ok": true,
+      "count": 9,
+      "kept": 9,
+      "ms": 58374,
+      "error": null,
+      "warnings": null
+    },
+    {
+      "id": "ntpcmuseum",
+      "name": "新北市立博物館群",
+      "ok": true,
+      "count": 6,
+      "kept": 6,
+      "ms": 51473,
+      "error": null,
+      "warnings": null
+    },
+    {
+      "id": "hchcc",
+      "name": "新竹縣政府文化局",
+      "ok": true,
+      "count": 17,
+      "kept": 17,
+      "ms": 156206,
+      "error": null,
+      "warnings": null
+    },
+    {
+      "id": "hccgculture",
+      "name": "新竹市文化局",
+      "ok": false,
+      "count": null,
+      "kept": 0,
+      "ms": 3059,
+      "error": "HTTP 403 https://culture.hccg.gov.tw/ch/home.jsp?id=9&parentpath=0,1",
+      "warnings": null
+    },
+    {
+      "id": "nthcc",
+      "name": "南投縣政府文化局",
+      "ok": false,
+      "count": null,
+      "kept": 0,
+      "ms": 57470,
+      "error": "fetch failed（UND_ERR_CONNECT_TIMEOUT）",
+      "warnings": null
+    },
+    {
+      "id": "necoast",
+      "name": "東北角管理處",
+      "ok": true,
+      "count": 1,
+      "kept": 1,
+      "ms": 71247,
+      "error": null,
+      "warnings": null
+    },
+    {
+      "id": "tourism",
+      "name": "觀光署活動",
+      "ok": true,
+      "count": 569,
+      "kept": 94,
+      "ms": 6385,
+      "error": null,
+      "warnings": null
+    },
+    {
+      "id": "afmc",
+      "name": "藝文設施管理中心",
+      "ok": true,
+      "count": 26,
+      "kept": 20,
+      "ms": 208793,
+      "error": null,
+      "warnings": null
+    },
+    {
+      "id": "moc",
+      "name": "文化部藝文活動",
+      "ok": true,
+      "count": 830,
+      "kept": 797,
+      "ms": 5646,
+      "error": null,
+      "warnings": null
+    },
+    {
+      "id": "tycg",
+      "name": "桃園市府線上報名",
+      "ok": true,
+      "count": 9,
+      "kept": 9,
+      "ms": 80317,
+      "error": null,
+      "warnings": null
+    },
+    {
+      "id": "babycare",
+      "name": "親子館報名",
+      "ok": true,
+      "count": 140,
+      "kept": 140,
+      "ms": 78759,
+      "error": null,
+      "warnings": null
+    },
+    {
+      "id": "water",
+      "name": "水務局參訪預約",
+      "ok": true,
+      "count": 2,
+      "kept": 2,
+      "ms": 5,
+      "error": null,
+      "warnings": null
+    },
+    {
+      "id": "cycc",
+      "name": "中原文創園區",
+      "ok": true,
+      "count": 5,
+      "kept": 4,
+      "ms": 5012,
+      "error": null,
+      "warnings": null
+    },
+    {
+      "id": "g11",
+      "name": "桃知道 GELEVEN PLAZA",
+      "ok": true,
+      "count": 1,
+      "kept": 1,
+      "ms": 58752,
+      "error": null,
+      "warnings": null
+    },
+    {
+      "id": "gloria",
+      "name": "華泰名品城",
+      "ok": true,
+      "count": 2,
+      "kept": 1,
+      "ms": 5400,
+      "error": null,
+      "warnings": null
+    },
+    {
+      "id": "taimall",
+      "name": "台茂購物中心",
+      "ok": true,
+      "count": 4,
+      "kept": 2,
+      "ms": 52960,
+      "error": null,
+      "warnings": null
+    },
+    {
+      "id": "xpark",
+      "name": "Xpark",
+      "ok": true,
+      "count": 1,
+      "kept": 0,
+      "ms": 31250,
+      "error": null,
+      "warnings": null
+    },
+    {
+      "id": "typl",
+      "name": "桃園市立圖書館",
+      "ok": true,
+      "count": 12,
+      "kept": 5,
+      "ms": 76701,
+      "error": null,
+      "warnings": null
+    },
+    {
+      "id": "ntpc",
+      "name": "新北市政府活動",
+      "ok": true,
+      "count": 70,
+      "kept": 65,
+      "ms": 8520,
+      "error": null,
+      "warnings": null
+    },
+    {
+      "id": "ntpctravel",
+      "name": "新北市觀光旅遊網",
+      "ok": true,
+      "count": 23,
+      "kept": 3,
+      "ms": 31826,
+      "error": null,
+      "warnings": null
+    },
+    {
+      "id": "tcgov",
+      "name": "臺中市政府",
+      "ok": true,
+      "count": 156,
+      "kept": 152,
+      "ms": 10820,
+      "error": null,
+      "warnings": null
+    },
+    {
+      "id": "tcsites",
+      "name": "臺中市府各局處",
+      "ok": false,
+      "count": null,
+      "kept": 0,
+      "ms": 144364,
+      "error": "臺中市政府文化局: fetch failed（UND_ERR_CONNECT_TIMEOUT）; 臺中市政府社會局: fetch failed（UND_ERR_CONNECT_TIMEOUT）; 臺中市政府勞工局: fetch failed（UND_ERR_CONNECT_TIMEOUT）",
+      "warnings": null
+    },
+    {
+      "id": "tctravel",
+      "name": "臺中觀光旅遊網",
+      "ok": true,
+      "count": 5,
+      "kept": 2,
+      "ms": 31968,
+      "error": null,
+      "warnings": null
+    },
+    {
+      "id": "opentix",
+      "name": "OPENTIX",
+      "ok": true,
+      "count": 583,
+      "kept": 19,
+      "ms": 110,
+      "error": null,
+      "warnings": null
+    },
+    {
+      "id": "kktix",
+      "name": "KKTIX",
+      "ok": false,
+      "count": null,
+      "kept": 59,
+      "ms": 5976,
+      "error": "HTTP 403 https://kktix.com/events.atom?search=%E6%A1%83%E5%9C%92",
+      "warnings": null
+    },
+    {
+      "id": "indievox",
+      "name": "iNDIEVOX",
+      "ok": true,
+      "count": 12,
+      "kept": 12,
+      "ms": 25474,
+      "error": null,
+      "warnings": null
+    },
+    {
+      "id": "accupass",
+      "name": "Accupass 活動通",
+      "ok": true,
+      "count": 41,
+      "kept": 37,
+      "ms": 217296,
+      "error": null,
+      "warnings": null
+    },
+    {
+      "id": "artemperor",
+      "name": "非池中藝術網",
+      "ok": true,
+      "count": 104,
+      "kept": 98,
+      "ms": 68660,
+      "error": null,
+      "warnings": null
+    },
+    {
+      "id": "eventbrite",
+      "name": "Eventbrite",
+      "ok": false,
+      "count": null,
+      "kept": 13,
+      "ms": 57114,
+      "error": "taiwan--taipei: HTTP 405 https://www.eventbrite.com/d/taiwan--taipei/events/; taiwan--new-taipei-city: HTTP 405 https://www.eventbrite.com/d/taiwan--new-taipei-city/events/; taiwan--taoyuan-city: HTTP 405 https://www.eventbrite.com/d/taiwan--taoyuan-city/events/; taiwan--keelung-city: HTTP 405 https://www.eventbrite.com/d/taiwan--keelung-city/events/; taiwan--hsinchu: HTTP 405 https://www.eventbrite.com/d/taiwan--hsinchu/events/; taiwan--taichung: HTTP 405 https://www.eventbrite.com/d/taiwan--taichung/events/; taiwan--changhua: HTTP 405 https://www.eventbrite.com/d/taiwan--changhua/events/; taiwan--yilan: HTTP 405 https://www.eventbrite.com/d/taiwan--yilan/events/",
+      "warnings": null
+    },
+    {
+      "id": "meetup",
+      "name": "Meetup",
+      "ok": true,
+      "count": 5,
+      "kept": 5,
+      "ms": 7226,
+      "error": null,
+      "warnings": null
+    },
+    {
+      "id": "luma",
+      "name": "Luma",
+      "ok": true,
+      "count": 10,
+      "kept": 10,
+      "ms": 7156,
+      "error": null,
+      "warnings": null
+    },
+    {
+      "id": "tycgnews",
+      "name": "桃園市府局處與區公所",
+      "ok": true,
+      "count": 24,
+      "kept": 24,
+      "ms": 17694,
+      "error": null,
+      "warnings": null
+    },
+    {
+      "id": "tpenews",
+      "name": "臺北市府局處與區公所",
+      "ok": true,
+      "count": 92,
+      "kept": 92,
+      "ms": 42012,
+      "error": null,
+      "warnings": null
+    },
+    {
+      "id": "klnews",
+      "name": "基隆市府與區公所",
+      "ok": true,
+      "count": 5,
+      "kept": 4,
+      "ms": 33582,
+      "error": null,
+      "warnings": null
+    },
+    {
+      "id": "hcnews",
+      "name": "新竹縣市政府",
+      "ok": false,
+      "count": null,
+      "kept": 0,
+      "ms": 42573,
+      "error": "新竹市政府: HTTP 403 https://www.hccg.gov.tw/hccg/app/rss/News; 新竹縣政府: fetch failed（ETIMEDOUT）",
+      "warnings": null
+    },
+    {
+      "id": "midnews",
+      "name": "中部與宜蘭縣府、館所",
+      "ok": true,
+      "count": 3,
+      "kept": 3,
+      "ms": 34999,
+      "error": null,
+      "warnings": null
+    },
+    {
+      "id": "sitefeeds",
+      "name": "各單位 RSS",
+      "ok": true,
+      "count": 161,
+      "kept": 148,
+      "ms": 197312,
+      "error": null,
+      "warnings": [
+        "集集鎮公所: fetch failed（ETIMEDOUT）",
+        "新北市家庭教育中心: fetch failed（UND_ERR_CONNECT_TIMEOUT）",
+        "南投縣立圖書館: fetch failed（UND_ERR_CONNECT_TIMEOUT）",
+        "南投縣家庭教育中心: fetch failed（UND_ERR_CONNECT_TIMEOUT）",
+        "三義木雕博物館: fetch failed（UND_ERR_CONNECT_TIMEOUT）",
+        "苗栗縣政府文化觀光局: fetch failed（UND_ERR_CONNECT_TIMEOUT）",
+        "苗栗縣家庭教育中心: fetch failed（UND_ERR_CONNECT_TIMEOUT）",
+        "新竹市公共圖書館: HTTP 403 https://library.hccg.gov.tw/chhcml/app/rss/News",
+        "新竹縣政府客家事務處: fetch failed（ETIMEDOUT）",
+        "三義木雕博物館: fetch failed（UND_ERR_CONNECT_TIMEOUT）",
+        "新竹縣政府客家事務處: fetch failed（ETIMEDOUT）",
+        "南投縣家庭教育中心: fetch failed（UND_ERR_CONNECT_TIMEOUT）",
+        "苗栗縣政府文化觀光局: fetch failed（UND_ERR_CONNECT_TIMEOUT）",
+        "基隆家庭教育中心: fetch failed（UND_ERR_CONNECT_TIMEOUT）",
+        "彰化縣家庭教育中心: fetch failed（UND_ERR_CONNECT_TIMEOUT）",
+        "苗栗縣政府文化觀光局: fetch failed（UND_ERR_CONNECT_TIMEOUT）"
+      ]
+    },
+    {
+      "id": "pagewatch",
+      "name": "各單位網站",
+      "ok": true,
+      "count": 204,
+      "kept": 179,
+      "ms": 281119,
+      "error": null,
+      "warnings": [
+        "45 個網站讀取失敗",
+        "運動筆記（路跑報名）: HTTP 403 https://running.biji.co/index.php?q=news&label=22148",
+        "奇美博物館台北: fetch failed（UNABLE_TO_VERIFY_LEAF_SIGNATURE）",
+        "新竹市立動物園: HTTP 403 https://zoo.hccg.gov.tw/newzoo/app/data/query?module=municipalnews&id=8&dataClass=e11de074-841e-4c88-8a90-4497b378ee7f",
+        "新竹市政府社會處: HTTP 403 https://www.hccg.gov.tw/hccg/app/folder/28",
+        "新竹縣體育場: fetch failed（ETIMEDOUT）"
+      ]
+    },
+    {
+      "id": "klctb",
+      "name": "基隆市文化觀光局",
+      "ok": true,
+      "count": 3,
+      "kept": 3,
+      "ms": 60273,
+      "error": null,
+      "warnings": null
+    },
+    {
+      "id": "bocach",
+      "name": "彰化縣文化局",
+      "ok": true,
+      "count": 27,
+      "kept": 27,
+      "ms": 170559,
+      "error": null,
+      "warnings": null
+    },
+    {
+      "id": "ilccb",
+      "name": "宜蘭縣文化局",
+      "ok": true,
+      "count": 0,
+      "kept": 0,
+      "ms": 26957,
+      "error": null,
+      "warnings": null
+    },
+    {
+      "id": "wekengo",
+      "name": "WeKenGo 週末去哪玩",
+      "ok": true,
+      "count": 1698,
+      "kept": 1371,
+      "ms": 323943,
+      "error": null,
+      "warnings": null
+    }
+  ]
+}
