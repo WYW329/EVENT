@@ -194,7 +194,7 @@ test('標題寫了去年的民國年就是舊活動', async () => {
   assert.equal(isStale(`${roc}年度客家文化主題公園遊園活動`), false);
   assert.equal(isStale(`${roc + 1}年春節活動`), false);
   assert.equal(isStale('(已結束報名)古蹟踏查'), true);
-  assert.equal(isStale('2026臺中購物節'), false);
+  assert.equal(isStale(`${roc + 1911}臺中購物節`), false);
 });
 
 test('通用列表抓取：挑活動連結、讀內頁日期', async () => {
